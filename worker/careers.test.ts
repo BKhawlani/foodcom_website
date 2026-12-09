@@ -126,3 +126,61 @@ test("checks Turnstile hostname and action before forwarding, and only confirms 
     assert.equal((await careers.fetch(request(), env)).status, status);
   }
 });
+
+test("submission diagnostics distinguish every 503 path without logging request data", async (t) => {
+  type Trace = { event: string; stages: Record<string, { status: string; reason: string; httpStatus?: number }> };
+  const traces: Trace[] = [];
+  t.mock.method(console, "info", (trace: Trace) => {
+    assert.equal(trace.event, "careers_submission_diagnostics");
+    traces.push(trace);
+  });
+  let failure = "none";
+  t.mock.method(globalThis, "fetch", async (target: URL | string) => {
+    if (String(target) === siteverify) {
+      if (failure === "verify_http") return new Response(null, { status: 503 });
+      if (failure === "verify_fetch") throw new Error("redacted-fixture-exception");
+      if (failure === "verify_json") return new Response("redacted-fixture-response");
+      return Response.json({ success: true, hostname: new URL(origin).hostname, action: "careers_apply" });
+    }
+    if (String(target) === ats) {
+      if (failure === "ats_http") return new Response(null, { status: 503 });
+      const location = failure === "ats_bad_redirect" ? "https://example.test/" : redirected;
+      return new Response(null, { status: 302, headers: { Location: location } });
+    }
+    assert.equal(String(target), redirected);
+    return new Response(null, { status: 503 });
+  });
+
+  const brokenLimiter = { limit: async () => { throw new Error("redacted-fixture-exception"); } };
+  const scenarios = [
+    { overrides: { CAREERS_MODE: "off" }, code: "closed", stage: "configuration_readiness", reason: "intake_closed" },
+    { overrides: { ATS_WEB_APP_URL: redirected }, code: "not_configured", stage: "configuration_readiness", reason: "ATS_WEB_APP_URL:invalid" },
+    { overrides: { CAREERS_RATE_LIMITER: brokenLimiter }, code: "unavailable", stage: "rate_limiter", reason: "binding_call_failed" },
+    { failure: "verify_http", code: "verification_unavailable", stage: "turnstile_request", reason: "siteverify_http_error" },
+    { failure: "verify_fetch", code: "verification_unavailable", stage: "turnstile_request", reason: "siteverify_request_failed" },
+    { failure: "verify_json", code: "verification_unavailable", stage: "turnstile_result", reason: "siteverify_body_invalid" },
+    { failure: "ats_http", code: "ats_rejected", stage: "upstream_http_status", reason: "ats_http_error" },
+    { failure: "ats_redirect_http", code: "ats_rejected", stage: "upstream_http_status", reason: "ats_http_error" },
+  ];
+  for (const scenario of scenarios) {
+    failure = scenario.failure ?? "none";
+    const response = await careers.fetch(request(), { ...env, ...scenario.overrides });
+    assert.equal(response.status, 503);
+    assert.deepEqual(await response.json(), { success: false, code: scenario.code });
+    const trace = traces.at(-1)!;
+    assert.equal(Object.keys(trace.stages).length, 13);
+    assert.equal(trace.stages[scenario.stage]?.status, "FAIL");
+    assert.equal(trace.stages[scenario.stage]?.reason, scenario.reason);
+    assert.deepEqual(trace.stages.final_response, { status: "FAIL", reason: scenario.code, httpStatus: 503 });
+  }
+  assert.equal(traces.length, scenarios.length);
+  assert.equal(traces[0]?.stages.rate_limiter?.status, "SKIPPED");
+  assert.equal(traces.at(-1)?.stages.redirect_handling?.status, "PASS");
+
+  failure = "ats_bad_redirect";
+  assert.equal((await careers.fetch(request(), env)).status, 502);
+  assert.equal(traces.at(-1)?.stages.upstream_http_status?.httpStatus, 302);
+  assert.equal(traces.at(-1)?.stages.redirect_handling?.reason, "redirect_target_rejected");
+  const logs = JSON.stringify(traces);
+  assert.doesNotMatch(logs, /fixture-(?:ats|turnstile|token)|redacted-fixture|192\.0\.2\.9|qa@example\.test|Synthetic Applicant|synthetic\.pdf|base64|test-deployment|script\.googleusercontent\.com/);
+});

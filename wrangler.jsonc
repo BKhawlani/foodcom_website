@@ -10,7 +10,7 @@
   },
     "vars": {
     "ATS_SECRET_FIELD": "api_secret",
-    "ATS_WEB_APP_URL": "https://script.googleusercontent.com/macros/echo?user_content_key=AUkAhnTEI_x748AcrzwoGlrmiVUyEhhejBejy1h4g6d6oMB62jwf7SsNd3zXQ13e5vo2U_xW9BQX6FQqlB5lAgkyKBDpJNnyfLNvwCnGTzJyAyKIwSdJonm9YOOw9My4LzrM90YPkct6hbFFv7APMM9MSmezMpkpn5Y8f1n-SGfVJ1cGy56bAdh1ABKsBebfYzIOdI4gdXTzDyNQ-ikI1mCpm_DPrGw79Sheh-JBQKviGYlpsyjuzCy1pJFq2ujISGV3qYMwa9Pmdg36EmdSq9M-3kFeZlz0fg&lib=Mk3PxgJfc_aA33RWUkCYPEBJCJuAtjkKu",
+    "ATS_WEB_APP_URL": "https://script.google.com/macros/s/AKfycbyHsUroFCHBqKEfN7BI2VRpYWQW_OR8S7Es9fJeClqTZP-lMbBBgXfuXfrYB1AYZRcYRQ/exec",
     "CAREERS_ALLOWED_ORIGIN": "https://engbashar.com",
     "CAREERS_MODE": "live",
     "TURNSTILE_SITE_KEY": "0x4AAAAAAGnUjVGjg8Fni6cH"
