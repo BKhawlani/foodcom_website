@@ -24,24 +24,52 @@ function reject(status: number, code: string) {
   return reply(status, { success: false, code });
 }
 
-function configuration(env: Env, requestUrl: URL) {
-  const mode = env.CAREERS_MODE?.trim();
-  const siteKey = env.TURNSTILE_SITE_KEY?.trim();
-  if ((mode !== "synthetic" && mode !== "live") ||
-    !env.CAREERS_API_SECRET?.trim() || !env.TURNSTILE_SECRET_KEY?.trim() || !siteKey ||
-    !env.ATS_SECRET_FIELD || !/^[a-z][a-z0-9_]{0,39}$/i.test(env.ATS_SECRET_FIELD) ||
-    ["application", "file_name", "resume", "page_images", "turnstile_token", "c", "sid"].includes(env.ATS_SECRET_FIELD.toLowerCase()) ||
-    !env.CAREERS_RATE_LIMITER) return undefined;
-  const target = URL.parse(env.ATS_WEB_APP_URL ?? "");
-  const allowedOrigin = URL.parse(env.CAREERS_ALLOWED_ORIGIN ?? "");
-  if (!target || target.origin !== "https://script.google.com" || target.username || target.password ||
-    target.search || target.hash || !/^\/macros\/s\/[\w-]+\/exec$/.test(target.pathname) ||
-    !allowedOrigin || allowedOrigin.protocol !== "https:" || allowedOrigin.username || allowedOrigin.password ||
-    allowedOrigin.pathname !== "/" || allowedOrigin.search || allowedOrigin.hash ||
-    allowedOrigin.origin !== requestUrl.origin) return undefined;
+function nonblankText(value: unknown) {
+  return typeof value === "string" && value.trim() ? value : undefined;
+}
+
+function readinessCheck(value: unknown, valid: boolean, reason = "invalid") {
+  if (valid) return { status: "PASS" };
+  const missing = value == null || (typeof value === "string" && !value.trim());
+  return { status: "FAIL", reason: missing ? "missing" : reason };
+}
+
+function configuration(env: Env, requestUrl: URL, diagnose: boolean) {
+  const mode = nonblankText(env.CAREERS_MODE)?.trim();
+  const activeMode = mode === "synthetic" || mode === "live" ? mode : undefined;
+  const siteKey = nonblankText(env.TURNSTILE_SITE_KEY)?.trim();
+  const apiSecret = nonblankText(env.CAREERS_API_SECRET);
+  const turnstileSecret = nonblankText(env.TURNSTILE_SECRET_KEY);
+  const field = nonblankText(env.ATS_SECRET_FIELD);
+  const authField = field && /^[a-z][a-z0-9_]{0,39}$/i.test(field) &&
+    !["application", "file_name", "resume", "page_images", "turnstile_token", "c", "sid"].includes(field.toLowerCase())
+    ? field : undefined;
+  const limiter = env.CAREERS_RATE_LIMITER;
+  const atsUrl = URL.parse(nonblankText(env.ATS_WEB_APP_URL) ?? "");
+  const target = atsUrl && atsUrl.origin === "https://script.google.com" && !atsUrl.username && !atsUrl.password &&
+    !atsUrl.search && !atsUrl.hash && /^\/macros\/s\/[\w-]+\/exec$/.test(atsUrl.pathname) ? atsUrl : undefined;
+  const allowedOrigin = URL.parse(nonblankText(env.CAREERS_ALLOWED_ORIGIN) ?? "");
+  const validOrigin = allowedOrigin?.protocol === "https:" && !allowedOrigin.username && !allowedOrigin.password &&
+    allowedOrigin.pathname === "/" && !allowedOrigin.search && !allowedOrigin.hash;
+  const originMatches = validOrigin && allowedOrigin.origin === requestUrl.origin;
+
+  // Temporary diagnostics for the readiness GET. Log only statuses and fixed reason codes.
+  if (diagnose) {
+    console.info("careers_config_readiness", {
+      CAREERS_MODE: readinessCheck(env.CAREERS_MODE, Boolean(activeMode), mode === "off" ? "disabled" : "invalid"),
+      CAREERS_ALLOWED_ORIGIN: readinessCheck(env.CAREERS_ALLOWED_ORIGIN, originMatches, validOrigin ? "origin_mismatch" : "invalid"),
+      ATS_WEB_APP_URL: readinessCheck(env.ATS_WEB_APP_URL, Boolean(target)),
+      ATS_SECRET_FIELD: readinessCheck(env.ATS_SECRET_FIELD, Boolean(authField)),
+      TURNSTILE_SITE_KEY: readinessCheck(env.TURNSTILE_SITE_KEY, Boolean(siteKey)),
+      CAREERS_API_SECRET: readinessCheck(env.CAREERS_API_SECRET, Boolean(apiSecret)),
+      TURNSTILE_SECRET_KEY: readinessCheck(env.TURNSTILE_SECRET_KEY, Boolean(turnstileSecret)),
+      CAREERS_RATE_LIMITER: readinessCheck(limiter, Boolean(limiter)),
+    });
+  }
+
+  if (!activeMode || !target || !originMatches || !authField || !siteKey || !apiSecret || !turnstileSecret || !limiter) return undefined;
   return {
-    target, mode, limiter: env.CAREERS_RATE_LIMITER, authField: env.ATS_SECRET_FIELD,
-    apiSecret: env.CAREERS_API_SECRET, siteKey, turnstileSecret: env.TURNSTILE_SECRET_KEY,
+    target, mode: activeMode, limiter, authField, apiSecret, siteKey, turnstileSecret,
   };
 }
 
@@ -136,9 +164,9 @@ export default {
     if (url.pathname !== careersApi && url.pathname !== careersConfigApi) return reject(404, "not_found");
     const apply = url.pathname === careersApi;
     if (request.method !== (apply ? "POST" : "GET")) return reject(405, "method_not_allowed");
-    const mode = env.CAREERS_MODE?.trim();
-    if (!mode || mode === "off") return reject(503, "closed");
-    const config = configuration(env, url);
+    const mode = typeof env.CAREERS_MODE === "string" ? env.CAREERS_MODE.trim() : env.CAREERS_MODE;
+    const config = configuration(env, url, !apply);
+    if (mode == null || mode === "" || mode === "off") return reject(503, "closed");
     if (!config) return reject(503, "not_configured");
     if (!apply) return reply(200, { siteKey: config.siteKey, mode: config.mode });
     if (request.headers.get("Origin") !== url.origin) return reject(403, "origin");

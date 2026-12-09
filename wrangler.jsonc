@@ -16,7 +16,7 @@
     "TURNSTILE_SITE_KEY": "0x4AAAAAAGnUjVGjg8Fni6cH"
   },
   "ratelimits": [
-    { "name": "CAREERS_RATE_LIMITER", "namespace_id": "260912", "simple": { "limit": 5, "period": 60 } },
+    { "name": "CAREERS_RATE_LIMITER", "namespace_id": "260912", "simple": { "limit": 5, "period": 60 } }
     
   ]
 }
