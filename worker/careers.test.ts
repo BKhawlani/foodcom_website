@@ -67,6 +67,9 @@ test("static fallback and intake configuration fail closed", async () => {
   const wrongOrigin = await careers.fetch(config, { ...env, CAREERS_ALLOWED_ORIGIN: "https://foodcom.sa" });
   assert.equal(wrongOrigin.status, 503);
   assert.deepEqual(await wrongOrigin.json(), { success: false, code: "not_configured" });
+  const reservedAction = await careers.fetch(config, { ...env, ATS_SECRET_FIELD: "action" });
+  assert.equal(reservedAction.status, 503);
+  assert.deepEqual(await reservedAction.json(), { success: false, code: "not_configured" });
 });
 
 test("rejects cross-origin, rate-limited, oversized, wrong-format and non-synthetic applications before forwarding", async () => {
@@ -115,8 +118,10 @@ test("checks Turnstile hostname and action before forwarding, and only confirms 
   assert.deepEqual(await confirmed.json(), { success: true, application_id: "FC-QA-01", status: "RECEIVED" });
   assert.deepEqual(fetches, [siteverify, ats, redirected]);
   const first = forwarded!;
-  assert.equal((JSON.parse(first) as { api_secret: string }).api_secret, "fixture-ats");
-  assert.ok(!first.includes("fixture-token"));
+  const { application, file_name, resume, page_images } = await request().json() as Record<string, unknown>;
+  assert.deepEqual(JSON.parse(first), {
+    action: "submit_application", api_secret: "fixture-ats", application, file_name, resume, page_images,
+  });
   await careers.fetch(request({ turnstile_token: "fresh-token" }), env);
   assert.equal(forwarded, first);
   validReceipt = false;
@@ -183,4 +188,53 @@ test("submission diagnostics distinguish every 503 path without logging request 
   assert.equal(traces.at(-1)?.stages.redirect_handling?.reason, "redirect_target_rejected");
   const logs = JSON.stringify(traces);
   assert.doesNotMatch(logs, /fixture-(?:ats|turnstile|token)|redacted-fixture|192\.0\.2\.9|qa@example\.test|Synthetic Applicant|synthetic\.pdf|base64|test-deployment|script\.googleusercontent\.com/);
+});
+
+test("Apps Script HTTP 200 diagnostics capture only safe response flags and allowlisted codes", async (t) => {
+  type ResponseTrace = { stages: { upstream_response_validation: { reason: string; atsResponse: unknown } } };
+  const traces: ResponseTrace[] = [];
+  t.mock.method(console, "info", (trace: ResponseTrace) => { traces.push(trace); });
+  let upstreamBody: string;
+  t.mock.method(globalThis, "fetch", async (target: URL | string) => {
+    if (String(target) === siteverify) {
+      return Response.json({ success: true, hostname: new URL(origin).hostname, action: "careers_apply" });
+    }
+    assert.equal(String(target), ats);
+    return new Response(upstreamBody);
+  });
+
+  const scenarios = [
+    {
+      body: JSON.stringify({ success: false, error: { code: "INVALID_ACTION", message: "private-fixture-message" },
+        application_id: "private-fixture-id", status: "RECEIVED", duplicate: true }),
+      status: 422, code: "ats_rejected", reason: "ats_rejected",
+      summary: { validJson: true, success: false, errorCode: "invalid_action", applicationIdPresent: true, statusIsReceived: true, duplicate: true },
+    },
+    {
+      body: JSON.stringify({ success: false, code: "private-fixture-email@example.test", duplicate: false }),
+      status: 422, code: "ats_rejected", reason: "ats_rejected",
+      summary: { validJson: true, success: false, errorCode: "unrecognized", applicationIdPresent: false, statusIsReceived: false, duplicate: false },
+    },
+    {
+      body: JSON.stringify({ success: true, status: "private-fixture-status" }),
+      status: 502, code: "invalid_ats_response", reason: "invalid_receipt",
+      summary: { validJson: true, success: true, errorCode: null, applicationIdPresent: false, statusIsReceived: false, duplicate: null },
+    },
+    {
+      body: "{private-fixture-non-json",
+      status: 502, code: "ats_unavailable", reason: "ats_response_processing_failed",
+      summary: { validJson: false, success: null, errorCode: null, applicationIdPresent: false, statusIsReceived: false, duplicate: null },
+    },
+  ];
+  for (const scenario of scenarios) {
+    upstreamBody = scenario.body;
+    const response = await careers.fetch(request(), env);
+    assert.equal(response.status, scenario.status);
+    assert.deepEqual(await response.json(), { success: false, code: scenario.code });
+    const validation = traces.at(-1)?.stages.upstream_response_validation;
+    assert.equal(validation?.reason, scenario.reason);
+    assert.deepEqual(validation?.atsResponse, scenario.summary);
+  }
+  assert.equal(traces.length, scenarios.length);
+  assert.doesNotMatch(JSON.stringify(traces), /private-fixture|example\.test|fixture-(?:ats|turnstile|token)|synthetic\.pdf|base64/);
 });

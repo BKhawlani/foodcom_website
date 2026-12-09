@@ -70,7 +70,9 @@ test("verifies Turnstile, preserves ATS payload and idempotency, and rate-limits
     }
     if (String(target) === ats) {
       assert.equal(init.method, "POST");
-      assert.deepEqual(JSON.parse(init.body), { ...payload, api_secret: "private-ats-fixture" });
+      assert.deepEqual(JSON.parse(init.body), {
+        action: "submit_application", api_secret: "private-ats-fixture", ...payload,
+      });
       forwarded++;
       return new Response(null, { status: 302, headers: { Location: redirected } });
     }
@@ -97,7 +99,9 @@ test("verifies Turnstile, preserves ATS payload and idempotency, and rate-limits
   });
   assert.deepEqual(await call(configPath), { status: 200, json: { siteKey: "public-fixture", mode: "synthetic" } });
   for (const token of ["turnstile-fixture-one", "turnstile-fixture-two"]) {
-    const receipt = await call(applyPath, JSON.stringify({ ...payload, turnstile_token: token }));
+    const receipt = await call(applyPath, JSON.stringify({
+      ...payload, turnstile_token: token, action: "client-action", api_secret: "client-secret",
+    }));
     assert.deepEqual(receipt, { status: 200, json: { success: true, application_id: "FC-TEST", status: "RECEIVED" } });
   }
   assert.equal(forwarded, 2);

@@ -50,7 +50,7 @@ function configuration(env: CareersEnv, requestUrl: URL, platform: Platform, dia
   const turnstileSecret = nonblankText(env.TURNSTILE_SECRET_KEY);
   const field = nonblankText(env.ATS_SECRET_FIELD);
   const authField = field && /^[a-z][a-z0-9_]{0,39}$/i.test(field) &&
-    !["application", "file_name", "resume", "page_images", "turnstile_token", "c", "sid"].includes(field.toLowerCase())
+    !["action", "application", "file_name", "resume", "page_images", "turnstile_token", "c", "sid"].includes(field.toLowerCase())
     ? field : undefined;
   const limiter = platform.limit;
   const atsUrl = URL.parse(nonblankText(env.ATS_WEB_APP_URL) ?? "");
@@ -138,7 +138,31 @@ const submissionStages = [
 ] as const;
 type Stage = typeof submissionStages[number];
 type StageStatus = "PASS" | "FAIL" | "SKIPPED";
-type Mark = (stage: Stage, status: StageStatus, reason: string, httpStatus?: number) => void;
+type Mark = (stage: Stage, status: StageStatus, reason: string, detail?: number | AtsResponseDiagnostics) => void;
+
+const safeAtsErrorCodes = new Set([
+  "unauthorized", "forbidden", "authentication_failed", "invalid_secret", "missing_secret", "invalid_api_secret", "missing_api_secret",
+  "missing_action", "invalid_action", "unknown_action", "unsupported_action",
+  "invalid_request", "invalid_json", "invalid_payload", "invalid_application", "missing_required_fields",
+  "invalid_file_name", "invalid_resume", "missing_resume", "invalid_pdf", "invalid_page_images", "missing_page_images",
+  "duplicate", "duplicate_application", "idempotency_conflict", "storage_failed", "internal_error", "server_error",
+]);
+
+function atsResponseDiagnostics(value: unknown, validJson: boolean) {
+  const body = isRecord(value) ? value : undefined;
+  const error = body?.error;
+  const declaredCode = body?.code ?? body?.error_code ?? (isRecord(error) ? error.code : error);
+  const code = typeof declaredCode === "string" ? declaredCode.trim().toLowerCase() : undefined;
+  return {
+    validJson,
+    success: typeof body?.success === "boolean" ? body.success : null,
+    errorCode: code && safeAtsErrorCodes.has(code) ? code : declaredCode == null ? null : "unrecognized",
+    applicationIdPresent: body !== undefined && Object.hasOwn(body, "application_id"),
+    statusIsReceived: body?.status === "RECEIVED",
+    duplicate: typeof body?.duplicate === "boolean" ? body.duplicate : null,
+  };
+}
+type AtsResponseDiagnostics = ReturnType<typeof atsResponseDiagnostics>;
 
 function validateBody(value: unknown, mark: Mark) {
   if (!isRecord(value) || !isRecord(value.application) ||
@@ -339,9 +363,10 @@ async function submitApplication(request: CareersRequest, env: CareersEnv, url: 
   }
 
   let upstream: Response | undefined;
+  let atsResponse: AtsResponseDiagnostics | undefined;
   try {
     upstream = await forward(config.target, JSON.stringify({
-      ...application, [config.authField]: config.apiSecret,
+      action: "submit_application", [config.authField]: config.apiSecret, ...application,
     }), mark);
     mark("upstream_http_status", upstream.ok ? "PASS" : "FAIL",
       upstream.ok ? "ats_response_received" : "ats_http_error", upstream.status);
@@ -350,17 +375,20 @@ async function submitApplication(request: CareersRequest, env: CareersEnv, url: 
       const status = [400, 401, 409, 413, 422, 429, 503].includes(upstream.status) ? upstream.status : 502;
       return fail(status, "ats_rejected");
     }
+    // Temporary shape-only diagnostics for the successful HTTP response from Apps Script.
     const response = await readJson(upstream.body, 65_536);
+    atsResponse = atsResponseDiagnostics(response, true);
     if (isStoredApplication(response)) {
-      mark("upstream_response_validation", "PASS", "storage_confirmed");
+      mark("upstream_response_validation", "PASS", "storage_confirmed", atsResponse);
       mark("final_response", "PASS", "received", 200);
       return reply(200, { success: true, application_id: response.application_id, status: "RECEIVED" });
     }
     const rejected = isRecord(response) && response.success === false;
-    mark("upstream_response_validation", "FAIL", rejected ? "ats_rejected" : "invalid_receipt");
+    mark("upstream_response_validation", "FAIL", rejected ? "ats_rejected" : "invalid_receipt", atsResponse);
     return rejected ? fail(422, "ats_rejected") : fail(502, "invalid_ats_response");
   } catch {
-    if (upstream) mark("upstream_response_validation", "FAIL", "ats_response_processing_failed");
+    if (upstream) mark("upstream_response_validation", "FAIL", "ats_response_processing_failed",
+      upstream.ok ? atsResponse ?? atsResponseDiagnostics(undefined, false) : undefined);
     mark("caught_exceptions", "FAIL", upstream ? "ats_response_exception" : "ats_request_exception");
     return fail(502, "ats_unavailable");
   }
@@ -378,13 +406,14 @@ export async function handleCareers(request: CareersRequest, env: CareersEnv, pl
     return reply(200, { siteKey: config.siteKey, mode: config.mode });
   }
 
-  // Only fixed labels, response statuses and timing enter this record.
+  // Only fixed labels, response statuses, flags and timing enter this record.
   const start = Date.now();
-  const stages: Record<string, { status: StageStatus; reason: string; httpStatus?: number }> = Object.fromEntries(
+  const stages: Record<string, { status: StageStatus; reason: string; httpStatus?: number; atsResponse?: AtsResponseDiagnostics }> = Object.fromEntries(
     submissionStages.map(stage => [stage, { status: "SKIPPED", reason: "not_reached" }]),
   );
-  const mark: Mark = (stage, status, reason, httpStatus) => {
-    stages[stage] = { status, reason, ...(httpStatus === undefined ? {} : { httpStatus }) };
+  const mark: Mark = (stage, status, reason, detail) => {
+    const entry = { status, reason };
+    stages[stage] = typeof detail === "number" ? { ...entry, httpStatus: detail } : detail ? { ...entry, atsResponse: detail } : entry;
   };
   mark("caught_exceptions", "SKIPPED", "no_exception");
   try {
