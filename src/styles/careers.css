@@ -146,7 +146,6 @@
 }
 .careers-upload[data-dragging] { border-style: solid; background: var(--color-background-tint); }
 .careers-upload__actions { display: grid; grid-template-columns: fit-content(58%) minmax(0, 1fr); gap: var(--editorial-detail-gap); align-items: center; }
-.careers-upload progress { inline-size: 100%; accent-color: var(--color-brand-primary); }
 .careers .careers-file-summary, .careers #career-resume-help { font-size: .9375rem; }
 .careers-message-space { display: grid; min-inline-size: 0; }
 .careers-message-space > * { grid-area: 1 / 1; min-inline-size: 0; }

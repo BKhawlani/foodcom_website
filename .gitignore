@@ -1,6 +1,7 @@
 # Dependencies
 node_modules/
 design/
+docs/
 # Build output
 dist/
 .astro/

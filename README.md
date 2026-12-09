@@ -21,7 +21,7 @@ npm run preview
 npm exec -- playwright test
 ```
 
-The static build writes to `dist/`. The configured Playwright runner looks for specs in `tests/`, which currently has no persistent specs. The visual identity review contains a standalone browser comparison harness.
+The static build writes to `dist/`. Run the Careers submission tests against that build with `npx playwright test -c playwright.careers.config.ts`. The visual identity review contains a standalone browser comparison harness.
 
 ## Content and publication
 
@@ -29,7 +29,7 @@ The static build writes to `dist/`. The configured Playwright runner looks for s
 - The homepage contains About, operational planning, services, service priorities, and projects and partnerships. Each localized About route redirects to its homepage section. Careers and Contact retain dedicated routes.
 - Build-time canonical URLs use the supplied FOODCOM origin. Localized pages emit reciprocal hreflang, Open Graph metadata and Arabic `x-default`. Localized homepages identify the same organization in JSON-LD. These metadata URLs do not connect the domain.
 - The default build emits `noindex, follow` and omits the sitemap. After publication approval, `FOODCOM_INDEXABLE=true` enables indexing and generates `/sitemap.xml` for the four homepages and four Contact pages. Careers stays non-indexable while vacancies are pending. Redirects stay out of the sitemap.
-- [Wrangler configuration](wrangler.jsonc) points the `foodcom-catering` Worker at `./dist`. It contains no account identifier, custom domain, route, service binding or integration. Use a separately authorized FOODCOM account and project for any future release. This workspace is an independent directory.
+- [Wrangler configuration](wrangler.jsonc) deploys [the Careers Worker](worker/careers.ts) with the static `./dist` output. Only `/api/careers/*` is routed to the Worker first. Configure the approved FOODCOM account and runtime settings using the [deployment guide](CAREERS_DEPLOYMENT.md).
 - Review the remaining evidence and asset approvals in the [content migration report](docs/CONTENT_MIGRATION.md). Existing photographs are preserved in the workspace and should be checked for attribution, rights and visible branding before launch.
 
 ## Project documentation

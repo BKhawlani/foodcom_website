@@ -1,6 +1,6 @@
 ---
 import type { Locale } from "../../config/locales.ts";
-import { resumePreview } from "../../config/careers.ts";
+import { maxPageCount, maxResumeBytes } from "../../services/recruitment-contract.ts";
 import type { CareersCopy } from "../../i18n/careers.ts";
 import { localizedRegionOptions } from "../../i18n/region-options.ts";
 import RegionField from "./RegionField.astro";
@@ -16,16 +16,22 @@ const fields = [
 const messages = {
   choose: text.choose, replace: text.replace, required: text.required, invalidEmail: text.invalidEmail,
   invalidPhone: text.invalidPhone, invalidConsent: text.invalidConsent, oneFile: text.oneFile,
-  invalidType: text.invalidType, invalidSize: text.invalidSize, uploading: text.uploading,
+  invalidType: text.invalidType, invalidSize: text.invalidSize, invalidPdf: text.invalidPdf,
+  tooManyPages: text.tooManyPages, pageImagesTooLarge: text.pageImagesTooLarge,
+  preparing: text.preparing, verifying: text.verifying,
   submitting: text.submitting, success: text.success, offline: text.offline, failed: text.failed,
   retry: text.retry, submit: text.submit,
   noRegions: text.noRegions, invalidRegion: text.invalidRegion,
+  invalidRequest: text.invalidRequest, unavailable: text.serviceUnavailable, verificationFailed: text.verificationFailed,
+  conflict: text.conflict, requestTooLarge: text.requestTooLarge, invalidApplication: text.invalidApplication,
+  rateLimited: text.rateLimited, syntheticNotice: text.syntheticNotice,
 };
 const formatSize = new Intl.NumberFormat(locale, { style: "unit", unit: "megabyte", maximumFractionDigits: 1 });
+const formatPages = new Intl.NumberFormat(locale);
 ---
 
 <form class="careers-form" method="post" enctype="multipart/form-data" novalidate aria-labelledby="application-title"
-  data-careers-form data-locale={locale} data-messages={JSON.stringify(messages)} data-rules={JSON.stringify(resumePreview)}
+  data-careers-form data-locale={locale} data-messages={JSON.stringify(messages)}
   data-region-options={JSON.stringify(localizedRegionOptions(locale))}>
   <p class="careers-availability" id="careers-availability" data-careers-availability>{text.unavailable}</p>
   <fieldset disabled class="careers-form__fields">
@@ -52,12 +58,11 @@ const formatSize = new Intl.NumberFormat(locale, { style: "unit", unit: "megabyt
     </div>
     <div class="careers-upload careers-field--wide" data-careers-drop>
       <p id="career-resume-title"><strong>{text.resume}</strong></p>
-      <p id="career-resume-help">{text.drop} {text.formats}:
-        <bdi dir="ltr">{resumePreview.extensions.map((extension) => extension.slice(1).toUpperCase()).join(" / ")}</bdi>
-        {resumePreview.maxBytes && <span> · {text.maxSize} {formatSize.format(resumePreview.maxBytes / 1_000_000)}</span>}
+      <p id="career-resume-help">{text.drop} <bdi dir="ltr">PDF</bdi> ·
+        {text.maxSize} {formatSize.format(maxResumeBytes / 1_000_000)} · {text.maxPages} {formatPages.format(maxPageCount)}
       </p>
       <div class="careers-upload__actions">
-        <input class="sr-only" id="career-resume" name="resume" type="file" accept={resumePreview.extensions.join(",")}
+        <input class="sr-only" id="career-resume" name="resume" type="file" accept=".pdf,application/pdf"
           required aria-describedby="career-resume-help career-file-summary career-resume-error" />
         <label class="careers-file-button" for="career-resume">
           <span class="sr-only">{text.resume} </span>
@@ -72,13 +77,12 @@ const formatSize = new Intl.NumberFormat(locale, { style: "unit", unit: "megabyt
           <button class="careers-link" type="button" data-file-remove hidden>{text.remove}</button>
         </span>
       </div>
-      <FieldMessageSpace messages={[text.oneFile, text.invalidType, text.invalidSize]}>
+      <FieldMessageSpace messages={[text.oneFile, text.invalidType, text.invalidSize, text.invalidPdf, text.tooManyPages, text.pageImagesTooLarge]}>
         <p id="career-file-summary" class="careers-file-summary" role="status">
           <bdi data-file-name></bdi><span data-file-size></span>
         </p>
         <p id="career-resume-error" class="careers-error" data-error="resume" role="alert" hidden></p>
       </FieldMessageSpace>
-      <progress max="100" aria-label={text.uploading} hidden></progress>
     </div>
     <div class="careers-field careers-field--wide">
       <label class="careers-consent">
@@ -92,6 +96,7 @@ const formatSize = new Intl.NumberFormat(locale, { style: "unit", unit: "megabyt
     <button class="careers-submit" type="submit" aria-describedby="careers-availability" disabled>{text.submit}</button>
   </fieldset>
   <p class="careers-feedback" data-application-status role="status"></p>
+  <div data-careers-challenge></div>
   <p class="careers-feedback careers-error" data-application-error role="alert" tabindex="-1" hidden></p>
 </form>
 
@@ -99,5 +104,6 @@ const formatSize = new Intl.NumberFormat(locale, { style: "unit", unit: "megabyt
   import { getRecruitmentService } from "../../services/recruitment.ts";
   import { enhanceCareerApplication } from "../../scripts/careers-form.ts";
   const form = document.querySelector<HTMLFormElement>("[data-careers-form]");
-  if (form) enhanceCareerApplication(form, getRecruitmentService());
+  const challenge = form?.querySelector<HTMLElement>("[data-careers-challenge]");
+  if (form && challenge) enhanceCareerApplication(form, getRecruitmentService(challenge));
 </script>

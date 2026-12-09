@@ -1,4 +1,4 @@
-import type { JobOpening, UploadRules } from "../services/recruitment.ts";
+import type { JobOpening } from "../services/recruitment.ts";
 
 export const careerHero = {
   desktop: {
@@ -17,6 +17,4 @@ export const careerHero = {
   },
 };
 
-// Preview only. Confirm the real allowlist and size limit with the ATS owner.
-export const resumePreview: UploadRules = { extensions: [".pdf", ".docx"] };
 export const jobOpenings: readonly JobOpening[] = [];

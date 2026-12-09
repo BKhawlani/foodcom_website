@@ -1,12 +1,15 @@
 import type { Locale } from "../config/locales.ts";
 import type { CareersCopy } from "../i18n/careers.ts";
 import type { RegionOption } from "../i18n/region-options.ts";
-import type { RecruitmentService, SubmissionProgress, UploadRules } from "../services/recruitment.ts";
+import type { RecruitmentService, SubmissionPhase } from "../services/recruitment.ts";
 import { enhanceRegionField } from "./region-field.ts";
+import { hasPdfSignature, resumeFileIssue } from "../services/resume-validation.ts";
 
 type FormMessages = Pick<CareersCopy, "choose" | "replace" | "required" | "invalidEmail" | "invalidPhone"
-  | "invalidConsent" | "oneFile" | "invalidType" | "invalidSize" | "uploading" | "submitting" | "success"
-  | "offline" | "failed" | "retry" | "noRegions" | "invalidRegion">;
+  | "invalidConsent" | "oneFile" | "invalidType" | "invalidSize" | "invalidPdf" | "tooManyPages"
+  | "pageImagesTooLarge" | "preparing" | "verifying" | "submitting" | "success" | "offline" | "failed"
+  | "invalidRequest" | "unavailable" | "verificationFailed" | "conflict" | "requestTooLarge" | "invalidApplication"
+  | "rateLimited" | "syntheticNotice" | "retry" | "noRegions" | "invalidRegion">;
 
 function normalizePhone(value: string) {
   const digits = value.trim().replace(/[٠-٩۰-۹]/g, (digit) => String(digit.charCodeAt(0) & 15));
@@ -15,10 +18,9 @@ function normalizePhone(value: string) {
   return /^\+[1-9]\d{6,14}$/.test(international) ? international : undefined;
 }
 
-export function enhanceCareerApplication(form: HTMLFormElement, service?: RecruitmentService) {
+export function enhanceCareerApplication(form: HTMLFormElement, ready: Promise<RecruitmentService | undefined>) {
   const locale = form.dataset.locale as Locale;
   const text = JSON.parse(form.dataset.messages!) as FormMessages;
-  const rules = JSON.parse(form.dataset.rules!) as UploadRules;
   const regions = JSON.parse(form.dataset.regionOptions!) as RegionOption[];
   const nationality = enhanceRegionField(form.querySelector<HTMLElement>('[data-region-field="nationality"]')!, regions, locale, text);
   const country = enhanceRegionField(form.querySelector<HTMLElement>('[data-region-field="country"]')!, regions, locale, text);
@@ -39,7 +41,6 @@ export function enhanceCareerApplication(form: HTMLFormElement, service?: Recrui
   const remove = form.querySelector<HTMLButtonElement>("[data-file-remove]")!;
   const fileName = form.querySelector("[data-file-name]")!;
   const fileSize = form.querySelector("[data-file-size]")!;
-  const progress = form.querySelector("progress")!;
   const status = form.querySelector<HTMLElement>("[data-application-status]")!;
   const alert = form.querySelector<HTMLElement>("[data-application-error]")!;
   let file: File | undefined;
@@ -48,6 +49,12 @@ export function enhanceCareerApplication(form: HTMLFormElement, service?: Recrui
   let attemptKey: string | undefined;
   let busy = false;
   let accepted = false;
+  let service: RecruitmentService | undefined;
+
+  function resetAttempt() {
+    attemptKey = undefined;
+    service?.discard();
+  }
 
   function error(field: HTMLInputElement, message = "") {
     const output = form.querySelector<HTMLElement>(`[data-error="${field.name}"]`)!;
@@ -61,13 +68,9 @@ export function enhanceCareerApplication(form: HTMLFormElement, service?: Recrui
     else field.removeAttribute("aria-invalid");
   }
 
-  function changeFile(files: readonly File[]) {
-    attemptKey = undefined;
-    const candidate = files[0];
-    fileProblem = files.length > 1 ? text.oneFile : candidate && !rules.extensions.some((extension) =>
-      candidate.name.toLowerCase().endsWith(extension)) ? text.invalidType : candidate &&
-      (!candidate.size || (rules.maxBytes !== undefined && candidate.size > rules.maxBytes)) ? text.invalidSize : "";
-    file = fileProblem ? undefined : candidate;
+  function showFile(candidate?: File, problem = "") {
+    fileProblem = problem;
+    file = candidate;
     if (!file) resume.value = "";
     fileName.textContent = file?.name ?? "";
     if (file) fileName.setAttribute("title", file.name);
@@ -76,6 +79,20 @@ export function enhanceCareerApplication(form: HTMLFormElement, service?: Recrui
     picker.textContent = file ? text.replace : text.choose;
     remove.hidden = !file;
     error(resume, fileProblem);
+  }
+
+  function changeFile(files: readonly File[]) {
+    resetAttempt();
+    const candidate = files[0];
+    const issue = candidate && resumeFileIssue(candidate);
+    if (files.length > 1) return showFile(undefined, text.oneFile);
+    if (issue) return showFile(undefined, text[issue]);
+    showFile(candidate);
+    if (candidate) {
+      void hasPdfSignature(candidate).catch(() => false).then((valid) => {
+        if (!valid && file === candidate && !busy) showFile(undefined, text.invalidPdf);
+      });
+    }
   }
 
   resume.addEventListener("change", () => changeFile(Array.from(resume.files ?? [])));
@@ -110,7 +127,7 @@ export function enhanceCareerApplication(form: HTMLFormElement, service?: Recrui
     if (!busy && !accepted) error(field, message(field));
   });
   form.addEventListener("input", (event) => {
-    attemptKey = undefined;
+    resetAttempt();
     if (event.target === preferred) jobId = undefined;
     if (event.target instanceof HTMLInputElement && event.target.name && event.target !== resume && event.target.hasAttribute("aria-invalid")) {
       error(event.target);
@@ -121,16 +138,12 @@ export function enhanceCareerApplication(form: HTMLFormElement, service?: Recrui
       if (busy || accepted) return;
       if (link.dataset.careerJob || jobId) preferred.value = link.dataset.jobTitle ?? "";
       jobId = link.dataset.careerJob;
-      attemptKey = undefined;
+      resetAttempt();
     });
   }
 
-  function update(update: SubmissionProgress) {
-    status.textContent = update.phase === "uploading" ? text.uploading : text.submitting;
-    progress.hidden = update.phase !== "uploading";
-    if (update.phase === "uploading" && typeof update.percent === "number" && Number.isFinite(update.percent)) {
-      progress.value = Math.min(100, Math.max(0, update.percent));
-    } else progress.removeAttribute("value");
+  function update(phase: SubmissionPhase) {
+    status.textContent = text[phase];
   }
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
@@ -150,7 +163,8 @@ export function enhanceCareerApplication(form: HTMLFormElement, service?: Recrui
     busy = true;
     fieldset.disabled = true;
     fieldset.setAttribute("aria-busy", "true");
-    update({ phase: "submitting" });
+    let applicationId = "";
+    let invalidResume = false;
     try {
       attemptKey ??= crypto.randomUUID();
       const result = await service.submit({
@@ -160,17 +174,22 @@ export function enhanceCareerApplication(form: HTMLFormElement, service?: Recrui
         ...(city.value.trim() ? { city: city.value.trim() } : {}),
         preferredField: preferred.value.trim(), ...(jobId ? { jobId } : {}), resume: file, consent: true, locale,
       }, { attemptKey, onProgress: (next) => { if (busy) update(next); } });
-      accepted = result.kind === "stored";
-      if (!accepted) alert.textContent = result.kind === "network-error" ? text.offline : text.failed;
+      if (result.kind === "stored") {
+        accepted = true;
+        applicationId = result.applicationId;
+      } else if (result.kind === "invalid-resume") {
+        invalidResume = true;
+        showFile(undefined, text[result.issue]);
+      } else alert.textContent = text[result.message];
     } catch {
       alert.textContent = navigator.onLine ? text.failed : text.offline;
     } finally {
       busy = false;
       fieldset.removeAttribute("aria-busy");
-      progress.hidden = true;
       fieldset.disabled = accepted;
-      status.textContent = accepted ? text.success : "";
-      if (!accepted) {
+      status.textContent = accepted ? `${text.success} ${applicationId}` : "";
+      if (invalidResume) resume.focus();
+      else if (!accepted) {
         submit.textContent = text.retry;
         alert.hidden = false;
         alert.focus();
@@ -178,10 +197,16 @@ export function enhanceCareerApplication(form: HTMLFormElement, service?: Recrui
     }
   });
 
-  if (service) {
-    form.querySelector<HTMLElement>("[data-careers-availability]")!.hidden = true;
-    submit.removeAttribute("aria-describedby");
+  void ready.then((configured) => {
+    if (!configured) return;
+    service = configured;
+    const availability = form.querySelector<HTMLElement>("[data-careers-availability]")!;
+    if (service.mode === "synthetic") availability.textContent = text.syntheticNotice;
+    else {
+      availability.hidden = true;
+      submit.removeAttribute("aria-describedby");
+    }
     submit.disabled = false;
-  }
+  });
   fieldset.disabled = false;
 }
