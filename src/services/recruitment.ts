@@ -47,19 +47,25 @@ export interface RecruitmentService {
   discard(): void;
 }
 
-export async function getRecruitmentService(container: HTMLElement): Promise<RecruitmentService | undefined> {
+export type RecruitmentReadiness =
+  | { kind: "ready"; service: RecruitmentService }
+  | { kind: "closed" | "unavailable" };
+
+export async function getRecruitmentService(container: HTMLElement): Promise<RecruitmentReadiness> {
   let settings: unknown;
   try {
     const response = await fetch(careersConfigApi, { cache: "no-store", signal: AbortSignal.timeout(8_000) });
-    if (!response.ok) return undefined;
     settings = await response.json();
-  } catch { return undefined; }
-  if (!isRecord(settings) || typeof settings.siteKey !== "string" || !settings.siteKey ||
-    (settings.mode !== "synthetic" && settings.mode !== "live")) return undefined;
+    if (!response.ok) {
+      return { kind: response.status === 503 && isRecord(settings) && settings.code === "closed" ? "closed" : "unavailable" };
+    }
+  } catch { return { kind: "unavailable" }; }
+  if (!isRecord(settings) || typeof settings.siteKey !== "string" || !settings.siteKey.trim() ||
+    (settings.mode !== "synthetic" && settings.mode !== "live")) return { kind: "unavailable" };
   const { siteKey } = settings;
   let prepared: { key: string; body: string } | undefined;
 
-  return {
+  const service: RecruitmentService = {
     mode: settings.mode,
     discard() { prepared = undefined; },
     async submit(application, { attemptKey, onProgress }) {
@@ -88,7 +94,7 @@ export async function getRecruitmentService(container: HTMLElement): Promise<Rec
       }
       onProgress("verifying");
       let token: string;
-      try { token = await getTurnstileToken(container, siteKey); }
+      try { token = await getTurnstileToken(container, siteKey, application.locale); }
       catch { return { kind: "rejected", message: "verificationFailed" }; }
       onProgress("submitting");
       // The application bytes stay identical on retry. Turnstile tokens are single-use.
@@ -108,4 +114,5 @@ export async function getRecruitmentService(container: HTMLElement): Promise<Rec
       } catch { return { kind: "rejected", message: navigator.onLine ? "unavailable" : "offline" }; }
     },
   };
+  return { kind: "ready", service };
 }

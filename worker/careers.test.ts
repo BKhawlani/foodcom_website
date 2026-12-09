@@ -56,12 +56,17 @@ test("static fallback and intake configuration fail closed", async () => {
   assert.equal(closed.status, 503);
   const unavailable = await careers.fetch(config, { ...env, TURNSTILE_SECRET_KEY: "" });
   assert.equal(unavailable.status, 503);
+  assert.deepEqual(await unavailable.json(), { success: false, code: "not_configured" });
   const applyClosed = await careers.fetch(request(), { ...env, CAREERS_MODE: "off" });
   assert.equal(applyClosed.status, 503);
   assert.deepEqual(await applyClosed.json(), { success: false, code: "closed" });
   const available = await careers.fetch(config, env);
   assert.equal(available.headers.get("Cache-Control"), "no-store");
   assert.deepEqual(await available.json(), { siteKey: "fixture-public", mode: "synthetic" });
+  assert.equal((await careers.fetch(config, { ...env, CAREERS_ALLOWED_ORIGIN: origin + "/" })).status, 200);
+  const wrongOrigin = await careers.fetch(config, { ...env, CAREERS_ALLOWED_ORIGIN: "https://foodcom.sa" });
+  assert.equal(wrongOrigin.status, 503);
+  assert.deepEqual(await wrongOrigin.json(), { success: false, code: "not_configured" });
 });
 
 test("rejects cross-origin, rate-limited, oversized, wrong-format and non-synthetic applications before forwarding", async () => {

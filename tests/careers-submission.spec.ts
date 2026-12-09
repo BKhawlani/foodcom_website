@@ -61,9 +61,16 @@ for (const locale of locales) {
       await page.goto(`/${locale}/careers/`);
       await expect(page.locator("html")).toHaveAttribute("lang", locale);
       await expect(page.locator("html")).toHaveAttribute("dir", locale === "ar" ? "rtl" : "ltr");
-      await expect(page.locator("[type=submit]")).toBeEnabled();
+      const submit = page.locator("[type=submit]");
+      await expect(submit).toBeDisabled();
       await expect(page.locator("#career-resume")).toHaveAttribute("accept", ".pdf,application/pdf");
       expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+      await fill(page);
+      await expect(submit).toBeDisabled();
+      await page.locator("#career-resume").setInputFiles(syntheticPdf(1));
+      await expect(submit).toBeEnabled();
+      await page.locator("[name=consent]").uncheck();
+      await expect(submit).toBeDisabled();
     }
   });
 }
@@ -72,6 +79,52 @@ test("unconfigured static preview keeps submission disabled", async ({ page }) =
   await page.goto("/en/careers/");
   await expect(page.locator("#career-fullName")).toBeEnabled();
   await expect(page.locator("[type=submit]")).toBeDisabled();
+});
+
+test("configuration errors remain distinguishable from a deliberate closure", async ({ page }) => {
+  let code = "not_configured";
+  await page.route("**/api/careers/config", route => route.fulfill({ status: 503, json: { success: false, code } }));
+  await page.goto("/en/careers/");
+  const availability = page.locator("[data-careers-availability]");
+  await expect(availability).toContainText("temporarily unavailable");
+  await expect(page.locator("[type=submit]")).toBeDisabled();
+  code = "closed";
+  await page.reload();
+  await expect(availability).toContainText("currently closed");
+  await expect(page.locator("[type=submit]")).toBeDisabled();
+});
+
+test("a bad PDF signature and an unselected region each block submission", async ({ page }) => {
+  await testServices(page);
+  await page.goto("/en/careers/");
+  await fill(page);
+  const submit = page.locator("[type=submit]");
+  const file = page.locator("#career-resume");
+  await file.setInputFiles({ ...syntheticPdf(1), buffer: Buffer.from("bad signature") });
+  await expect(page.locator("#career-resume-error")).toContainText("could not be read");
+  await expect(submit).toBeDisabled();
+  await file.setInputFiles(syntheticPdf(1));
+  await expect(submit).toBeEnabled();
+  const country = page.locator("#career-country");
+  await country.fill("Unselected");
+  await expect(submit).toBeDisabled();
+  await country.press("Escape");
+  await expect(submit).toBeEnabled();
+});
+
+test("a failed Turnstile initialization never sends an application", async ({ page }) => {
+  await testServices(page);
+  await page.route("https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit", route => route.abort("failed"));
+  let posts = 0;
+  await page.route("**/api/careers/apply", async route => { posts++; await route.abort(); });
+  await page.goto("/en/careers/");
+  await fill(page);
+  await page.locator("#career-resume").setInputFiles(syntheticPdf(1));
+  const submit = page.locator("[type=submit]");
+  await submit.click();
+  await expect(page.locator("[data-application-error]")).toContainText("security check could not be completed");
+  await expect(submit).toBeEnabled();
+  expect(posts).toBe(0);
 });
 
 test("rejects DOCX, MIME mismatch, oversized PDF, bad signature and six-page PDF", async ({ page }) => {

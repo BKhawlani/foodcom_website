@@ -24,7 +24,7 @@ const messages = {
   noRegions: text.noRegions, invalidRegion: text.invalidRegion,
   invalidRequest: text.invalidRequest, unavailable: text.serviceUnavailable, verificationFailed: text.verificationFailed,
   conflict: text.conflict, requestTooLarge: text.requestTooLarge, invalidApplication: text.invalidApplication,
-  rateLimited: text.rateLimited, syntheticNotice: text.syntheticNotice,
+  rateLimited: text.rateLimited, syntheticNotice: text.syntheticNotice, checkingAvailability: text.checkingAvailability,
 };
 const formatSize = new Intl.NumberFormat(locale, { style: "unit", unit: "megabyte", maximumFractionDigits: 1 });
 const formatPages = new Intl.NumberFormat(locale);
@@ -33,7 +33,7 @@ const formatPages = new Intl.NumberFormat(locale);
 <form class="careers-form" method="post" enctype="multipart/form-data" novalidate aria-labelledby="application-title"
   data-careers-form data-locale={locale} data-messages={JSON.stringify(messages)}
   data-region-options={JSON.stringify(localizedRegionOptions(locale))}>
-  <p class="careers-availability" id="careers-availability" data-careers-availability>{text.unavailable}</p>
+  <p class="careers-availability" id="careers-availability" data-careers-availability role="status">{text.unavailable}</p>
   <fieldset disabled class="careers-form__fields">
     <p id="careers-residence" class="sr-only">{text.currentResidence}</p>
     {fields.map(({ name, label, ...attributes }) => (<>

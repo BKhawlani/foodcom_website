@@ -14,6 +14,7 @@
   "name": "Ad soyad",
   "email": "E-posta adresi",
   "phone": "Telefon numarası",
+  "checkingAvailability": "Başvuru durumu kontrol ediliyor…",
   "phoneHelp": "Cep telefonu numaranızı ülke koduyla birlikte girin.",
   "preferred": "Pozisyon veya mesleki alan",
   "nationality": "Uyruk",

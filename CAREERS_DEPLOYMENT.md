@@ -42,3 +42,11 @@ The Astro build stays static. The Worker entry point in `wrangler.jsonc` handles
 5. Switch `CAREERS_MODE` back to `off` when controlled testing ends. Before accepting real applicants, obtain approval for the ATS destination and privacy/retention terms, set the approved public origin and matching widget, and change the runtime mode to `live`.
 
 The PDF cap is 5,000,000 bytes and five pages. PNGs are rendered at about 150 DPI and capped at 10,000,000 bytes combined before Base64 encoding. Unusually large pages are rendered at a lower scale to cap canvas memory. The request cap includes Base64 and JSON overhead.
+
+## Diagnose a disabled submit button
+
+Send a read-only `GET /api/careers/config` request from the same hostname as the form. The browser uses this endpoint for readiness. A `GET /api/careers/apply` response of HTTP 405 confirms routing only.
+
+- **200** with `siteKey` and `mode` means the Worker has its required runtime configuration. The button becomes available when the required inputs, consent, and PDF selection pass the browser checks. PDF parsing and rendering and a fresh Turnstile challenge still have to succeed before application data is sent.
+- **503 `closed`** means `CAREERS_MODE` is off or unset.
+- **503 `not_configured`** means an enabled mode is missing a required setting or a binding, or its origin or ATS URL is invalid. For the website on `https://engbashar.com`, the Worker runtime value of `CAREERS_ALLOWED_ORIGIN` must be that origin. Configure the Turnstile widget to allow `engbashar.com` and use its matching site key and secret. Check the rest of the settings in the table above. The frontend obtains its public site key at request time, so Astro needs no public build variable for Turnstile.

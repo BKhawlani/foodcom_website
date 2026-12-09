@@ -14,6 +14,7 @@
   "name": "Nama lengkap",
   "email": "Alamat email",
   "phone": "Nomor telepon",
+  "checkingAvailability": "Memeriksa apakah penerimaan lamaran dibuka…",
   "phoneHelp": "Masukkan nomor ponsel Anda beserta kode negara.",
   "preferred": "Posisi atau bidang pekerjaan",
   "nationality": "Kewarganegaraan",

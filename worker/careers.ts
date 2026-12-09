@@ -25,18 +25,23 @@ function reject(status: number, code: string) {
 }
 
 function configuration(env: Env, requestUrl: URL) {
-  if ((env.CAREERS_MODE !== "synthetic" && env.CAREERS_MODE !== "live") ||
-    !env.CAREERS_API_SECRET?.trim() || !env.TURNSTILE_SECRET_KEY?.trim() || !env.TURNSTILE_SITE_KEY?.trim() ||
+  const mode = env.CAREERS_MODE?.trim();
+  const siteKey = env.TURNSTILE_SITE_KEY?.trim();
+  if ((mode !== "synthetic" && mode !== "live") ||
+    !env.CAREERS_API_SECRET?.trim() || !env.TURNSTILE_SECRET_KEY?.trim() || !siteKey ||
     !env.ATS_SECRET_FIELD || !/^[a-z][a-z0-9_]{0,39}$/i.test(env.ATS_SECRET_FIELD) ||
     ["application", "file_name", "resume", "page_images", "turnstile_token", "c", "sid"].includes(env.ATS_SECRET_FIELD.toLowerCase()) ||
     !env.CAREERS_RATE_LIMITER) return undefined;
   const target = URL.parse(env.ATS_WEB_APP_URL ?? "");
+  const allowedOrigin = URL.parse(env.CAREERS_ALLOWED_ORIGIN ?? "");
   if (!target || target.origin !== "https://script.google.com" || target.username || target.password ||
     target.search || target.hash || !/^\/macros\/s\/[\w-]+\/exec$/.test(target.pathname) ||
-    requestUrl.protocol !== "https:" || env.CAREERS_ALLOWED_ORIGIN !== requestUrl.origin) return undefined;
+    !allowedOrigin || allowedOrigin.protocol !== "https:" || allowedOrigin.username || allowedOrigin.password ||
+    allowedOrigin.pathname !== "/" || allowedOrigin.search || allowedOrigin.hash ||
+    allowedOrigin.origin !== requestUrl.origin) return undefined;
   return {
-    target, mode: env.CAREERS_MODE, limiter: env.CAREERS_RATE_LIMITER, authField: env.ATS_SECRET_FIELD,
-    apiSecret: env.CAREERS_API_SECRET, siteKey: env.TURNSTILE_SITE_KEY, turnstileSecret: env.TURNSTILE_SECRET_KEY,
+    target, mode, limiter: env.CAREERS_RATE_LIMITER, authField: env.ATS_SECRET_FIELD,
+    apiSecret: env.CAREERS_API_SECRET, siteKey, turnstileSecret: env.TURNSTILE_SECRET_KEY,
   };
 }
 
@@ -131,8 +136,10 @@ export default {
     if (url.pathname !== careersApi && url.pathname !== careersConfigApi) return reject(404, "not_found");
     const apply = url.pathname === careersApi;
     if (request.method !== (apply ? "POST" : "GET")) return reject(405, "method_not_allowed");
+    const mode = env.CAREERS_MODE?.trim();
+    if (!mode || mode === "off") return reject(503, "closed");
     const config = configuration(env, url);
-    if (!config) return reject(503, "closed");
+    if (!config) return reject(503, "not_configured");
     if (!apply) return reply(200, { siteKey: config.siteKey, mode: config.mode });
     if (request.headers.get("Origin") !== url.origin) return reject(403, "origin");
     if (request.headers.get("Content-Type")?.split(";")[0]?.trim().toLowerCase() !== "application/json") {

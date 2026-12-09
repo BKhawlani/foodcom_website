@@ -33,10 +33,12 @@ export function enhanceRegionField(
     else input.removeAttribute("aria-invalid");
   }
 
+  const isValid = () => !input.value.trim() || Boolean(value.value);
+
   function validate() {
-    const invalid = Boolean(input.value.trim()) && !value.value;
-    showError(invalid);
-    return !invalid;
+    const valid = isValid();
+    showError(!valid);
+    return valid;
   }
 
   function highlight(index: number) {
@@ -83,8 +85,12 @@ export function enhanceRegionField(
   }
 
   function choose(option?: RegionOption) {
+    const previousText = input.value;
+    const code = option?.code ?? "";
+    const unchangedCode = value.value === code;
     input.value = option?.label ?? "";
-    setValue(option?.code ?? "");
+    setValue(code);
+    if (unchangedCode && previousText !== input.value) input.dispatchEvent(new Event("change", { bubbles: true }));
     showError(false);
     close();
   }
@@ -127,5 +133,5 @@ export function enhanceRegionField(
     if (option) choose(option);
   });
 
-  return { input, value, validate };
+  return { input, value, isValid, validate };
 }

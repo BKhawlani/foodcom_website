@@ -1,7 +1,7 @@
 import type { Locale } from "../config/locales.ts";
 import type { CareersCopy } from "../i18n/careers.ts";
 import type { RegionOption } from "../i18n/region-options.ts";
-import type { RecruitmentService, SubmissionPhase } from "../services/recruitment.ts";
+import type { RecruitmentReadiness, RecruitmentService, SubmissionPhase } from "../services/recruitment.ts";
 import { enhanceRegionField } from "./region-field.ts";
 import { hasPdfSignature, resumeFileIssue } from "../services/resume-validation.ts";
 
@@ -9,7 +9,7 @@ type FormMessages = Pick<CareersCopy, "choose" | "replace" | "required" | "inval
   | "invalidConsent" | "oneFile" | "invalidType" | "invalidSize" | "invalidPdf" | "tooManyPages"
   | "pageImagesTooLarge" | "preparing" | "verifying" | "submitting" | "success" | "offline" | "failed"
   | "invalidRequest" | "unavailable" | "verificationFailed" | "conflict" | "requestTooLarge" | "invalidApplication"
-  | "rateLimited" | "syntheticNotice" | "retry" | "noRegions" | "invalidRegion">;
+  | "rateLimited" | "syntheticNotice" | "retry" | "noRegions" | "invalidRegion" | "checkingAvailability">;
 
 function normalizePhone(value: string) {
   const digits = value.trim().replace(/[٠-٩۰-۹]/g, (digit) => String(digit.charCodeAt(0) & 15));
@@ -18,7 +18,7 @@ function normalizePhone(value: string) {
   return /^\+[1-9]\d{6,14}$/.test(international) ? international : undefined;
 }
 
-export function enhanceCareerApplication(form: HTMLFormElement, ready: Promise<RecruitmentService | undefined>) {
+export function enhanceCareerApplication(form: HTMLFormElement, ready: Promise<RecruitmentReadiness>) {
   const locale = form.dataset.locale as Locale;
   const text = JSON.parse(form.dataset.messages!) as FormMessages;
   const regions = JSON.parse(form.dataset.regionOptions!) as RegionOption[];
@@ -43,13 +43,22 @@ export function enhanceCareerApplication(form: HTMLFormElement, ready: Promise<R
   const fileSize = form.querySelector("[data-file-size]")!;
   const status = form.querySelector<HTMLElement>("[data-application-status]")!;
   const alert = form.querySelector<HTMLElement>("[data-application-error]")!;
+  const availability = form.querySelector<HTMLElement>("[data-careers-availability]")!;
+  const requiredFields = [fullName, email, phone, resume, consent];
   let file: File | undefined;
+  let fileReady = false;
+  let selection = 0;
   let fileProblem = "";
   let jobId: string | undefined;
   let attemptKey: string | undefined;
   let busy = false;
   let accepted = false;
   let service: RecruitmentService | undefined;
+
+  function syncSubmit() {
+    submit.disabled = !service || busy || accepted || !fileReady ||
+      requiredFields.some((field) => message(field)) || !nationality.isValid() || !country.isValid();
+  }
 
   function resetAttempt() {
     attemptKey = undefined;
@@ -71,6 +80,7 @@ export function enhanceCareerApplication(form: HTMLFormElement, ready: Promise<R
   function showFile(candidate?: File, problem = "") {
     fileProblem = problem;
     file = candidate;
+    fileReady = false;
     if (!file) resume.value = "";
     fileName.textContent = file?.name ?? "";
     if (file) fileName.setAttribute("title", file.name);
@@ -79,10 +89,12 @@ export function enhanceCareerApplication(form: HTMLFormElement, ready: Promise<R
     picker.textContent = file ? text.replace : text.choose;
     remove.hidden = !file;
     error(resume, fileProblem);
+    syncSubmit();
   }
 
   function changeFile(files: readonly File[]) {
     resetAttempt();
+    const selected = ++selection;
     const candidate = files[0];
     const issue = candidate && resumeFileIssue(candidate);
     if (files.length > 1) return showFile(undefined, text.oneFile);
@@ -90,7 +102,12 @@ export function enhanceCareerApplication(form: HTMLFormElement, ready: Promise<R
     showFile(candidate);
     if (candidate) {
       void hasPdfSignature(candidate).catch(() => false).then((valid) => {
-        if (!valid && file === candidate && !busy) showFile(undefined, text.invalidPdf);
+        if (selected !== selection || file !== candidate) return;
+        if (!valid) showFile(undefined, text.invalidPdf);
+        else {
+          fileReady = true;
+          syncSubmit();
+        }
       });
     }
   }
@@ -117,14 +134,20 @@ export function enhanceCareerApplication(form: HTMLFormElement, ready: Promise<R
 
   function message(field: HTMLInputElement) {
     if (field === consent) return consent.checked ? "" : text.invalidConsent;
-    if (field === resume) return file ? "" : fileProblem || text.oneFile;
+    if (field === resume) return fileReady ? "" : fileProblem || text.oneFile;
     if (!field.value.trim()) return text.required;
-    if (field === email && email.validity.typeMismatch) return text.invalidEmail;
+    if (field === email) {
+      if (email.validity.typeMismatch) return text.invalidEmail;
+      if (service?.mode === "synthetic" && !email.value.trim().toLowerCase().endsWith("@example.test")) return text.invalidEmail;
+    }
     if (field === phone && !normalizePhone(phone.value)) return text.invalidPhone;
     return "";
   }
   for (const field of [fullName, email, phone]) field.addEventListener("blur", () => {
-    if (!busy && !accepted) error(field, message(field));
+    if (!busy && !accepted) {
+      error(field, message(field));
+      syncSubmit();
+    }
   });
   form.addEventListener("input", (event) => {
     resetAttempt();
@@ -132,7 +155,9 @@ export function enhanceCareerApplication(form: HTMLFormElement, ready: Promise<R
     if (event.target instanceof HTMLInputElement && event.target.name && event.target !== resume && event.target.hasAttribute("aria-invalid")) {
       error(event.target);
     }
+    syncSubmit();
   });
+  form.addEventListener("change", syncSubmit);
   for (const link of document.querySelectorAll<HTMLAnchorElement>("[data-career-job], [data-general-application]")) {
     link.addEventListener("click", () => {
       if (busy || accepted) return;
@@ -149,7 +174,7 @@ export function enhanceCareerApplication(form: HTMLFormElement, ready: Promise<R
     event.preventDefault();
     if (!service || busy || accepted) return;
     alert.hidden = true;
-    const errors = [fullName, email, phone, resume, consent].map((field) => {
+    const errors = requiredFields.map((field) => {
       const problem = message(field);
       error(field, problem);
       return problem ? field : undefined;
@@ -158,9 +183,10 @@ export function enhanceCareerApplication(form: HTMLFormElement, ready: Promise<R
     const invalidCountry = country.validate() ? undefined : country.input;
     const invalid = [errors[0], invalidNationality, errors[1], errors[2], invalidCountry, ...errors.slice(3)].find(Boolean);
     const internationalPhone = normalizePhone(phone.value);
-    if (invalid || !file || !internationalPhone) { invalid?.focus(); return; }
+    if (invalid || !file || !fileReady || !internationalPhone) { invalid?.focus(); return; }
 
     busy = true;
+    syncSubmit();
     fieldset.disabled = true;
     fieldset.setAttribute("aria-busy", "true");
     let applicationId = "";
@@ -187,6 +213,7 @@ export function enhanceCareerApplication(form: HTMLFormElement, ready: Promise<R
       busy = false;
       fieldset.removeAttribute("aria-busy");
       fieldset.disabled = accepted;
+      syncSubmit();
       status.textContent = accepted ? `${text.success} ${applicationId}` : "";
       if (invalidResume) resume.focus();
       else if (!accepted) {
@@ -197,16 +224,20 @@ export function enhanceCareerApplication(form: HTMLFormElement, ready: Promise<R
     }
   });
 
-  void ready.then((configured) => {
-    if (!configured) return;
-    service = configured;
-    const availability = form.querySelector<HTMLElement>("[data-careers-availability]")!;
+  const closedNotice = availability.textContent;
+  availability.textContent = text.checkingAvailability;
+  void ready.then((readiness) => {
+    if (readiness.kind !== "ready") {
+      availability.textContent = readiness.kind === "closed" ? closedNotice : text.unavailable;
+      return;
+    }
+    service = readiness.service;
     if (service.mode === "synthetic") availability.textContent = text.syntheticNotice;
     else {
       availability.hidden = true;
       submit.removeAttribute("aria-describedby");
     }
-    submit.disabled = false;
+    syncSubmit();
   });
   fieldset.disabled = false;
 }
