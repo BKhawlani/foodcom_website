@@ -23,13 +23,15 @@ npm exec -- playwright test
 
 The static build writes to `dist/`. Run the Careers submission tests against that build with `npx playwright test -c playwright.careers.config.ts`. The visual identity review contains a standalone browser comparison harness.
 
+To run the production Express service locally, copy `.env.example` to `.env`, build with `npm run build`, then use `npm start`. The default port is `10000`. `npm run test:server` runs the Render HTTP and Cloudflare Worker tests against the built output. See the [Render deployment guide](CAREERS_DEPLOYMENT.md#render-web-service).
+
 ## Content and publication
 
 - Keep company identity and contact facts in [company.ts](src/config/company.ts). Localized copy lives in `src/content/{ar,en,tr,id}/`. Confirm capacity, certifications, project profiles, clients, partners, jobs, phone and physical address before adding them.
 - The homepage contains About, operational planning, services, service priorities, and projects and partnerships. Each localized About route redirects to its homepage section. Careers and Contact retain dedicated routes.
 - Build-time canonical URLs use the supplied FOODCOM origin. Localized pages emit reciprocal hreflang, Open Graph metadata and Arabic `x-default`. Localized homepages identify the same organization in JSON-LD. These metadata URLs do not connect the domain.
 - The default build emits `noindex, follow` and omits the sitemap. After publication approval, `FOODCOM_INDEXABLE=true` enables indexing and generates `/sitemap.xml` for the four homepages and four Contact pages. Careers stays non-indexable while vacancies are pending. Redirects stay out of the sitemap.
-- [Wrangler configuration](wrangler.jsonc) deploys [the Careers Worker](worker/careers.ts) with the static `./dist` output. Only `/api/careers/*` is routed to the Worker first. Configure the approved FOODCOM account and runtime settings using the [deployment guide](CAREERS_DEPLOYMENT.md).
+- The [Express entry point](server/index.mjs) serves `dist/` and runs the two Careers endpoints on Render. The retained [Wrangler configuration](wrangler.jsonc) and [Worker entry point](worker/careers.ts) remain available for Cloudflare. Both hosts use the same Careers handler.
 - Review the remaining evidence and asset approvals in the [content migration report](docs/CONTENT_MIGRATION.md). Existing photographs are preserved in the workspace and should be checked for attribution, rights and visible branding before launch.
 
 ## Project documentation
