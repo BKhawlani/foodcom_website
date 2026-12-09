@@ -1,0 +1,2973 @@
+{
+  "method": "Playwright with headless Chromium and two touch contacts dispatched through Chrome DevTools Protocol. The physical laptop touchscreen and its GPU/driver were not tested.",
+  "paint": {
+    "method": "Captured the first frame of the inward pinch in the Arabic 1280px viewport at the same visual viewport geometry in every treatment. Mean RGB channel value over a fixed upper-viewport crop, on a 0–255 scale.",
+    "scale": 3.4775075912475586,
+    "offsetTop": 101,
+    "offsetLeft": 646,
+    "scrollY": 0,
+    "meanChannelValue": {
+      "original": 129.77,
+      "withoutBackdropFilter": 73.29,
+      "withoutStickyPosition": 129.74,
+      "replacement": 73.54,
+      "production": 73.54
+    },
+    "visualComparison": "foodcom-touch-pinch-comparison.png"
+  },
+  "baseline": {
+    "laptop-ar": {
+      "compositorFrames": 246,
+      "stages": [
+        {
+          "name": "pinch-out-top",
+          "before": {
+            "y": 0,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 0,
+            "scale": 1.6476556062698364,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "samples": 93,
+          "minScale": 1,
+          "maxScale": 1.6476556062698364,
+          "frameCount": 66,
+          "viewportEvents": 13,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              128
+            ],
+            [
+              "left",
+              0,
+              300
+            ],
+            [
+              "y",
+              0,
+              0
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-in-top",
+          "before": {
+            "y": 0,
+            "scale": 1.6476556062698364,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 34,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "samples": 131,
+          "minScale": 1,
+          "maxScale": 1.6476556062698364,
+          "frameCount": 107,
+          "viewportEvents": 9,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              128
+            ],
+            [
+              "left",
+              0,
+              300
+            ],
+            [
+              "y",
+              0,
+              34
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-out-white",
+          "before": {
+            "y": 929,
+            "scale": 1,
+            "end": 840,
+            "state": "floating"
+          },
+          "after": {
+            "y": 929,
+            "scale": 1.6476556062698364,
+            "end": 840,
+            "state": "floating"
+          },
+          "samples": 134,
+          "minScale": 1,
+          "maxScale": 1.6476556062698364,
+          "frameCount": 100,
+          "viewportEvents": 12,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              128
+            ],
+            [
+              "left",
+              0,
+              187
+            ],
+            [
+              "y",
+              929,
+              929
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-in-white",
+          "before": {
+            "y": 929,
+            "scale": 1.6476556062698364,
+            "end": 840,
+            "state": "floating"
+          },
+          "after": {
+            "y": 962,
+            "scale": 1,
+            "end": 840,
+            "state": "floating"
+          },
+          "samples": 123,
+          "minScale": 1,
+          "maxScale": 1.6476556062698364,
+          "frameCount": 96,
+          "viewportEvents": 11,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              128
+            ],
+            [
+              "left",
+              0,
+              181
+            ],
+            [
+              "y",
+              929,
+              962
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-out-one-finger-remains",
+          "before": {
+            "y": 1092,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 962,
+            "scale": 1.2543087005615234,
+            "end": 840,
+            "state": "floating"
+          },
+          "samples": 207,
+          "minScale": 1,
+          "maxScale": 1.2543087005615234,
+          "frameCount": 168,
+          "viewportEvents": 13,
+          "mutations": [
+            {
+              "type": "header-mutation",
+              "time": 7751,
+              "y": 1054,
+              "x": 0,
+              "scale": 1.2543087005615234,
+              "top": 0,
+              "left": 24,
+              "original": "TOP_TRANSPARENT",
+              "floating": "floating",
+              "background": "rgba(0, 0, 0, 0)",
+              "floatingPaint": "visible"
+            }
+          ],
+          "bounds": [
+            [
+              "top",
+              0,
+              84
+            ],
+            [
+              "left",
+              0,
+              97
+            ],
+            [
+              "y",
+              962,
+              1092
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "after-gesture-settled",
+          "before": {
+            "y": 962,
+            "scale": 1,
+            "end": 840,
+            "state": "floating"
+          },
+          "after": {
+            "y": 962,
+            "scale": 1,
+            "end": 840,
+            "state": "floating"
+          },
+          "samples": 28,
+          "minScale": 1,
+          "maxScale": 1,
+          "frameCount": 28,
+          "viewportEvents": 0,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              0
+            ],
+            [
+              "left",
+              0,
+              0
+            ],
+            [
+              "y",
+              962,
+              962
+            ]
+          ],
+          "peakTouchCount": 0
+        }
+      ]
+    },
+    "laptop-en": {
+      "compositorFrames": 333,
+      "stages": [
+        {
+          "name": "pinch-out-top",
+          "before": {
+            "y": 0,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 0,
+            "scale": 1.6476556062698364,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "samples": 122,
+          "minScale": 1,
+          "maxScale": 1.6476556062698364,
+          "frameCount": 96,
+          "viewportEvents": 12,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              128
+            ],
+            [
+              "left",
+              0,
+              300
+            ],
+            [
+              "y",
+              0,
+              0
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-in-top",
+          "before": {
+            "y": 0,
+            "scale": 1.6476556062698364,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 34,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "samples": 125,
+          "minScale": 1,
+          "maxScale": 1.6476556062698364,
+          "frameCount": 101,
+          "viewportEvents": 9,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              128
+            ],
+            [
+              "left",
+              0,
+              300
+            ],
+            [
+              "y",
+              0,
+              34
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-out-white",
+          "before": {
+            "y": 929,
+            "scale": 1,
+            "end": 840,
+            "state": "floating"
+          },
+          "after": {
+            "y": 929,
+            "scale": 1.6476556062698364,
+            "end": 840,
+            "state": "floating"
+          },
+          "samples": 130,
+          "minScale": 1,
+          "maxScale": 1.6476556062698364,
+          "frameCount": 96,
+          "viewportEvents": 12,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              128
+            ],
+            [
+              "left",
+              0,
+              187
+            ],
+            [
+              "y",
+              929,
+              929
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-in-white",
+          "before": {
+            "y": 929,
+            "scale": 1.6476556062698364,
+            "end": 840,
+            "state": "floating"
+          },
+          "after": {
+            "y": 962,
+            "scale": 1,
+            "end": 840,
+            "state": "floating"
+          },
+          "samples": 117,
+          "minScale": 1,
+          "maxScale": 1.6476556062698364,
+          "frameCount": 96,
+          "viewportEvents": 8,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              128
+            ],
+            [
+              "left",
+              0,
+              181
+            ],
+            [
+              "y",
+              929,
+              962
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-out-one-finger-remains",
+          "before": {
+            "y": 1092,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 962,
+            "scale": 1.2543087005615234,
+            "end": 840,
+            "state": "floating"
+          },
+          "samples": 196,
+          "minScale": 1,
+          "maxScale": 1.2543087005615234,
+          "frameCount": 156,
+          "viewportEvents": 13,
+          "mutations": [
+            {
+              "type": "header-mutation",
+              "time": 5719,
+              "y": 1054,
+              "x": 0,
+              "scale": 1.2543087005615234,
+              "top": 0,
+              "left": 24,
+              "original": "TOP_TRANSPARENT",
+              "floating": "floating",
+              "background": "rgba(0, 0, 0, 0)",
+              "floatingPaint": "visible"
+            }
+          ],
+          "bounds": [
+            [
+              "top",
+              0,
+              84
+            ],
+            [
+              "left",
+              0,
+              97
+            ],
+            [
+              "y",
+              962,
+              1092
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "after-gesture-settled",
+          "before": {
+            "y": 962,
+            "scale": 1,
+            "end": 840,
+            "state": "floating"
+          },
+          "after": {
+            "y": 962,
+            "scale": 1,
+            "end": 840,
+            "state": "floating"
+          },
+          "samples": 29,
+          "minScale": 1,
+          "maxScale": 1,
+          "frameCount": 29,
+          "viewportEvents": 0,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              0
+            ],
+            [
+              "left",
+              0,
+              0
+            ],
+            [
+              "y",
+              962,
+              962
+            ]
+          ],
+          "peakTouchCount": 0
+        }
+      ]
+    },
+    "mobile-ar": {
+      "compositorFrames": 350,
+      "stages": [
+        {
+          "name": "pinch-out-top",
+          "before": {
+            "y": 0,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 0,
+            "scale": 2.9515650272369385,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "samples": 114,
+          "minScale": 1,
+          "maxScale": 2.9515650272369385,
+          "frameCount": 88,
+          "viewportEvents": 12,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              133
+            ],
+            [
+              "left",
+              0,
+              190
+            ],
+            [
+              "y",
+              0,
+              0
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-in-top",
+          "before": {
+            "y": 0,
+            "scale": 2.9515650272369385,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 65,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "samples": 126,
+          "minScale": 1,
+          "maxScale": 2.9515650272369385,
+          "frameCount": 89,
+          "viewportEvents": 12,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              133
+            ],
+            [
+              "left",
+              0,
+              190
+            ],
+            [
+              "y",
+              0,
+              65
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-out-white",
+          "before": {
+            "y": 964,
+            "scale": 1,
+            "end": 844,
+            "state": "floating"
+          },
+          "after": {
+            "y": 964,
+            "scale": 2.9515650272369385,
+            "end": 844,
+            "state": "floating"
+          },
+          "samples": 122,
+          "minScale": 1,
+          "maxScale": 2.9515650272369385,
+          "frameCount": 90,
+          "viewportEvents": 17,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              133
+            ],
+            [
+              "left",
+              0,
+              52
+            ],
+            [
+              "y",
+              964,
+              964
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-in-white",
+          "before": {
+            "y": 964,
+            "scale": 2.9515650272369385,
+            "end": 844,
+            "state": "floating"
+          },
+          "after": {
+            "y": 1029,
+            "scale": 1,
+            "end": 844,
+            "state": "floating"
+          },
+          "samples": 123,
+          "minScale": 1,
+          "maxScale": 2.9515650272369385,
+          "frameCount": 90,
+          "viewportEvents": 16,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              133
+            ],
+            [
+              "left",
+              0,
+              53
+            ],
+            [
+              "y",
+              964,
+              1029
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-out-one-finger-remains",
+          "before": {
+            "y": 1159,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 1042,
+            "scale": 1.9329485893249512,
+            "end": 844,
+            "state": "floating"
+          },
+          "samples": 211,
+          "minScale": 1,
+          "maxScale": 1.9329485893249512,
+          "frameCount": 171,
+          "viewportEvents": 10,
+          "mutations": [
+            {
+              "type": "header-mutation",
+              "time": 5338,
+              "y": 1134,
+              "x": 0,
+              "scale": 1.9329485893249512,
+              "top": 0,
+              "left": 24,
+              "original": "TOP_TRANSPARENT",
+              "floating": "floating",
+              "background": "rgba(0, 0, 0, 0)",
+              "floatingPaint": "visible"
+            }
+          ],
+          "bounds": [
+            [
+              "top",
+              0,
+              145
+            ],
+            [
+              "left",
+              0,
+              52
+            ],
+            [
+              "y",
+              1042,
+              1159
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "after-gesture-settled",
+          "before": {
+            "y": 1042,
+            "scale": 1,
+            "end": 844,
+            "state": "floating"
+          },
+          "after": {
+            "y": 1042,
+            "scale": 1,
+            "end": 844,
+            "state": "floating"
+          },
+          "samples": 28,
+          "minScale": 1,
+          "maxScale": 1,
+          "frameCount": 28,
+          "viewportEvents": 0,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              0
+            ],
+            [
+              "left",
+              0,
+              0
+            ],
+            [
+              "y",
+              1042,
+              1042
+            ]
+          ],
+          "peakTouchCount": 0
+        }
+      ]
+    },
+    "mobile-en": {
+      "compositorFrames": 245,
+      "stages": [
+        {
+          "name": "pinch-out-top",
+          "before": {
+            "y": 0,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 0,
+            "scale": 2.9515650272369385,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "samples": 123,
+          "minScale": 1,
+          "maxScale": 2.9515650272369385,
+          "frameCount": 93,
+          "viewportEvents": 15,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              133
+            ],
+            [
+              "left",
+              0,
+              190
+            ],
+            [
+              "y",
+              0,
+              0
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-in-top",
+          "before": {
+            "y": 0,
+            "scale": 2.9515650272369385,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 65,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "samples": 135,
+          "minScale": 1,
+          "maxScale": 2.9515650272369385,
+          "frameCount": 94,
+          "viewportEvents": 15,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              133
+            ],
+            [
+              "left",
+              0,
+              190
+            ],
+            [
+              "y",
+              0,
+              65
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-out-white",
+          "before": {
+            "y": 964,
+            "scale": 1,
+            "end": 844,
+            "state": "floating"
+          },
+          "after": {
+            "y": 964,
+            "scale": 2.9515650272369385,
+            "end": 844,
+            "state": "floating"
+          },
+          "samples": 121,
+          "minScale": 1,
+          "maxScale": 2.9515650272369385,
+          "frameCount": 96,
+          "viewportEvents": 12,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              133
+            ],
+            [
+              "left",
+              0,
+              52
+            ],
+            [
+              "y",
+              964,
+              964
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-in-white",
+          "before": {
+            "y": 964,
+            "scale": 2.9515650272369385,
+            "end": 844,
+            "state": "floating"
+          },
+          "after": {
+            "y": 1029,
+            "scale": 1,
+            "end": 844,
+            "state": "floating"
+          },
+          "samples": 121,
+          "minScale": 1,
+          "maxScale": 2.9515650272369385,
+          "frameCount": 96,
+          "viewportEvents": 12,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              133
+            ],
+            [
+              "left",
+              0,
+              53
+            ],
+            [
+              "y",
+              964,
+              1029
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-out-one-finger-remains",
+          "before": {
+            "y": 1159,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 1042,
+            "scale": 1.9329485893249512,
+            "end": 844,
+            "state": "floating"
+          },
+          "samples": 198,
+          "minScale": 1,
+          "maxScale": 1.9329485893249512,
+          "frameCount": 152,
+          "viewportEvents": 12,
+          "mutations": [
+            {
+              "type": "header-mutation",
+              "time": 5369,
+              "y": 1134,
+              "x": 0,
+              "scale": 1.9329485893249512,
+              "top": 0,
+              "left": 24,
+              "original": "TOP_TRANSPARENT",
+              "floating": "floating",
+              "background": "rgba(0, 0, 0, 0)",
+              "floatingPaint": "visible"
+            }
+          ],
+          "bounds": [
+            [
+              "top",
+              0,
+              145
+            ],
+            [
+              "left",
+              0,
+              52
+            ],
+            [
+              "y",
+              1042,
+              1159
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "after-gesture-settled",
+          "before": {
+            "y": 1042,
+            "scale": 1,
+            "end": 844,
+            "state": "floating"
+          },
+          "after": {
+            "y": 1042,
+            "scale": 1,
+            "end": 844,
+            "state": "floating"
+          },
+          "samples": 29,
+          "minScale": 1,
+          "maxScale": 1,
+          "frameCount": 29,
+          "viewportEvents": 0,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              0
+            ],
+            [
+              "left",
+              0,
+              0
+            ],
+            [
+              "y",
+              1042,
+              1042
+            ]
+          ],
+          "peakTouchCount": 0
+        }
+      ]
+    }
+  },
+  "final": {
+    "laptop-ar": {
+      "compositorFrames": 283,
+      "stages": [
+        {
+          "name": "pinch-out-top",
+          "before": {
+            "y": 0,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 0,
+            "scale": 1.6476556062698364,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "samples": 92,
+          "minScale": 1,
+          "maxScale": 1.6476556062698364,
+          "frameCount": 66,
+          "viewportEvents": 12,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              128
+            ],
+            [
+              "left",
+              0,
+              300
+            ],
+            [
+              "y",
+              0,
+              0
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-in-top",
+          "before": {
+            "y": 0,
+            "scale": 1.6476556062698364,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 34,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "samples": 118,
+          "minScale": 1,
+          "maxScale": 1.6476556062698364,
+          "frameCount": 94,
+          "viewportEvents": 9,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              128
+            ],
+            [
+              "left",
+              0,
+              300
+            ],
+            [
+              "y",
+              0,
+              34
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-out-white",
+          "before": {
+            "y": 929,
+            "scale": 1,
+            "end": 840,
+            "state": "floating"
+          },
+          "after": {
+            "y": 929,
+            "scale": 1.6476556062698364,
+            "end": 840,
+            "state": "floating"
+          },
+          "samples": 131,
+          "minScale": 1,
+          "maxScale": 1.6476556062698364,
+          "frameCount": 97,
+          "viewportEvents": 12,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              128
+            ],
+            [
+              "left",
+              0,
+              187
+            ],
+            [
+              "y",
+              929,
+              929
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-in-white",
+          "before": {
+            "y": 929,
+            "scale": 1.6476556062698364,
+            "end": 840,
+            "state": "floating"
+          },
+          "after": {
+            "y": 962,
+            "scale": 1,
+            "end": 840,
+            "state": "floating"
+          },
+          "samples": 122,
+          "minScale": 1,
+          "maxScale": 1.6476556062698364,
+          "frameCount": 97,
+          "viewportEvents": 9,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              128
+            ],
+            [
+              "left",
+              0,
+              181
+            ],
+            [
+              "y",
+              929,
+              962
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-out-one-finger-remains",
+          "before": {
+            "y": 1092,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 962,
+            "scale": 1.2543087005615234,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "samples": 204,
+          "minScale": 1,
+          "maxScale": 1.2543087005615234,
+          "frameCount": 166,
+          "viewportEvents": 13,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              84
+            ],
+            [
+              "left",
+              0,
+              97
+            ],
+            [
+              "y",
+              962,
+              1092
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "after-gesture-settled",
+          "before": {
+            "y": 962,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 962,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "samples": 29,
+          "minScale": 1,
+          "maxScale": 1,
+          "frameCount": 29,
+          "viewportEvents": 0,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              0
+            ],
+            [
+              "left",
+              0,
+              0
+            ],
+            [
+              "y",
+              962,
+              962
+            ]
+          ],
+          "peakTouchCount": 0
+        }
+      ]
+    },
+    "laptop-en": {
+      "compositorFrames": 163,
+      "stages": [
+        {
+          "name": "pinch-out-top",
+          "before": {
+            "y": 0,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 0,
+            "scale": 1.6476556062698364,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "samples": 118,
+          "minScale": 1,
+          "maxScale": 1.6476556062698364,
+          "frameCount": 91,
+          "viewportEvents": 13,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              128
+            ],
+            [
+              "left",
+              0,
+              300
+            ],
+            [
+              "y",
+              0,
+              0
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-in-top",
+          "before": {
+            "y": 0,
+            "scale": 1.6476556062698364,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 34,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "samples": 126,
+          "minScale": 1,
+          "maxScale": 1.6476556062698364,
+          "frameCount": 99,
+          "viewportEvents": 10,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              128
+            ],
+            [
+              "left",
+              0,
+              300
+            ],
+            [
+              "y",
+              0,
+              34
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-out-white",
+          "before": {
+            "y": 929,
+            "scale": 1,
+            "end": 840,
+            "state": "floating"
+          },
+          "after": {
+            "y": 929,
+            "scale": 1.6476556062698364,
+            "end": 840,
+            "state": "floating"
+          },
+          "samples": 128,
+          "minScale": 1,
+          "maxScale": 1.6476556062698364,
+          "frameCount": 94,
+          "viewportEvents": 12,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              128
+            ],
+            [
+              "left",
+              0,
+              187
+            ],
+            [
+              "y",
+              929,
+              929
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-in-white",
+          "before": {
+            "y": 929,
+            "scale": 1.6476556062698364,
+            "end": 840,
+            "state": "floating"
+          },
+          "after": {
+            "y": 962,
+            "scale": 1,
+            "end": 840,
+            "state": "floating"
+          },
+          "samples": 124,
+          "minScale": 1,
+          "maxScale": 1.6476556062698364,
+          "frameCount": 98,
+          "viewportEvents": 10,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              128
+            ],
+            [
+              "left",
+              0,
+              181
+            ],
+            [
+              "y",
+              929,
+              962
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-out-one-finger-remains",
+          "before": {
+            "y": 1092,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 962,
+            "scale": 1.2543087005615234,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "samples": 197,
+          "minScale": 1,
+          "maxScale": 1.2543087005615234,
+          "frameCount": 159,
+          "viewportEvents": 13,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              84
+            ],
+            [
+              "left",
+              0,
+              97
+            ],
+            [
+              "y",
+              962,
+              1092
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "after-gesture-settled",
+          "before": {
+            "y": 962,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 962,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "samples": 30,
+          "minScale": 1,
+          "maxScale": 1,
+          "frameCount": 30,
+          "viewportEvents": 0,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              0
+            ],
+            [
+              "left",
+              0,
+              0
+            ],
+            [
+              "y",
+              962,
+              962
+            ]
+          ],
+          "peakTouchCount": 0
+        }
+      ]
+    },
+    "laptop-tr": {
+      "compositorFrames": 212,
+      "stages": [
+        {
+          "name": "pinch-out-top",
+          "before": {
+            "y": 0,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 0,
+            "scale": 1.6476556062698364,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "samples": 123,
+          "minScale": 1,
+          "maxScale": 1.6476556062698364,
+          "frameCount": 96,
+          "viewportEvents": 13,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              128
+            ],
+            [
+              "left",
+              0,
+              300
+            ],
+            [
+              "y",
+              0,
+              0
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-in-top",
+          "before": {
+            "y": 0,
+            "scale": 1.6476556062698364,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 34,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "samples": 123,
+          "minScale": 1,
+          "maxScale": 1.6476556062698364,
+          "frameCount": 97,
+          "viewportEvents": 10,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              128
+            ],
+            [
+              "left",
+              0,
+              300
+            ],
+            [
+              "y",
+              0,
+              34
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-out-white",
+          "before": {
+            "y": 929,
+            "scale": 1,
+            "end": 840,
+            "state": "floating"
+          },
+          "after": {
+            "y": 929,
+            "scale": 1.6476556062698364,
+            "end": 840,
+            "state": "floating"
+          },
+          "samples": 138,
+          "minScale": 1,
+          "maxScale": 1.6476556062698364,
+          "frameCount": 104,
+          "viewportEvents": 12,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              128
+            ],
+            [
+              "left",
+              0,
+              187
+            ],
+            [
+              "y",
+              929,
+              929
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-in-white",
+          "before": {
+            "y": 929,
+            "scale": 1.6476556062698364,
+            "end": 840,
+            "state": "floating"
+          },
+          "after": {
+            "y": 962,
+            "scale": 1,
+            "end": 840,
+            "state": "floating"
+          },
+          "samples": 130,
+          "minScale": 1,
+          "maxScale": 1.6476556062698364,
+          "frameCount": 105,
+          "viewportEvents": 9,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              128
+            ],
+            [
+              "left",
+              0,
+              181
+            ],
+            [
+              "y",
+              929,
+              962
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-out-one-finger-remains",
+          "before": {
+            "y": 1092,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 962,
+            "scale": 1.2543087005615234,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "samples": 209,
+          "minScale": 1,
+          "maxScale": 1.2543087005615234,
+          "frameCount": 170,
+          "viewportEvents": 13,
+          "mutations": [
+            {
+              "type": "header-mutation",
+              "time": 5424,
+              "y": 1092,
+              "x": 0,
+              "scale": 1,
+              "top": 0,
+              "left": 0,
+              "original": "TOP_TRANSPARENT",
+              "floating": "floating-hidden",
+              "background": "rgba(0, 0, 0, 0)",
+              "floatingPaint": "hidden"
+            }
+          ],
+          "bounds": [
+            [
+              "top",
+              0,
+              84
+            ],
+            [
+              "left",
+              0,
+              97
+            ],
+            [
+              "y",
+              962,
+              1092
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "after-gesture-settled",
+          "before": {
+            "y": 962,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 962,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "samples": 28,
+          "minScale": 1,
+          "maxScale": 1,
+          "frameCount": 28,
+          "viewportEvents": 0,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              0
+            ],
+            [
+              "left",
+              0,
+              0
+            ],
+            [
+              "y",
+              962,
+              962
+            ]
+          ],
+          "peakTouchCount": 0
+        }
+      ]
+    },
+    "laptop-id": {
+      "compositorFrames": 307,
+      "stages": [
+        {
+          "name": "pinch-out-top",
+          "before": {
+            "y": 0,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 0,
+            "scale": 1.6476556062698364,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "samples": 129,
+          "minScale": 1,
+          "maxScale": 1.6476556062698364,
+          "frameCount": 103,
+          "viewportEvents": 12,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              128
+            ],
+            [
+              "left",
+              0,
+              300
+            ],
+            [
+              "y",
+              0,
+              0
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-in-top",
+          "before": {
+            "y": 0,
+            "scale": 1.6476556062698364,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 34,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "samples": 130,
+          "minScale": 1,
+          "maxScale": 1.6476556062698364,
+          "frameCount": 108,
+          "viewportEvents": 8,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              128
+            ],
+            [
+              "left",
+              0,
+              300
+            ],
+            [
+              "y",
+              0,
+              34
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-out-white",
+          "before": {
+            "y": 929,
+            "scale": 1,
+            "end": 840,
+            "state": "floating"
+          },
+          "after": {
+            "y": 929,
+            "scale": 1.6476556062698364,
+            "end": 840,
+            "state": "floating"
+          },
+          "samples": 124,
+          "minScale": 1,
+          "maxScale": 1.6476556062698364,
+          "frameCount": 90,
+          "viewportEvents": 12,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              128
+            ],
+            [
+              "left",
+              0,
+              187
+            ],
+            [
+              "y",
+              929,
+              929
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-in-white",
+          "before": {
+            "y": 929,
+            "scale": 1.6476556062698364,
+            "end": 840,
+            "state": "floating"
+          },
+          "after": {
+            "y": 962,
+            "scale": 1,
+            "end": 840,
+            "state": "floating"
+          },
+          "samples": 119,
+          "minScale": 1,
+          "maxScale": 1.6476556062698364,
+          "frameCount": 97,
+          "viewportEvents": 8,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              128
+            ],
+            [
+              "left",
+              0,
+              181
+            ],
+            [
+              "y",
+              929,
+              962
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-out-one-finger-remains",
+          "before": {
+            "y": 1092,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 962,
+            "scale": 1.2543087005615234,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "samples": 197,
+          "minScale": 1,
+          "maxScale": 1.2543087005615234,
+          "frameCount": 158,
+          "viewportEvents": 13,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              84
+            ],
+            [
+              "left",
+              0,
+              97
+            ],
+            [
+              "y",
+              962,
+              1092
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "after-gesture-settled",
+          "before": {
+            "y": 962,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 962,
+            "scale": 1,
+            "end": 840,
+            "state": "floating-hidden"
+          },
+          "samples": 30,
+          "minScale": 1,
+          "maxScale": 1,
+          "frameCount": 30,
+          "viewportEvents": 0,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              0
+            ],
+            [
+              "left",
+              0,
+              0
+            ],
+            [
+              "y",
+              962,
+              962
+            ]
+          ],
+          "peakTouchCount": 0
+        }
+      ]
+    },
+    "mobile-ar": {
+      "compositorFrames": 380,
+      "stages": [
+        {
+          "name": "pinch-out-top",
+          "before": {
+            "y": 0,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 0,
+            "scale": 2.9515650272369385,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "samples": 113,
+          "minScale": 1,
+          "maxScale": 2.9515650272369385,
+          "frameCount": 87,
+          "viewportEvents": 12,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              133
+            ],
+            [
+              "left",
+              0,
+              190
+            ],
+            [
+              "y",
+              0,
+              0
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-in-top",
+          "before": {
+            "y": 0,
+            "scale": 2.9515650272369385,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 65,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "samples": 130,
+          "minScale": 1,
+          "maxScale": 2.9515650272369385,
+          "frameCount": 95,
+          "viewportEvents": 12,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              133
+            ],
+            [
+              "left",
+              0,
+              190
+            ],
+            [
+              "y",
+              0,
+              65
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-out-white",
+          "before": {
+            "y": 964,
+            "scale": 1,
+            "end": 844,
+            "state": "floating"
+          },
+          "after": {
+            "y": 964,
+            "scale": 2.9515650272369385,
+            "end": 844,
+            "state": "floating"
+          },
+          "samples": 119,
+          "minScale": 1,
+          "maxScale": 2.9515650272369385,
+          "frameCount": 88,
+          "viewportEvents": 16,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              133
+            ],
+            [
+              "left",
+              0,
+              52
+            ],
+            [
+              "y",
+              964,
+              964
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-in-white",
+          "before": {
+            "y": 964,
+            "scale": 2.9515650272369385,
+            "end": 844,
+            "state": "floating"
+          },
+          "after": {
+            "y": 1029,
+            "scale": 1,
+            "end": 844,
+            "state": "floating"
+          },
+          "samples": 125,
+          "minScale": 1,
+          "maxScale": 2.9515650272369385,
+          "frameCount": 91,
+          "viewportEvents": 17,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              133
+            ],
+            [
+              "left",
+              0,
+              56
+            ],
+            [
+              "y",
+              964,
+              1029
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-out-one-finger-remains",
+          "before": {
+            "y": 1159,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 1042,
+            "scale": 1.9329485893249512,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "samples": 213,
+          "minScale": 1,
+          "maxScale": 1.9329485893249512,
+          "frameCount": 174,
+          "viewportEvents": 10,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              145
+            ],
+            [
+              "left",
+              0,
+              52
+            ],
+            [
+              "y",
+              1042,
+              1159
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "after-gesture-settled",
+          "before": {
+            "y": 1042,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 1042,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "samples": 26,
+          "minScale": 1,
+          "maxScale": 1,
+          "frameCount": 26,
+          "viewportEvents": 0,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              0
+            ],
+            [
+              "left",
+              0,
+              0
+            ],
+            [
+              "y",
+              1042,
+              1042
+            ]
+          ],
+          "peakTouchCount": 0
+        }
+      ]
+    },
+    "mobile-en": {
+      "compositorFrames": 328,
+      "stages": [
+        {
+          "name": "pinch-out-top",
+          "before": {
+            "y": 0,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 0,
+            "scale": 2.9515650272369385,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "samples": 175,
+          "minScale": 1,
+          "maxScale": 2.9515650272369385,
+          "frameCount": 148,
+          "viewportEvents": 14,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              133
+            ],
+            [
+              "left",
+              0,
+              190
+            ],
+            [
+              "y",
+              0,
+              0
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-in-top",
+          "before": {
+            "y": 0,
+            "scale": 2.9515650272369385,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 65,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "samples": 146,
+          "minScale": 1,
+          "maxScale": 2.9515650272369385,
+          "frameCount": 107,
+          "viewportEvents": 14,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              133
+            ],
+            [
+              "left",
+              0,
+              190
+            ],
+            [
+              "y",
+              0,
+              65
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-out-white",
+          "before": {
+            "y": 964,
+            "scale": 1,
+            "end": 844,
+            "state": "floating"
+          },
+          "after": {
+            "y": 964,
+            "scale": 2.9515650272369385,
+            "end": 844,
+            "state": "floating"
+          },
+          "samples": 117,
+          "minScale": 1,
+          "maxScale": 2.9515650272369385,
+          "frameCount": 92,
+          "viewportEvents": 12,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              133
+            ],
+            [
+              "left",
+              0,
+              52
+            ],
+            [
+              "y",
+              964,
+              964
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-in-white",
+          "before": {
+            "y": 964,
+            "scale": 2.9515650272369385,
+            "end": 844,
+            "state": "floating"
+          },
+          "after": {
+            "y": 1029,
+            "scale": 1,
+            "end": 844,
+            "state": "floating"
+          },
+          "samples": 123,
+          "minScale": 1,
+          "maxScale": 2.9515650272369385,
+          "frameCount": 96,
+          "viewportEvents": 13,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              133
+            ],
+            [
+              "left",
+              0,
+              56
+            ],
+            [
+              "y",
+              964,
+              1029
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-out-one-finger-remains",
+          "before": {
+            "y": 1159,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 1042,
+            "scale": 1.9329485893249512,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "samples": 214,
+          "minScale": 1,
+          "maxScale": 1.9329485893249512,
+          "frameCount": 170,
+          "viewportEvents": 12,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              145
+            ],
+            [
+              "left",
+              0,
+              52
+            ],
+            [
+              "y",
+              1042,
+              1159
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "after-gesture-settled",
+          "before": {
+            "y": 1042,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 1042,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "samples": 28,
+          "minScale": 1,
+          "maxScale": 1,
+          "frameCount": 28,
+          "viewportEvents": 0,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              0
+            ],
+            [
+              "left",
+              0,
+              0
+            ],
+            [
+              "y",
+              1042,
+              1042
+            ]
+          ],
+          "peakTouchCount": 0
+        }
+      ]
+    },
+    "mobile-tr": {
+      "compositorFrames": 375,
+      "stages": [
+        {
+          "name": "pinch-out-top",
+          "before": {
+            "y": 0,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 0,
+            "scale": 2.9515650272369385,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "samples": 113,
+          "minScale": 1,
+          "maxScale": 2.9515650272369385,
+          "frameCount": 88,
+          "viewportEvents": 12,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              133
+            ],
+            [
+              "left",
+              0,
+              190
+            ],
+            [
+              "y",
+              0,
+              0
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-in-top",
+          "before": {
+            "y": 0,
+            "scale": 2.9515650272369385,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 65,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "samples": 127,
+          "minScale": 1,
+          "maxScale": 2.9515650272369385,
+          "frameCount": 90,
+          "viewportEvents": 14,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              133
+            ],
+            [
+              "left",
+              0,
+              190
+            ],
+            [
+              "y",
+              0,
+              65
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-out-white",
+          "before": {
+            "y": 964,
+            "scale": 1,
+            "end": 844,
+            "state": "floating"
+          },
+          "after": {
+            "y": 964,
+            "scale": 2.9515650272369385,
+            "end": 844,
+            "state": "floating"
+          },
+          "samples": 129,
+          "minScale": 1,
+          "maxScale": 2.9515650272369385,
+          "frameCount": 97,
+          "viewportEvents": 17,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              133
+            ],
+            [
+              "left",
+              0,
+              52
+            ],
+            [
+              "y",
+              964,
+              964
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-in-white",
+          "before": {
+            "y": 964,
+            "scale": 2.9515650272369385,
+            "end": 844,
+            "state": "floating"
+          },
+          "after": {
+            "y": 1029,
+            "scale": 1,
+            "end": 844,
+            "state": "floating"
+          },
+          "samples": 123,
+          "minScale": 1,
+          "maxScale": 2.9515650272369385,
+          "frameCount": 90,
+          "viewportEvents": 17,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              133
+            ],
+            [
+              "left",
+              0,
+              56
+            ],
+            [
+              "y",
+              964,
+              1029
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-out-one-finger-remains",
+          "before": {
+            "y": 1159,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 1042,
+            "scale": 1.9329485893249512,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "samples": 226,
+          "minScale": 1,
+          "maxScale": 1.9329485893249512,
+          "frameCount": 186,
+          "viewportEvents": 10,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              145
+            ],
+            [
+              "left",
+              0,
+              52
+            ],
+            [
+              "y",
+              1042,
+              1159
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "after-gesture-settled",
+          "before": {
+            "y": 1042,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 1042,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "samples": 29,
+          "minScale": 1,
+          "maxScale": 1,
+          "frameCount": 29,
+          "viewportEvents": 0,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              0
+            ],
+            [
+              "left",
+              0,
+              0
+            ],
+            [
+              "y",
+              1042,
+              1042
+            ]
+          ],
+          "peakTouchCount": 0
+        }
+      ]
+    },
+    "mobile-id": {
+      "compositorFrames": 347,
+      "stages": [
+        {
+          "name": "pinch-out-top",
+          "before": {
+            "y": 0,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 0,
+            "scale": 2.9515650272369385,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "samples": 118,
+          "minScale": 1,
+          "maxScale": 2.9515650272369385,
+          "frameCount": 89,
+          "viewportEvents": 15,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              133
+            ],
+            [
+              "left",
+              0,
+              190
+            ],
+            [
+              "y",
+              0,
+              0
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-in-top",
+          "before": {
+            "y": 0,
+            "scale": 2.9515650272369385,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 65,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "samples": 128,
+          "minScale": 1,
+          "maxScale": 2.9515650272369385,
+          "frameCount": 88,
+          "viewportEvents": 15,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              133
+            ],
+            [
+              "left",
+              0,
+              190
+            ],
+            [
+              "y",
+              0,
+              65
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-out-white",
+          "before": {
+            "y": 964,
+            "scale": 1,
+            "end": 844,
+            "state": "floating"
+          },
+          "after": {
+            "y": 964,
+            "scale": 2.9515650272369385,
+            "end": 844,
+            "state": "floating"
+          },
+          "samples": 124,
+          "minScale": 1,
+          "maxScale": 2.9515650272369385,
+          "frameCount": 92,
+          "viewportEvents": 17,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              133
+            ],
+            [
+              "left",
+              0,
+              52
+            ],
+            [
+              "y",
+              964,
+              964
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-in-white",
+          "before": {
+            "y": 964,
+            "scale": 2.9515650272369385,
+            "end": 844,
+            "state": "floating"
+          },
+          "after": {
+            "y": 1029,
+            "scale": 1,
+            "end": 844,
+            "state": "floating"
+          },
+          "samples": 125,
+          "minScale": 1,
+          "maxScale": 2.9515650272369385,
+          "frameCount": 91,
+          "viewportEvents": 17,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              133
+            ],
+            [
+              "left",
+              0,
+              56
+            ],
+            [
+              "y",
+              964,
+              1029
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "pinch-out-one-finger-remains",
+          "before": {
+            "y": 1159,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 1042,
+            "scale": 1.9329485893249512,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "samples": 210,
+          "minScale": 1,
+          "maxScale": 1.9329485893249512,
+          "frameCount": 178,
+          "viewportEvents": 10,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              145
+            ],
+            [
+              "left",
+              0,
+              52
+            ],
+            [
+              "y",
+              1042,
+              1159
+            ]
+          ],
+          "peakTouchCount": 2
+        },
+        {
+          "name": "after-gesture-settled",
+          "before": {
+            "y": 1042,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "after": {
+            "y": 1042,
+            "scale": 1,
+            "end": 844,
+            "state": "floating-hidden"
+          },
+          "samples": 29,
+          "minScale": 1,
+          "maxScale": 1,
+          "frameCount": 29,
+          "viewportEvents": 0,
+          "mutations": [],
+          "bounds": [
+            [
+              "top",
+              0,
+              0
+            ],
+            [
+              "left",
+              0,
+              0
+            ],
+            [
+              "y",
+              1042,
+              1042
+            ]
+          ],
+          "peakTouchCount": 0
+        }
+      ]
+    }
+  },
+  "singleFingerScrollRecovery": [
+    "laptop-ar",
+    "laptop-en",
+    "mobile-ar",
+    "mobile-en"
+  ],
+  "checks": [
+    "Transparent original header throughout the gesture",
+    "Floating header state unchanged during pinch",
+    "Fresh scroll gesture resumes floating behavior",
+    "Rendered Hero midpoint hides the floating header",
+    "Return to top remains transparent"
+  ]
+}

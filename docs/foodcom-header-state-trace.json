@@ -1,0 +1,398 @@
+{
+  "browser": "Chromium with Playwright",
+  "nativeZoom": "Native tab zoom, 50%–200%",
+  "viewportWidths": [
+    390,
+    768,
+    1440
+  ],
+  "verification": [
+    "continuous resizing across responsive breakpoints",
+    "both scroll directions",
+    "live Hero midpoint",
+    "fast return via HIDDEN",
+    "all four language switches",
+    "existing internal header",
+    "reduced motion"
+  ],
+  "beforeStateChanges": [
+    {
+      "scenario": "native-zoom-at-hero-boundary",
+      "state": "overlay",
+      "scrollY": 580,
+      "heroMidpoint": 346,
+      "heroBottom": 112,
+      "devicePixelRatio": 0.800000011920929,
+      "viewport": [
+        1777,
+        692
+      ],
+      "background": "rgba(0, 0, 0, 0)",
+      "visibleBottom": 100
+    },
+    {
+      "scenario": "native-zoom-at-hero-boundary",
+      "state": "floating",
+      "scrollY": 580,
+      "heroMidpoint": 278,
+      "heroBottom": -25,
+      "devicePixelRatio": 1,
+      "viewport": [
+        1422,
+        554
+      ],
+      "background": "rgba(0, 0, 0, 0)",
+      "visibleBottom": 112
+    },
+    {
+      "scenario": "native-zoom-at-hero-boundary",
+      "state": "overlay",
+      "scrollY": 581,
+      "heroMidpoint": 413,
+      "heroBottom": 246,
+      "devicePixelRatio": 0.6700000166893005,
+      "viewport": [
+        2122,
+        826
+      ],
+      "background": "rgba(0, 0, 0, 0)",
+      "visibleBottom": 100
+    },
+    {
+      "scenario": "native-zoom-at-hero-boundary",
+      "state": "floating",
+      "scrollY": 581,
+      "heroMidpoint": 278,
+      "heroBottom": -26,
+      "devicePixelRatio": 1,
+      "viewport": [
+        1422,
+        554
+      ],
+      "background": "rgba(0, 0, 0, 0)",
+      "visibleBottom": 109
+    },
+    {
+      "scenario": "isolated-resize-boundary",
+      "state": "overlay",
+      "scrollY": 580,
+      "heroMidpoint": 377,
+      "heroBottom": 174,
+      "devicePixelRatio": 1,
+      "viewport": [
+        1422,
+        754
+      ],
+      "background": "rgba(0, 0, 0, 0)",
+      "visibleBottom": 97
+    },
+    {
+      "scenario": "isolated-resize-boundary",
+      "state": "floating",
+      "scrollY": 580,
+      "heroMidpoint": 278,
+      "heroBottom": -25,
+      "devicePixelRatio": 1,
+      "viewport": [
+        1422,
+        524
+      ],
+      "background": "rgba(0, 0, 0, 0)",
+      "visibleBottom": 101
+    },
+    {
+      "scenario": "isolated-resize-boundary",
+      "state": "overlay",
+      "scrollY": 580,
+      "heroMidpoint": 362,
+      "heroBottom": 144,
+      "devicePixelRatio": 1,
+      "viewport": [
+        1422,
+        724
+      ],
+      "background": "rgba(0, 0, 0, 0)",
+      "visibleBottom": 97
+    },
+    {
+      "scenario": "isolated-resize-boundary",
+      "state": "floating",
+      "scrollY": 580,
+      "heroMidpoint": 278,
+      "heroBottom": -25,
+      "devicePixelRatio": 1,
+      "viewport": [
+        1422,
+        529
+      ],
+      "background": "rgba(0, 0, 0, 0)",
+      "visibleBottom": 107
+    },
+    {
+      "scenario": "isolated-resize-boundary",
+      "state": "overlay",
+      "scrollY": 580,
+      "heroMidpoint": 377,
+      "heroBottom": 174,
+      "devicePixelRatio": 1,
+      "viewport": [
+        1422,
+        754
+      ],
+      "background": "rgba(0, 0, 0, 0)",
+      "visibleBottom": 102
+    },
+    {
+      "scenario": "isolated-resize-boundary",
+      "state": "floating",
+      "scrollY": 580,
+      "heroMidpoint": 278,
+      "heroBottom": -25,
+      "devicePixelRatio": 1,
+      "viewport": [
+        1422,
+        524
+      ],
+      "background": "rgba(0, 0, 0, 0)",
+      "visibleBottom": 112
+    }
+  ],
+  "transitionColumns": [
+    "scenario",
+    "state",
+    "scrollY",
+    "heroMidpoint",
+    "visibleHeaderBottom",
+    "background"
+  ],
+  "locales": [
+    {
+      "locale": "ar",
+      "stationaryZoomAndResize": {
+        "samples": 122,
+        "states": [
+          "FLOATING_WHITE"
+        ],
+        "backgrounds": [
+          "rgb(255, 255, 255)"
+        ],
+        "stateChanges": 0
+      },
+      "layoutMidpointReconciliation": [
+        [ "resize-crosses-midpoint", "HIDDEN", 338, 452, 100, "rgb(255, 255, 255)" ]
+      ],
+      "viewportJourneys": [
+        {
+          "width": 390,
+          "transitions": [
+            [ "first-descent", "HIDDEN", 211, 422, 80, "rgba(0, 0, 0, 0)" ],
+            [ "ascent-above-hero-edge", "FLOATING_WHITE", 914, 422, 0, "rgba(0, 0, 0, 0)" ],
+            [ "cross-midpoint", "HIDDEN", 420, 422, 76, "rgb(255, 255, 255)" ],
+            [ "return-top", "TOP_TRANSPARENT", 0, 422, 0, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-setup", "HIDDEN", 1024, 422, 25, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-setup", "FLOATING_WHITE", 924, 422, 4, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-top", "HIDDEN", 0, 422, 74, "rgb(255, 255, 255)" ],
+            [ "fast-return-top", "TOP_TRANSPARENT", 0, 422, 0, "rgba(0, 0, 0, 0)" ]
+          ]
+        },
+        {
+          "width": 768,
+          "transitions": [
+            [ "first-descent", "HIDDEN", 187, 374, 80, "rgba(0, 0, 0, 0)" ],
+            [ "ascent-above-hero-edge", "FLOATING_WHITE", 818, 374, 0, "rgba(0, 0, 0, 0)" ],
+            [ "cross-midpoint", "HIDDEN", 372, 374, 76, "rgb(255, 255, 255)" ],
+            [ "return-top", "TOP_TRANSPARENT", 0, 374, 0, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-setup", "HIDDEN", 928, 374, 25, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-setup", "FLOATING_WHITE", 828, 374, 6, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-top", "HIDDEN", 0, 374, 74, "rgb(255, 255, 255)" ],
+            [ "fast-return-top", "TOP_TRANSPARENT", 0, 374, 0, "rgba(0, 0, 0, 0)" ]
+          ]
+        },
+        {
+          "width": 1440,
+          "transitions": [
+            [ "first-descent", "HIDDEN", 201, 402, 112, "rgba(0, 0, 0, 0)" ],
+            [ "ascent-above-hero-edge", "FLOATING_WHITE", 874, 402, 0, "rgba(0, 0, 0, 0)" ],
+            [ "cross-midpoint", "HIDDEN", 400, 402, 100, "rgb(255, 255, 255)" ],
+            [ "return-top", "TOP_TRANSPARENT", 0, 402, 0, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-setup", "HIDDEN", 984, 402, 72, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-setup", "FLOATING_WHITE", 884, 402, 19, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-top", "HIDDEN", 0, 402, 98, "rgb(255, 255, 255)" ],
+            [ "fast-return-top", "TOP_TRANSPARENT", 0, 402, 0, "rgba(0, 0, 0, 0)" ]
+          ]
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "stationaryZoomAndResize": {
+        "samples": 127,
+        "states": [
+          "FLOATING_WHITE"
+        ],
+        "backgrounds": [
+          "rgb(255, 255, 255)"
+        ],
+        "stateChanges": 0
+      },
+      "layoutMidpointReconciliation": [
+        [ "resize-crosses-midpoint", "HIDDEN", 337, 452, 100, "rgb(255, 255, 255)" ]
+      ],
+      "viewportJourneys": [
+        {
+          "width": 390,
+          "transitions": [
+            [ "first-descent", "HIDDEN", 211, 422, 80, "rgba(0, 0, 0, 0)" ],
+            [ "ascent-above-hero-edge", "FLOATING_WHITE", 914, 422, 0, "rgba(0, 0, 0, 0)" ],
+            [ "cross-midpoint", "HIDDEN", 420, 422, 76, "rgb(255, 255, 255)" ],
+            [ "return-top", "TOP_TRANSPARENT", 0, 422, 0, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-setup", "HIDDEN", 1024, 422, 25, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-setup", "FLOATING_WHITE", 924, 422, 4, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-top", "HIDDEN", 0, 422, 74, "rgb(255, 255, 255)" ],
+            [ "fast-return-top", "TOP_TRANSPARENT", 0, 422, 0, "rgba(0, 0, 0, 0)" ]
+          ]
+        },
+        {
+          "width": 768,
+          "transitions": [
+            [ "first-descent", "HIDDEN", 187, 374, 80, "rgba(0, 0, 0, 0)" ],
+            [ "ascent-above-hero-edge", "FLOATING_WHITE", 818, 374, 0, "rgba(0, 0, 0, 0)" ],
+            [ "cross-midpoint", "HIDDEN", 372, 374, 76, "rgb(255, 255, 255)" ],
+            [ "return-top", "TOP_TRANSPARENT", 0, 374, 0, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-setup", "HIDDEN", 928, 374, 30, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-setup", "FLOATING_WHITE", 828, 374, 7, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-top", "HIDDEN", 0, 374, 74, "rgb(255, 255, 255)" ],
+            [ "fast-return-top", "TOP_TRANSPARENT", 0, 374, 0, "rgba(0, 0, 0, 0)" ]
+          ]
+        },
+        {
+          "width": 1440,
+          "transitions": [
+            [ "first-descent", "HIDDEN", 201, 402, 112, "rgba(0, 0, 0, 0)" ],
+            [ "ascent-above-hero-edge", "FLOATING_WHITE", 874, 402, 0, "rgba(0, 0, 0, 0)" ],
+            [ "cross-midpoint", "HIDDEN", 400, 402, 100, "rgb(255, 255, 255)" ],
+            [ "return-top", "TOP_TRANSPARENT", 0, 402, 0, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-setup", "HIDDEN", 984, 402, 26, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-setup", "FLOATING_WHITE", 884, 402, 3, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-top", "HIDDEN", 0, 402, 97, "rgb(255, 255, 255)" ],
+            [ "fast-return-top", "TOP_TRANSPARENT", 0, 402, 0, "rgba(0, 0, 0, 0)" ]
+          ]
+        }
+      ]
+    },
+    {
+      "locale": "tr",
+      "stationaryZoomAndResize": {
+        "samples": 128,
+        "states": [
+          "FLOATING_WHITE"
+        ],
+        "backgrounds": [
+          "rgb(255, 255, 255)"
+        ],
+        "stateChanges": 0
+      },
+      "layoutMidpointReconciliation": [
+        [ "resize-crosses-midpoint", "HIDDEN", 337, 452, 100, "rgb(255, 255, 255)" ]
+      ],
+      "viewportJourneys": [
+        {
+          "width": 390,
+          "transitions": [
+            [ "first-descent", "HIDDEN", 211, 422, 80, "rgba(0, 0, 0, 0)" ],
+            [ "ascent-above-hero-edge", "FLOATING_WHITE", 914, 422, 0, "rgba(0, 0, 0, 0)" ],
+            [ "cross-midpoint", "HIDDEN", 420, 422, 76, "rgb(255, 255, 255)" ],
+            [ "return-top", "TOP_TRANSPARENT", 0, 422, 0, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-setup", "HIDDEN", 1024, 422, 25, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-setup", "FLOATING_WHITE", 924, 422, 6, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-top", "HIDDEN", 0, 422, 74, "rgb(255, 255, 255)" ],
+            [ "fast-return-top", "TOP_TRANSPARENT", 0, 422, 0, "rgba(0, 0, 0, 0)" ]
+          ]
+        },
+        {
+          "width": 768,
+          "transitions": [
+            [ "first-descent", "HIDDEN", 187, 374, 80, "rgba(0, 0, 0, 0)" ],
+            [ "ascent-above-hero-edge", "FLOATING_WHITE", 818, 374, 0, "rgba(0, 0, 0, 0)" ],
+            [ "cross-midpoint", "HIDDEN", 372, 374, 76, "rgb(255, 255, 255)" ],
+            [ "return-top", "TOP_TRANSPARENT", 0, 374, 0, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-setup", "HIDDEN", 928, 374, 30, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-setup", "FLOATING_WHITE", 828, 374, 10, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-top", "HIDDEN", 0, 374, 74, "rgb(255, 255, 255)" ],
+            [ "fast-return-top", "TOP_TRANSPARENT", 0, 374, 0, "rgba(0, 0, 0, 0)" ]
+          ]
+        },
+        {
+          "width": 1440,
+          "transitions": [
+            [ "first-descent", "HIDDEN", 201, 402, 112, "rgba(0, 0, 0, 0)" ],
+            [ "ascent-above-hero-edge", "FLOATING_WHITE", 874, 402, 0, "rgba(0, 0, 0, 0)" ],
+            [ "cross-midpoint", "HIDDEN", 400, 402, 100, "rgb(255, 255, 255)" ],
+            [ "return-top", "TOP_TRANSPARENT", 0, 402, 0, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-setup", "HIDDEN", 984, 402, 42, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-setup", "FLOATING_WHITE", 884, 402, 10, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-top", "HIDDEN", 0, 402, 97, "rgb(255, 255, 255)" ],
+            [ "fast-return-top", "TOP_TRANSPARENT", 0, 402, 0, "rgba(0, 0, 0, 0)" ]
+          ]
+        }
+      ]
+    },
+    {
+      "locale": "id",
+      "stationaryZoomAndResize": {
+        "samples": 109,
+        "states": [
+          "FLOATING_WHITE"
+        ],
+        "backgrounds": [
+          "rgb(255, 255, 255)"
+        ],
+        "stateChanges": 0
+      },
+      "layoutMidpointReconciliation": [
+        [ "resize-crosses-midpoint", "HIDDEN", 334, 452, 100, "rgb(255, 255, 255)" ]
+      ],
+      "viewportJourneys": [
+        {
+          "width": 390,
+          "transitions": [
+            [ "first-descent", "HIDDEN", 211, 422, 80, "rgba(0, 0, 0, 0)" ],
+            [ "ascent-above-hero-edge", "FLOATING_WHITE", 914, 422, 0, "rgba(0, 0, 0, 0)" ],
+            [ "cross-midpoint", "HIDDEN", 420, 422, 76, "rgb(255, 255, 255)" ],
+            [ "return-top", "TOP_TRANSPARENT", 0, 422, 0, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-setup", "HIDDEN", 1024, 422, 57, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-setup", "FLOATING_WHITE", 924, 422, 13, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-top", "HIDDEN", 0, 422, 75, "rgb(255, 255, 255)" ],
+            [ "fast-return-top", "TOP_TRANSPARENT", 0, 422, 0, "rgba(0, 0, 0, 0)" ]
+          ]
+        },
+        {
+          "width": 768,
+          "transitions": [
+            [ "first-descent", "HIDDEN", 187, 374, 80, "rgba(0, 0, 0, 0)" ],
+            [ "ascent-above-hero-edge", "FLOATING_WHITE", 818, 374, 0, "rgba(0, 0, 0, 0)" ],
+            [ "cross-midpoint", "HIDDEN", 372, 374, 76, "rgb(255, 255, 255)" ],
+            [ "return-top", "TOP_TRANSPARENT", 0, 374, 0, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-setup", "HIDDEN", 928, 374, 30, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-setup", "FLOATING_WHITE", 828, 374, 10, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-top", "HIDDEN", 0, 374, 74, "rgb(255, 255, 255)" ],
+            [ "fast-return-top", "TOP_TRANSPARENT", 0, 374, 0, "rgba(0, 0, 0, 0)" ]
+          ]
+        },
+        {
+          "width": 1440,
+          "transitions": [
+            [ "first-descent", "HIDDEN", 201, 402, 112, "rgba(0, 0, 0, 0)" ],
+            [ "ascent-above-hero-edge", "FLOATING_WHITE", 874, 402, 0, "rgba(0, 0, 0, 0)" ],
+            [ "cross-midpoint", "HIDDEN", 400, 402, 100, "rgb(255, 255, 255)" ],
+            [ "return-top", "TOP_TRANSPARENT", 0, 402, 0, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-setup", "HIDDEN", 984, 402, 43, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-setup", "FLOATING_WHITE", 884, 402, 11, "rgba(0, 0, 0, 0)" ],
+            [ "fast-return-top", "HIDDEN", 0, 402, 97, "rgb(255, 255, 255)" ],
+            [ "fast-return-top", "TOP_TRANSPARENT", 0, 402, 0, "rgba(0, 0, 0, 0)" ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "locale": "ar",
+    "width": 390,
+    "autoplay": true,
+    "paused": true,
+    "directionalKeyboard": true,
+    "serviceSelected": true,
+    "careersNavigation": true,
+    "equivalentLocale": true,
+    "iconStatus": 200
+  },
+  {
+    "locale": "ar",
+    "width": 1440,
+    "autoplay": true,
+    "paused": true,
+    "directionalKeyboard": true,
+    "serviceSelected": true,
+    "careersNavigation": true,
+    "equivalentLocale": true,
+    "iconStatus": 200
+  },
+  {
+    "locale": "en",
+    "width": 390,
+    "autoplay": true,
+    "paused": true,
+    "directionalKeyboard": true,
+    "serviceSelected": true,
+    "careersNavigation": true,
+    "equivalentLocale": true,
+    "iconStatus": 200
+  },
+  {
+    "locale": "en",
+    "width": 1440,
+    "autoplay": true,
+    "paused": true,
+    "directionalKeyboard": true,
+    "serviceSelected": true,
+    "careersNavigation": true,
+    "equivalentLocale": true,
+    "iconStatus": 200
+  },
+  {
+    "locale": "tr",
+    "width": 390,
+    "autoplay": true,
+    "paused": true,
+    "directionalKeyboard": true,
+    "serviceSelected": true,
+    "careersNavigation": true,
+    "equivalentLocale": true,
+    "iconStatus": 200
+  },
+  {
+    "locale": "tr",
+    "width": 1440,
+    "autoplay": true,
+    "paused": true,
+    "directionalKeyboard": true,
+    "serviceSelected": true,
+    "careersNavigation": true,
+    "equivalentLocale": true,
+    "iconStatus": 200
+  },
+  {
+    "locale": "id",
+    "width": 390,
+    "autoplay": true,
+    "paused": true,
+    "directionalKeyboard": true,
+    "serviceSelected": true,
+    "careersNavigation": true,
+    "equivalentLocale": true,
+    "iconStatus": 200
+  },
+  {
+    "locale": "id",
+    "width": 1440,
+    "autoplay": true,
+    "paused": true,
+    "directionalKeyboard": true,
+    "serviceSelected": true,
+    "careersNavigation": true,
+    "equivalentLocale": true,
+    "iconStatus": 200
+  }
+]

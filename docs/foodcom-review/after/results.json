@@ -1,0 +1,8563 @@
+[
+  {
+    "route": "/ar/",
+    "width": 360,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      248,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      70,
+      18,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      480,
+      324,
+      91
+    ],
+    "footer": [
+      0,
+      4422,
+      360,
+      754
+    ],
+    "destination": "/ar/",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/ar/",
+      "/_astro/index.DynIPaxt.css",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/home/hero/slide-02-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/ready-meals-mobile.webp"
+    ]
+  },
+  {
+    "route": "/ar/",
+    "width": 390,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      278,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      70,
+      18,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      526,
+      354,
+      93
+    ],
+    "footer": [
+      0,
+      4401,
+      390,
+      731
+    ],
+    "destination": "/ar/",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/ar/",
+      "/_astro/index.DynIPaxt.css",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/why-ikram/quality-mobile.webp",
+      "/images/why-ikram/modern-equipment-mobile.webp",
+      "/images/why-ikram/global-cuisines-mobile.webp",
+      "/images/why-ikram/seasonal-operations-mobile.webp",
+      "/images/partners/partner-01.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-07.webp",
+      "/images/partners/partner-08.webp",
+      "/images/home/hero/slide-02-mobile.webp",
+      "/images/home/hero/slide-03-mobile.webp",
+      "/images/home/hero/slide-04-mobile.webp",
+      "/images/home/hero/slide-05-mobile.webp"
+    ]
+  },
+  {
+    "route": "/ar/",
+    "width": 430,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      318,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      70,
+      18,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      40,
+      549,
+      372,
+      96
+    ],
+    "footer": [
+      0,
+      4345,
+      430,
+      666
+    ],
+    "destination": "/ar/",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/ar/",
+      "/_astro/index.DynIPaxt.css",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/home/hero/slide-02-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/ready-meals-mobile.webp"
+    ]
+  },
+  {
+    "route": "/ar/",
+    "width": 768,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      643,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      83,
+      18,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      263,
+      565,
+      474,
+      122
+    ],
+    "footer": [
+      0,
+      3856,
+      768,
+      815
+    ],
+    "destination": "/ar/",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/ar/",
+      "/_astro/index.DynIPaxt.css",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp"
+    ]
+  },
+  {
+    "route": "/ar/",
+    "width": 1024,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      850,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      120,
+      34,
+      272,
+      44
+    ],
+    "language": [
+      48,
+      34,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      424,
+      537,
+      552,
+      143
+    ],
+    "footer": [
+      0,
+      3656,
+      1024,
+      410
+    ],
+    "destination": "/ar/",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.02309755086898804,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/ar/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/ready-meals-desktop.webp"
+    ]
+  },
+  {
+    "route": "/ar/",
+    "width": 1280,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      1097,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      129,
+      34,
+      284,
+      44
+    ],
+    "language": [
+      57,
+      34,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      594,
+      514,
+      629,
+      163
+    ],
+    "footer": [
+      0,
+      3868,
+      1280,
+      426
+    ],
+    "destination": "/ar/",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.022580299377441406,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/ar/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp"
+    ]
+  },
+  {
+    "route": "/ar/",
+    "width": 1440,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      1250,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      136,
+      34,
+      292,
+      44
+    ],
+    "language": [
+      64,
+      34,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      699,
+      499,
+      677,
+      175
+    ],
+    "footer": [
+      0,
+      4034,
+      1440,
+      436
+    ],
+    "destination": "/ar/",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.022484983174725654,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [
+      "net::ERR_ABORTED /images/home/hero/slide-01-mobile.webp",
+      "net::ERR_ABORTED /images/about/about-02-mobile.webp",
+      "net::ERR_ABORTED /images/about/about-01-mobile.webp",
+      "net::ERR_ABORTED /images/about/about-03-mobile.webp",
+      "net::ERR_ABORTED /images/services/hajj-umrah-mobile.webp",
+      "net::ERR_ABORTED /images/services/hotel-catering-mobile.webp",
+      "net::ERR_ABORTED /images/services/central-kitchens-mobile.webp",
+      "net::ERR_ABORTED /images/services/ready-meals-mobile.webp",
+      "net::ERR_ABORTED /images/why-ikram/quality-mobile.webp",
+      "net::ERR_ABORTED /images/why-ikram/global-cuisines-mobile.webp",
+      "net::ERR_ABORTED /images/why-ikram/modern-equipment-mobile.webp",
+      "net::ERR_ABORTED /images/why-ikram/seasonal-operations-mobile.webp"
+    ],
+    "requests": [
+      "/ar/",
+      "/_astro/index.DynIPaxt.css",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp",
+      "/images/why-ikram/global-cuisines-desktop.webp",
+      "/images/partners/partner-01.webp",
+      "/images/why-ikram/modern-equipment-desktop.webp",
+      "/images/why-ikram/seasonal-operations-desktop.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-08.webp",
+      "/images/partners/partner-07.webp",
+      "/images/partners/partner-05.webp",
+      "/images/footer/mina-desktop.webp",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/images/home/hero/slide-03-desktop.webp",
+      "/images/home/hero/slide-04-desktop.webp",
+      "/images/home/hero/slide-05-desktop.webp"
+    ]
+  },
+  {
+    "route": "/ar/",
+    "width": 1920,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      1490,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      376,
+      34,
+      292,
+      44
+    ],
+    "language": [
+      304,
+      34,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      795,
+      462,
+      821,
+      212
+    ],
+    "footer": [
+      0,
+      4484,
+      1920,
+      464
+    ],
+    "destination": "/ar/",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.01687652463088801,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/ar/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/foodcom-lockup.webp",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp"
+    ]
+  },
+  {
+    "route": "/ar/about/",
+    "width": 360,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      248,
+      27,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      70,
+      22,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      -302,
+      324,
+      91
+    ],
+    "footer": [
+      0,
+      3640,
+      360,
+      754
+    ],
+    "destination": "/ar/#%D8%B9%D9%86-%D8%A5%D9%83%D8%B1%D8%A7%D9%85",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0012331259405673725,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/ar/",
+      "/images/brand/foodcom-lockup.webp",
+      "/_astro/index.DynIPaxt.css",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/about/about-03-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/ready-meals-mobile.webp"
+    ]
+  },
+  {
+    "route": "/ar/about/",
+    "width": 390,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      278,
+      27,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      70,
+      22,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      -259,
+      354,
+      93
+    ],
+    "footer": [
+      0,
+      3616,
+      390,
+      731
+    ],
+    "destination": "/ar/#%D8%B9%D9%86-%D8%A5%D9%83%D8%B1%D8%A7%D9%85",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0358808581950163,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/ar/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/images/why-ikram/quality-mobile.webp",
+      "/images/why-ikram/global-cuisines-mobile.webp",
+      "/images/why-ikram/modern-equipment-mobile.webp",
+      "/images/partners/partner-01.webp",
+      "/images/why-ikram/seasonal-operations-mobile.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-07.webp",
+      "/images/partners/partner-08.webp"
+    ]
+  },
+  {
+    "route": "/ar/about/",
+    "width": 430,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      318,
+      27,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      70,
+      22,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      40,
+      -234,
+      372,
+      96
+    ],
+    "footer": [
+      0,
+      3562,
+      430,
+      666
+    ],
+    "destination": "/ar/#%D8%B9%D9%86-%D8%A5%D9%83%D8%B1%D8%A7%D9%85",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.02569699993655006,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/ar/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp"
+    ]
+  },
+  {
+    "route": "/ar/about/",
+    "width": 768,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      643,
+      29,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      83,
+      24,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      263,
+      -277,
+      474,
+      122
+    ],
+    "footer": [
+      0,
+      3014,
+      768,
+      815
+    ],
+    "destination": "/ar/#%D8%B9%D9%86-%D8%A5%D9%83%D8%B1%D8%A7%D9%85",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.03775378186889146,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/ar/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/why-ikram/global-cuisines-mobile.webp",
+      "/images/why-ikram/quality-mobile.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp"
+    ]
+  },
+  {
+    "route": "/ar/about/",
+    "width": 1024,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      850,
+      35,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      120,
+      36,
+      272,
+      44
+    ],
+    "language": [
+      48,
+      36,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      424,
+      -287,
+      552,
+      143
+    ],
+    "footer": [
+      0,
+      2832,
+      1024,
+      410
+    ],
+    "destination": "/ar/#%D8%B9%D9%86-%D8%A5%D9%83%D8%B1%D8%A7%D9%85",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0032430009047190347,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/ar/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp",
+      "/images/why-ikram/global-cuisines-desktop.webp"
+    ]
+  },
+  {
+    "route": "/ar/about/",
+    "width": 1280,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      1097,
+      35,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      129,
+      36,
+      284,
+      44
+    ],
+    "language": [
+      57,
+      36,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      594,
+      -313,
+      629,
+      163
+    ],
+    "footer": [
+      0,
+      3041,
+      1280,
+      426
+    ],
+    "destination": "/ar/#%D8%B9%D9%86-%D8%A5%D9%83%D8%B1%D8%A7%D9%85",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.019880145263671874,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/ar/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp"
+    ]
+  },
+  {
+    "route": "/ar/about/",
+    "width": 1440,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      1250,
+      35,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      136,
+      36,
+      292,
+      44
+    ],
+    "language": [
+      64,
+      36,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      699,
+      -330,
+      677,
+      175
+    ],
+    "footer": [
+      0,
+      3205,
+      1440,
+      436
+    ],
+    "destination": "/ar/#%D8%B9%D9%86-%D8%A5%D9%83%D8%B1%D8%A7%D9%85",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.002057721575199331,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/ar/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/why-ikram/global-cuisines-desktop.webp",
+      "/images/why-ikram/modern-equipment-desktop.webp",
+      "/images/why-ikram/seasonal-operations-desktop.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-01.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-06.webp",
+      "/images/footer/mina-desktop.webp",
+      "/images/partners/partner-08.webp",
+      "/images/partners/partner-07.webp"
+    ]
+  },
+  {
+    "route": "/ar/about/",
+    "width": 1920,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      1490,
+      35,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      376,
+      36,
+      292,
+      44
+    ],
+    "language": [
+      304,
+      36,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      795,
+      -374,
+      821,
+      212
+    ],
+    "footer": [
+      0,
+      3648,
+      1920,
+      464
+    ],
+    "destination": "/ar/#%D8%B9%D9%86-%D8%A5%D9%83%D8%B1%D8%A7%D9%85",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0020448411070270304,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/ar/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp"
+    ]
+  },
+  {
+    "route": "/ar/careers/",
+    "width": 360,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      248,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      70,
+      18,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      25,
+      274,
+      309,
+      48
+    ],
+    "footer": [
+      0,
+      586,
+      360,
+      754
+    ],
+    "destination": "/ar/careers/",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.007054200458070349,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/careers/",
+    "width": 390,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      278,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      70,
+      18,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      38,
+      274,
+      314,
+      48
+    ],
+    "footer": [
+      0,
+      586,
+      390,
+      731
+    ],
+    "destination": "/ar/careers/",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.006918371566515139,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/careers/",
+      "/images/brand/foodcom-lockup.webp",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/careers/",
+    "width": 430,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      318,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      70,
+      18,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      55,
+      273,
+      321,
+      49
+    ],
+    "footer": [
+      0,
+      586,
+      430,
+      666
+    ],
+    "destination": "/ar/careers/",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.006197549534698284,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/careers/",
+    "width": 768,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      643,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      83,
+      18,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      195,
+      320,
+      377,
+      58
+    ],
+    "footer": [
+      0,
+      665,
+      768,
+      815
+    ],
+    "destination": "/ar/careers/",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.010287836120354294,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/careers/",
+    "width": 1024,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      850,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      120,
+      34,
+      272,
+      44
+    ],
+    "language": [
+      48,
+      34,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      302,
+      346,
+      420,
+      65
+    ],
+    "footer": [
+      0,
+      697,
+      1024,
+      410
+    ],
+    "destination": "/ar/careers/",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.003770955138736301,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/careers/",
+    "width": 1280,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      1097,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      129,
+      34,
+      284,
+      44
+    ],
+    "language": [
+      57,
+      34,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      409,
+      340,
+      462,
+      71
+    ],
+    "footer": [
+      0,
+      697,
+      1280,
+      426
+    ],
+    "destination": "/ar/careers/",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.002668952941894531,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/careers/",
+    "width": 1440,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      1250,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      136,
+      34,
+      292,
+      44
+    ],
+    "language": [
+      64,
+      34,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      476,
+      337,
+      489,
+      75
+    ],
+    "footer": [
+      0,
+      697,
+      1440,
+      436
+    ],
+    "destination": "/ar/careers/",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.011853507687917953,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/careers/",
+    "width": 1920,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      1490,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      376,
+      34,
+      292,
+      44
+    ],
+    "language": [
+      304,
+      34,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      678,
+      327,
+      564,
+      87
+    ],
+    "footer": [
+      0,
+      697,
+      1920,
+      464
+    ],
+    "destination": "/ar/careers/",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0016815076286410106,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/contact/",
+    "width": 360,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      248,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      70,
+      18,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      69,
+      231,
+      223,
+      48
+    ],
+    "footer": [
+      0,
+      586,
+      360,
+      754
+    ],
+    "destination": "/ar/contact/",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0056306165096441695,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/contact/",
+    "width": 390,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      278,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      70,
+      18,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      82,
+      231,
+      226,
+      48
+    ],
+    "footer": [
+      0,
+      586,
+      390,
+      731
+    ],
+    "destination": "/ar/contact/",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.004805075252318987,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/contact/",
+    "width": 430,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      318,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      70,
+      18,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      100,
+      229,
+      231,
+      49
+    ],
+    "footer": [
+      0,
+      586,
+      430,
+      666
+    ],
+    "destination": "/ar/contact/",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.021494112655485807,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/contact/",
+    "width": 768,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      643,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      83,
+      18,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      248,
+      274,
+      271,
+      58
+    ],
+    "footer": [
+      0,
+      665,
+      768,
+      815
+    ],
+    "destination": "/ar/contact/",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.02214235232003922,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/contact/",
+    "width": 1024,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      850,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      120,
+      34,
+      272,
+      44
+    ],
+    "language": [
+      48,
+      34,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      361,
+      300,
+      302,
+      65
+    ],
+    "footer": [
+      0,
+      697,
+      1024,
+      410
+    ],
+    "destination": "/ar/contact/",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.012341010173161825,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/contact/",
+    "width": 1280,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      1097,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      129,
+      34,
+      284,
+      44
+    ],
+    "language": [
+      57,
+      34,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      474,
+      293,
+      332,
+      71
+    ],
+    "footer": [
+      0,
+      697,
+      1280,
+      426
+    ],
+    "destination": "/ar/contact/",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.008345052083333332,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/contact/",
+    "width": 1440,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      1250,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      136,
+      34,
+      292,
+      44
+    ],
+    "language": [
+      64,
+      34,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      544,
+      289,
+      351,
+      75
+    ],
+    "footer": [
+      0,
+      697,
+      1440,
+      436
+    ],
+    "destination": "/ar/contact/",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.021792023734889403,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/contact/",
+    "width": 1920,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      1490,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      376,
+      34,
+      292,
+      44
+    ],
+    "language": [
+      304,
+      34,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      757,
+      277,
+      405,
+      87
+    ],
+    "footer": [
+      0,
+      697,
+      1920,
+      464
+    ],
+    "destination": "/ar/contact/",
+    "logoAlt": "فودكوم",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0015528451613437985,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/",
+    "width": 360,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      246,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      486,
+      324,
+      65
+    ],
+    "footer": [
+      0,
+      4431,
+      360,
+      745
+    ],
+    "destination": "/en/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/en/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-mobile.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp"
+    ]
+  },
+  {
+    "route": "/en/",
+    "width": 390,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      276,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      557,
+      354,
+      67
+    ],
+    "footer": [
+      0,
+      4364,
+      390,
+      702
+    ],
+    "destination": "/en/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/en/",
+      "/_astro/index.DynIPaxt.css",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/images/why-ikram/quality-mobile.webp",
+      "/images/why-ikram/global-cuisines-mobile.webp",
+      "/images/why-ikram/seasonal-operations-mobile.webp",
+      "/images/why-ikram/modern-equipment-mobile.webp",
+      "/images/partners/partner-01.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-07.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-08.webp",
+      "/images/home/hero/slide-02-mobile.webp",
+      "/images/home/hero/slide-03-mobile.webp",
+      "/images/home/hero/slide-04-mobile.webp",
+      "/images/home/hero/slide-05-mobile.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/",
+    "width": 430,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      316,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      554,
+      372,
+      69
+    ],
+    "footer": [
+      0,
+      4385,
+      430,
+      657
+    ],
+    "destination": "/en/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/en/",
+      "/_astro/index.DynIPaxt.css",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-mobile.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/ready-meals-mobile.webp"
+    ]
+  },
+  {
+    "route": "/en/",
+    "width": 768,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      37,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      641,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      31,
+      604,
+      474,
+      89
+    ],
+    "footer": [
+      0,
+      3872,
+      768,
+      806
+    ],
+    "destination": "/en/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.008524675684799383,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/en/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp"
+    ]
+  },
+  {
+    "route": "/en/",
+    "width": 1024,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      54,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      615,
+      34,
+      289,
+      44
+    ],
+    "language": [
+      932,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      48,
+      581,
+      552,
+      103
+    ],
+    "footer": [
+      0,
+      3641,
+      1024,
+      400
+    ],
+    "destination": "/en/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.009071682360437181,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/en/",
+      "/_astro/index.DynIPaxt.css",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp"
+    ]
+  },
+  {
+    "route": "/en/",
+    "width": 1280,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      63,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      849,
+      34,
+      302,
+      44
+    ],
+    "language": [
+      1179,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      57,
+      563,
+      629,
+      117
+    ],
+    "footer": [
+      0,
+      3876,
+      1280,
+      416
+    ],
+    "destination": "/en/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.008121070437961155,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/en/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp"
+    ]
+  },
+  {
+    "route": "/en/",
+    "width": 1440,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      70,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      994,
+      34,
+      310,
+      44
+    ],
+    "language": [
+      1332,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      64,
+      553,
+      677,
+      126
+    ],
+    "footer": [
+      0,
+      4022,
+      1440,
+      425
+    ],
+    "destination": "/en/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.007616912163628472,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/en/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/foodcom-lockup.webp",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/why-ikram/global-cuisines-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/why-ikram/modern-equipment-desktop.webp",
+      "/images/why-ikram/seasonal-operations-desktop.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-01.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-07.webp",
+      "/images/partners/partner-08.webp",
+      "/images/footer/mina-desktop.webp",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/images/home/hero/slide-03-desktop.webp",
+      "/images/home/hero/slide-04-desktop.webp",
+      "/images/home/hero/slide-05-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/",
+    "width": 1920,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      310,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1234,
+      34,
+      310,
+      44
+    ],
+    "language": [
+      1572,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      304,
+      526,
+      821,
+      153
+    ],
+    "footer": [
+      0,
+      4480,
+      1920,
+      453
+    ],
+    "destination": "/en/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0046404315995581345,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/en/",
+      "/_astro/index.DynIPaxt.css",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp"
+    ]
+  },
+  {
+    "route": "/en/about/",
+    "width": 360,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      27,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      246,
+      22,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      -296,
+      324,
+      65
+    ],
+    "footer": [
+      0,
+      3649,
+      360,
+      745
+    ],
+    "destination": "/en/#about-ikram",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0012331259405673725,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/en/",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/brand/foodcom-lockup.webp",
+      "/_astro/index.DynIPaxt.css",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp"
+    ]
+  },
+  {
+    "route": "/en/about/",
+    "width": 390,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      27,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      276,
+      22,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      -226,
+      354,
+      67
+    ],
+    "footer": [
+      0,
+      3581,
+      390,
+      702
+    ],
+    "destination": "/en/#about-ikram",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.014728228133050435,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/en/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/why-ikram/quality-mobile.webp",
+      "/images/why-ikram/global-cuisines-mobile.webp",
+      "/images/why-ikram/modern-equipment-mobile.webp",
+      "/images/why-ikram/seasonal-operations-mobile.webp",
+      "/images/partners/partner-01.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-07.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-08.webp"
+    ]
+  },
+  {
+    "route": "/en/about/",
+    "width": 430,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      27,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      316,
+      22,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      -229,
+      372,
+      69
+    ],
+    "footer": [
+      0,
+      3602,
+      430,
+      657
+    ],
+    "destination": "/en/#about-ikram",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0012490316824618432,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/en/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp"
+    ]
+  },
+  {
+    "route": "/en/about/",
+    "width": 768,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      37,
+      29,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      641,
+      24,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      31,
+      -238,
+      474,
+      89
+    ],
+    "footer": [
+      0,
+      3030,
+      768,
+      806
+    ],
+    "destination": "/en/#about-ikram",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0014604423868312757,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/en/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/why-ikram/quality-mobile.webp",
+      "/images/services/ready-meals-desktop.webp"
+    ]
+  },
+  {
+    "route": "/en/about/",
+    "width": 1024,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      54,
+      35,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      615,
+      36,
+      289,
+      44
+    ],
+    "language": [
+      932,
+      36,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      48,
+      -243,
+      552,
+      103
+    ],
+    "footer": [
+      0,
+      2817,
+      1024,
+      400
+    ],
+    "destination": "/en/#about-ikram",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.002980267537964715,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/en/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/why-ikram/global-cuisines-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp"
+    ]
+  },
+  {
+    "route": "/en/about/",
+    "width": 1280,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      63,
+      35,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      849,
+      36,
+      302,
+      44
+    ],
+    "language": [
+      1179,
+      36,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      57,
+      -264,
+      629,
+      117
+    ],
+    "footer": [
+      0,
+      3049,
+      1280,
+      416
+    ],
+    "destination": "/en/#about-ikram",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.015157069651285809,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/en/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp"
+    ]
+  },
+  {
+    "route": "/en/about/",
+    "width": 1440,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      70,
+      35,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      994,
+      36,
+      310,
+      44
+    ],
+    "language": [
+      1332,
+      36,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      64,
+      -276,
+      677,
+      126
+    ],
+    "footer": [
+      0,
+      3193,
+      1440,
+      425
+    ],
+    "destination": "/en/#about-ikram",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0020039346493484224,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/en/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp",
+      "/images/why-ikram/global-cuisines-desktop.webp",
+      "/images/why-ikram/modern-equipment-desktop.webp",
+      "/images/partners/partner-01.webp",
+      "/images/why-ikram/seasonal-operations-desktop.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-08.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-07.webp",
+      "/images/footer/mina-desktop.webp"
+    ]
+  },
+  {
+    "route": "/en/about/",
+    "width": 1920,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      310,
+      35,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1234,
+      36,
+      310,
+      44
+    ],
+    "language": [
+      1572,
+      36,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      304,
+      -310,
+      821,
+      153
+    ],
+    "footer": [
+      0,
+      3644,
+      1920,
+      453
+    ],
+    "destination": "/en/#about-ikram",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0011272132402584878,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/en/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp"
+    ]
+  },
+  {
+    "route": "/en/careers/",
+    "width": 360,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      246,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      266,
+      324,
+      72
+    ],
+    "footer": [
+      0,
+      586,
+      360,
+      745
+    ],
+    "destination": "/en/careers/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0003657091772702769,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/careers/",
+      "/images/brand/foodcom-lockup.webp",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/careers/",
+    "width": 390,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      276,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      265,
+      354,
+      73
+    ],
+    "footer": [
+      0,
+      586,
+      390,
+      702
+    ],
+    "destination": "/en/careers/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0004375247965307642,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/careers/",
+    "width": 430,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      316,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      24,
+      283,
+      383,
+      37
+    ],
+    "footer": [
+      0,
+      586,
+      430,
+      657
+    ],
+    "destination": "/en/careers/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.001637152332052081,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/careers/",
+      "/images/brand/foodcom-lockup.webp",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/careers/",
+    "width": 768,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      37,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      641,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      159,
+      329,
+      449,
+      44
+    ],
+    "footer": [
+      0,
+      665,
+      768,
+      806
+    ],
+    "destination": "/en/careers/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0010872717335390946,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/careers/",
+    "width": 1024,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      54,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      615,
+      34,
+      289,
+      44
+    ],
+    "language": [
+      932,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      262,
+      356,
+      500,
+      49
+    ],
+    "footer": [
+      0,
+      697,
+      1024,
+      400
+    ],
+    "destination": "/en/careers/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0017491174406475492,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/careers/",
+    "width": 1280,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      63,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      849,
+      34,
+      302,
+      44
+    ],
+    "language": [
+      1179,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      365,
+      352,
+      551,
+      54
+    ],
+    "footer": [
+      0,
+      697,
+      1280,
+      416
+    ],
+    "destination": "/en/careers/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0012319253709581163,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/careers/",
+    "width": 1440,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      70,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      994,
+      34,
+      310,
+      44
+    ],
+    "language": [
+      1332,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      429,
+      349,
+      582,
+      57
+    ],
+    "footer": [
+      0,
+      697,
+      1440,
+      425
+    ],
+    "destination": "/en/careers/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.005919994212962963,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/careers/",
+    "width": 1920,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      310,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1234,
+      34,
+      310,
+      44
+    ],
+    "language": [
+      1572,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      624,
+      340,
+      672,
+      66
+    ],
+    "footer": [
+      0,
+      697,
+      1920,
+      453
+    ],
+    "destination": "/en/careers/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.005255779652536652,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/contact/",
+    "width": 360,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      246,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      224,
+      324,
+      72
+    ],
+    "footer": [
+      0,
+      586,
+      360,
+      745
+    ],
+    "destination": "/en/contact/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0006937337545452957,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/contact/",
+    "width": 390,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      276,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      223,
+      354,
+      73
+    ],
+    "footer": [
+      0,
+      586,
+      390,
+      702
+    ],
+    "destination": "/en/contact/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.000680517749582594,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/contact/",
+    "width": 430,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      316,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      21,
+      240,
+      389,
+      37
+    ],
+    "footer": [
+      0,
+      586,
+      430,
+      657
+    ],
+    "destination": "/en/contact/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.05000238488186657,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/contact/",
+    "width": 768,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      37,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      641,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      156,
+      285,
+      457,
+      44
+    ],
+    "footer": [
+      0,
+      665,
+      768,
+      806
+    ],
+    "destination": "/en/contact/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0005336410208494084,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/contact/",
+    "width": 1024,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      54,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      615,
+      34,
+      289,
+      44
+    ],
+    "language": [
+      932,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      258,
+      311,
+      508,
+      49
+    ],
+    "footer": [
+      0,
+      697,
+      1024,
+      400
+    ],
+    "destination": "/en/contact/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0021465982331169975,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/contact/",
+    "width": 1280,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      63,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      849,
+      34,
+      302,
+      44
+    ],
+    "language": [
+      1179,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      360,
+      306,
+      560,
+      54
+    ],
+    "footer": [
+      0,
+      697,
+      1280,
+      416
+    ],
+    "destination": "/en/contact/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0014746632046169705,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/contact/",
+    "width": 1440,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      70,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      994,
+      34,
+      310,
+      44
+    ],
+    "language": [
+      1332,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      424,
+      302,
+      592,
+      57
+    ],
+    "footer": [
+      0,
+      697,
+      1440,
+      425
+    ],
+    "destination": "/en/contact/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.00784524242259838,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/contact/",
+    "width": 1920,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      310,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1234,
+      34,
+      310,
+      44
+    ],
+    "language": [
+      1572,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      619,
+      291,
+      683,
+      66
+    ],
+    "footer": [
+      0,
+      697,
+      1920,
+      453
+    ],
+    "destination": "/en/contact/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0069777646476839785,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/",
+    "width": 360,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      246,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      453,
+      324,
+      98
+    ],
+    "footer": [
+      0,
+      4519,
+      360,
+      749
+    ],
+    "destination": "/tr/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/tr/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/_astro/index.DynIPaxt.css",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-mobile.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/",
+    "width": 390,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      276,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      532,
+      354,
+      67
+    ],
+    "footer": [
+      0,
+      4486,
+      390,
+      702
+    ],
+    "destination": "/tr/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.00832970491156507,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/tr/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/_astro/index.DynIPaxt.css",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/why-ikram/quality-mobile.webp",
+      "/images/why-ikram/global-cuisines-mobile.webp",
+      "/images/why-ikram/modern-equipment-mobile.webp",
+      "/images/why-ikram/seasonal-operations-mobile.webp",
+      "/images/partners/partner-01.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-08.webp",
+      "/images/partners/partner-07.webp",
+      "/images/partners/partner-06.webp",
+      "/images/home/hero/slide-02-mobile.webp",
+      "/images/home/hero/slide-03-mobile.webp",
+      "/images/home/hero/slide-04-mobile.webp",
+      "/images/home/hero/slide-05-mobile.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/",
+    "width": 430,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      316,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      554,
+      372,
+      69
+    ],
+    "footer": [
+      0,
+      4501,
+      430,
+      657
+    ],
+    "destination": "/tr/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/tr/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/about/about-03-mobile.webp",
+      "/images/home/hero/slide-02-mobile.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/",
+    "width": 768,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      37,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      641,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      31,
+      604,
+      474,
+      89
+    ],
+    "footer": [
+      0,
+      3980,
+      768,
+      806
+    ],
+    "destination": "/tr/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.008512618152006173,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/tr/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/about/about-03-desktop.webp",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/ready-meals-desktop.webp"
+    ]
+  },
+  {
+    "route": "/tr/",
+    "width": 1024,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      54,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      657,
+      34,
+      247,
+      44
+    ],
+    "language": [
+      932,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      48,
+      581,
+      552,
+      103
+    ],
+    "footer": [
+      0,
+      3689,
+      1024,
+      400
+    ],
+    "destination": "/tr/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.008974613613552517,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/tr/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp"
+    ]
+  },
+  {
+    "route": "/tr/",
+    "width": 1280,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      63,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      891,
+      34,
+      260,
+      44
+    ],
+    "language": [
+      1179,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      57,
+      563,
+      629,
+      117
+    ],
+    "footer": [
+      0,
+      3905,
+      1280,
+      416
+    ],
+    "destination": "/tr/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.008075508456759983,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/tr/",
+      "/_astro/index.DynIPaxt.css",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp"
+    ]
+  },
+  {
+    "route": "/tr/",
+    "width": 1440,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      70,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1036,
+      34,
+      268,
+      44
+    ],
+    "language": [
+      1332,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      64,
+      553,
+      677,
+      126
+    ],
+    "footer": [
+      0,
+      4073,
+      1440,
+      425
+    ],
+    "destination": "/tr/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.007579845303926612,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/tr/",
+      "/images/brand/foodcom-lockup.webp",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/_astro/index.DynIPaxt.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/why-ikram/global-cuisines-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp",
+      "/images/why-ikram/modern-equipment-desktop.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-01.webp",
+      "/images/why-ikram/seasonal-operations-desktop.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-08.webp",
+      "/images/partners/partner-07.webp",
+      "/images/footer/mina-desktop.webp",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/images/home/hero/slide-03-desktop.webp",
+      "/images/home/hero/slide-04-desktop.webp",
+      "/images/home/hero/slide-05-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/",
+    "width": 1920,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      310,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1276,
+      34,
+      268,
+      44
+    ],
+    "language": [
+      1572,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      304,
+      526,
+      821,
+      153
+    ],
+    "footer": [
+      0,
+      4480,
+      1920,
+      453
+    ],
+    "destination": "/tr/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.00461071762273341,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/tr/",
+      "/_astro/index.DynIPaxt.css",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/ready-meals-desktop.webp"
+    ]
+  },
+  {
+    "route": "/tr/about/",
+    "width": 360,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      27,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      246,
+      22,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      -329,
+      324,
+      98
+    ],
+    "footer": [
+      0,
+      3737,
+      360,
+      749
+    ],
+    "destination": "/tr/#hakkimizda",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.014609593032641897,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/tr/",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/brand/foodcom-lockup.webp",
+      "/_astro/index.DynIPaxt.css",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/ready-meals-mobile.webp"
+    ]
+  },
+  {
+    "route": "/tr/about/",
+    "width": 390,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      27,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      276,
+      22,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      -251,
+      354,
+      67
+    ],
+    "footer": [
+      0,
+      3703,
+      390,
+      702
+    ],
+    "destination": "/tr/#hakkimizda",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0012406418405834412,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/tr/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/images/why-ikram/modern-equipment-mobile.webp",
+      "/images/why-ikram/global-cuisines-mobile.webp",
+      "/images/why-ikram/seasonal-operations-mobile.webp",
+      "/images/why-ikram/quality-mobile.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-01.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-08.webp",
+      "/images/partners/partner-07.webp"
+    ]
+  },
+  {
+    "route": "/tr/about/",
+    "width": 430,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      27,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      316,
+      22,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      -229,
+      372,
+      69
+    ],
+    "footer": [
+      0,
+      3718,
+      430,
+      657
+    ],
+    "destination": "/tr/#hakkimizda",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.01666695096983237,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/tr/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/ready-meals-mobile.webp"
+    ]
+  },
+  {
+    "route": "/tr/about/",
+    "width": 768,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      37,
+      29,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      641,
+      24,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      31,
+      -238,
+      474,
+      89
+    ],
+    "footer": [
+      0,
+      3138,
+      768,
+      806
+    ],
+    "destination": "/tr/#hakkimizda",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.018556195746527778,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/tr/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/why-ikram/quality-mobile.webp"
+    ]
+  },
+  {
+    "route": "/tr/about/",
+    "width": 1024,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      54,
+      35,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      657,
+      36,
+      247,
+      44
+    ],
+    "language": [
+      932,
+      36,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      48,
+      -243,
+      552,
+      103
+    ],
+    "footer": [
+      0,
+      2865,
+      1024,
+      400
+    ],
+    "destination": "/tr/#hakkimizda",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.016858565310637154,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/tr/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/why-ikram/global-cuisines-desktop.webp"
+    ]
+  },
+  {
+    "route": "/tr/about/",
+    "width": 1280,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      63,
+      35,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      891,
+      36,
+      260,
+      44
+    ],
+    "language": [
+      1179,
+      36,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      57,
+      -264,
+      629,
+      117
+    ],
+    "footer": [
+      0,
+      3078,
+      1280,
+      416
+    ],
+    "destination": "/tr/#hakkimizda",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0022022430419921875,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/tr/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp"
+    ]
+  },
+  {
+    "route": "/tr/about/",
+    "width": 1440,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      70,
+      35,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1036,
+      36,
+      268,
+      44
+    ],
+    "language": [
+      1332,
+      36,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      64,
+      -276,
+      677,
+      126
+    ],
+    "footer": [
+      0,
+      3244,
+      1440,
+      425
+    ],
+    "destination": "/tr/#hakkimizda",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.013341911108699844,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/tr/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp",
+      "/images/why-ikram/modern-equipment-desktop.webp",
+      "/images/partners/partner-01.webp",
+      "/images/why-ikram/global-cuisines-desktop.webp",
+      "/images/why-ikram/seasonal-operations-desktop.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-07.webp",
+      "/images/partners/partner-08.webp",
+      "/images/footer/mina-desktop.webp"
+    ]
+  },
+  {
+    "route": "/tr/about/",
+    "width": 1920,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      310,
+      35,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1276,
+      36,
+      268,
+      44
+    ],
+    "language": [
+      1572,
+      36,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      304,
+      -310,
+      821,
+      153
+    ],
+    "footer": [
+      0,
+      3644,
+      1920,
+      453
+    ],
+    "destination": "/tr/#hakkimizda",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0010968709309895834,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/tr/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp"
+    ]
+  },
+  {
+    "route": "/tr/careers/",
+    "width": 360,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      246,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      253,
+      324,
+      72
+    ],
+    "footer": [
+      0,
+      586,
+      360,
+      749
+    ],
+    "destination": "/tr/careers/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0005921823584656679,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/careers/",
+    "width": 390,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      276,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      265,
+      354,
+      73
+    ],
+    "footer": [
+      0,
+      586,
+      390,
+      702
+    ],
+    "destination": "/tr/careers/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0005525057157555726,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/careers/",
+      "/images/brand/foodcom-lockup.webp",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/careers/",
+    "width": 430,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      316,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      19,
+      264,
+      391,
+      75
+    ],
+    "footer": [
+      0,
+      586,
+      430,
+      657
+    ],
+    "destination": "/tr/careers/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0011678722426782656,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/careers/",
+    "width": 768,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      37,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      641,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      130,
+      329,
+      508,
+      44
+    ],
+    "footer": [
+      0,
+      665,
+      768,
+      806
+    ],
+    "destination": "/tr/careers/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0018313368055555557,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/careers/",
+    "width": 1024,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      54,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      657,
+      34,
+      247,
+      44
+    ],
+    "language": [
+      932,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      229,
+      356,
+      566,
+      49
+    ],
+    "footer": [
+      0,
+      697,
+      1024,
+      400
+    ],
+    "destination": "/tr/careers/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.001688438918855455,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/footer/mina-desktop.webp"
+    ]
+  },
+  {
+    "route": "/tr/careers/",
+    "width": 1280,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      63,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      891,
+      34,
+      260,
+      44
+    ],
+    "language": [
+      1179,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      328,
+      352,
+      623,
+      54
+    ],
+    "footer": [
+      0,
+      697,
+      1280,
+      416
+    ],
+    "destination": "/tr/careers/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.00025351392957899307,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/careers/",
+    "width": 1440,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      70,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1036,
+      34,
+      268,
+      44
+    ],
+    "language": [
+      1332,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      391,
+      349,
+      659,
+      57
+    ],
+    "footer": [
+      0,
+      697,
+      1440,
+      425
+    ],
+    "destination": "/tr/careers/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0009908378946437756,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/careers/",
+    "width": 1920,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      310,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1276,
+      34,
+      268,
+      44
+    ],
+    "language": [
+      1572,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      580,
+      340,
+      760,
+      66
+    ],
+    "footer": [
+      0,
+      697,
+      1920,
+      453
+    ],
+    "destination": "/tr/careers/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0007194638946909965,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/careers/",
+      "/images/brand/foodcom-lockup.webp",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/contact/",
+    "width": 360,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      246,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      211,
+      324,
+      72
+    ],
+    "footer": [
+      0,
+      586,
+      360,
+      749
+    ],
+    "destination": "/tr/contact/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0010515249299487882,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/contact/",
+    "width": 390,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      276,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      210,
+      354,
+      73
+    ],
+    "footer": [
+      0,
+      586,
+      390,
+      702
+    ],
+    "destination": "/tr/contact/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.039868040622593685,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/contact/",
+    "width": 430,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      316,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      21,
+      254,
+      387,
+      37
+    ],
+    "footer": [
+      0,
+      586,
+      430,
+      657
+    ],
+    "destination": "/tr/contact/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0022577249971988656,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/contact/",
+    "width": 768,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      37,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      641,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      157,
+      285,
+      455,
+      44
+    ],
+    "footer": [
+      0,
+      665,
+      768,
+      806
+    ],
+    "destination": "/tr/contact/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0015115270041634516,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/contact/",
+    "width": 1024,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      54,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      657,
+      34,
+      247,
+      44
+    ],
+    "language": [
+      932,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      259,
+      311,
+      506,
+      49
+    ],
+    "footer": [
+      0,
+      697,
+      1024,
+      400
+    ],
+    "destination": "/tr/contact/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0012366598844528198,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/contact/",
+    "width": 1280,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      63,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      891,
+      34,
+      260,
+      44
+    ],
+    "language": [
+      1179,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      361,
+      306,
+      558,
+      54
+    ],
+    "footer": [
+      0,
+      697,
+      1280,
+      416
+    ],
+    "destination": "/tr/contact/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0008572191662258573,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/contact/",
+    "width": 1440,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      70,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1036,
+      34,
+      268,
+      44
+    ],
+    "language": [
+      1332,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      425,
+      302,
+      590,
+      57
+    ],
+    "footer": [
+      0,
+      697,
+      1440,
+      425
+    ],
+    "destination": "/tr/contact/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.002769117617509002,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/contact/",
+    "width": 1920,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      310,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1276,
+      34,
+      268,
+      44
+    ],
+    "language": [
+      1572,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      620,
+      291,
+      680,
+      66
+    ],
+    "footer": [
+      0,
+      697,
+      1920,
+      453
+    ],
+    "destination": "/tr/contact/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0008249877552927277,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/",
+    "width": 360,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      246,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      461,
+      324,
+      65
+    ],
+    "footer": [
+      0,
+      4652,
+      360,
+      749
+    ],
+    "destination": "/id/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/id/",
+      "/_astro/index.DynIPaxt.css",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-mobile.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/",
+    "width": 390,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      276,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      507,
+      354,
+      67
+    ],
+    "footer": [
+      0,
+      4611,
+      390,
+      722
+    ],
+    "destination": "/id/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.00913311183340662,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/id/",
+      "/_astro/index.DynIPaxt.css",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/images/why-ikram/quality-mobile.webp",
+      "/images/why-ikram/global-cuisines-mobile.webp",
+      "/images/partners/partner-01.webp",
+      "/images/why-ikram/seasonal-operations-mobile.webp",
+      "/images/partners/partner-04.webp",
+      "/images/why-ikram/modern-equipment-mobile.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-07.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-08.webp",
+      "/images/home/hero/slide-02-mobile.webp",
+      "/images/home/hero/slide-03-mobile.webp",
+      "/images/home/hero/slide-04-mobile.webp",
+      "/images/home/hero/slide-05-mobile.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/",
+    "width": 430,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      316,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      529,
+      372,
+      69
+    ],
+    "footer": [
+      0,
+      4556,
+      430,
+      677
+    ],
+    "destination": "/id/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/id/",
+      "/_astro/index.DynIPaxt.css",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/about/about-03-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/home/hero/slide-02-mobile.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/",
+    "width": 768,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      37,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      641,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      31,
+      576,
+      474,
+      89
+    ],
+    "footer": [
+      0,
+      4092,
+      768,
+      806
+    ],
+    "destination": "/id/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/id/",
+      "/_astro/index.DynIPaxt.css",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/",
+    "width": 1024,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      54,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      594,
+      34,
+      310,
+      44
+    ],
+    "language": [
+      932,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      48,
+      552,
+      552,
+      103
+    ],
+    "footer": [
+      0,
+      3794,
+      1024,
+      400
+    ],
+    "destination": "/id/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.00012208256456587048,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/id/",
+      "/_astro/index.DynIPaxt.css",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp"
+    ]
+  },
+  {
+    "route": "/id/",
+    "width": 1280,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      63,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      828,
+      34,
+      323,
+      44
+    ],
+    "language": [
+      1179,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      57,
+      533,
+      629,
+      117
+    ],
+    "footer": [
+      0,
+      3912,
+      1280,
+      416
+    ],
+    "destination": "/id/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.00006124513414171007,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/id/",
+      "/_astro/index.DynIPaxt.css",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp"
+    ]
+  },
+  {
+    "route": "/id/",
+    "width": 1440,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      70,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      973,
+      34,
+      331,
+      44
+    ],
+    "language": [
+      1332,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      64,
+      522,
+      677,
+      126
+    ],
+    "footer": [
+      0,
+      4102,
+      1440,
+      425
+    ],
+    "destination": "/id/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.00004958774059070645,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [
+      "net::ERR_ABORTED /images/home/hero/slide-01-mobile.webp",
+      "net::ERR_ABORTED /images/about/about-02-mobile.webp",
+      "net::ERR_ABORTED /images/about/about-01-mobile.webp",
+      "net::ERR_ABORTED /images/about/about-03-mobile.webp",
+      "net::ERR_ABORTED /images/services/hajj-umrah-mobile.webp",
+      "net::ERR_ABORTED /images/services/hotel-catering-mobile.webp",
+      "net::ERR_ABORTED /images/services/central-kitchens-mobile.webp",
+      "net::ERR_ABORTED /images/services/ready-meals-mobile.webp",
+      "net::ERR_ABORTED /images/why-ikram/quality-mobile.webp",
+      "net::ERR_ABORTED /images/why-ikram/global-cuisines-mobile.webp",
+      "net::ERR_ABORTED /images/why-ikram/modern-equipment-mobile.webp",
+      "net::ERR_ABORTED /images/why-ikram/seasonal-operations-mobile.webp"
+    ],
+    "requests": [
+      "/id/",
+      "/_astro/index.DynIPaxt.css",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/why-ikram/global-cuisines-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp",
+      "/images/partners/partner-01.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-02.webp",
+      "/images/why-ikram/modern-equipment-desktop.webp",
+      "/images/why-ikram/seasonal-operations-desktop.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-07.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-08.webp",
+      "/images/footer/mina-desktop.webp",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/images/home/hero/slide-03-desktop.webp",
+      "/images/home/hero/slide-04-desktop.webp",
+      "/images/home/hero/slide-05-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/",
+    "width": 1920,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      310,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1213,
+      34,
+      331,
+      44
+    ],
+    "language": [
+      1572,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      304,
+      495,
+      821,
+      153
+    ],
+    "footer": [
+      0,
+      4480,
+      1920,
+      453
+    ],
+    "destination": "/id/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.00003649244897159529,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/id/",
+      "/_astro/index.DynIPaxt.css",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp"
+    ]
+  },
+  {
+    "route": "/id/about/",
+    "width": 360,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      27,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      246,
+      22,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      -321,
+      324,
+      65
+    ],
+    "footer": [
+      0,
+      3870,
+      360,
+      749
+    ],
+    "destination": "/id/#tentang-ikram",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0012331259405673725,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/id/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp"
+    ]
+  },
+  {
+    "route": "/id/about/",
+    "width": 390,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      27,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      276,
+      22,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      -276,
+      354,
+      67
+    ],
+    "footer": [
+      0,
+      3828,
+      390,
+      722
+    ],
+    "destination": "/id/#tentang-ikram",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0012406418405834412,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/id/",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/brand/foodcom-lockup.webp",
+      "/_astro/index.DynIPaxt.css",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/images/why-ikram/quality-mobile.webp",
+      "/images/why-ikram/modern-equipment-mobile.webp",
+      "/images/why-ikram/global-cuisines-mobile.webp",
+      "/images/why-ikram/seasonal-operations-mobile.webp",
+      "/images/partners/partner-01.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-07.webp",
+      "/images/partners/partner-08.webp"
+    ]
+  },
+  {
+    "route": "/id/about/",
+    "width": 430,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      27,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      316,
+      22,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      -254,
+      372,
+      69
+    ],
+    "footer": [
+      0,
+      3773,
+      430,
+      677
+    ],
+    "destination": "/id/#tentang-ikram",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0012490316824618432,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/id/",
+      "/images/brand/foodcom-lockup.webp",
+      "/_astro/index.DynIPaxt.css",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp"
+    ]
+  },
+  {
+    "route": "/id/about/",
+    "width": 768,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      37,
+      29,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      641,
+      24,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      31,
+      -266,
+      474,
+      89
+    ],
+    "footer": [
+      0,
+      3250,
+      768,
+      806
+    ],
+    "destination": "/id/#tentang-ikram",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.014748352754067003,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/id/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp"
+    ]
+  },
+  {
+    "route": "/id/about/",
+    "width": 1024,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      54,
+      35,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      594,
+      36,
+      310,
+      44
+    ],
+    "language": [
+      932,
+      36,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      48,
+      -272,
+      552,
+      103
+    ],
+    "footer": [
+      0,
+      2970,
+      1024,
+      400
+    ],
+    "destination": "/id/#tentang-ikram",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0027621385786268447,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/id/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp"
+    ]
+  },
+  {
+    "route": "/id/about/",
+    "width": 1280,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      63,
+      35,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      828,
+      36,
+      323,
+      44
+    ],
+    "language": [
+      1179,
+      36,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      57,
+      -294,
+      629,
+      117
+    ],
+    "footer": [
+      0,
+      3085,
+      1280,
+      416
+    ],
+    "destination": "/id/#tentang-ikram",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.00220020997789171,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/id/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp"
+    ]
+  },
+  {
+    "route": "/id/about/",
+    "width": 1440,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      70,
+      35,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      973,
+      36,
+      331,
+      44
+    ],
+    "language": [
+      1332,
+      36,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      64,
+      -307,
+      677,
+      126
+    ],
+    "footer": [
+      0,
+      3273,
+      1440,
+      425
+    ],
+    "destination": "/id/#tentang-ikram",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.011820187114197531,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/id/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp",
+      "/images/partners/partner-01.webp",
+      "/images/why-ikram/modern-equipment-desktop.webp",
+      "/images/why-ikram/global-cuisines-desktop.webp",
+      "/images/partners/partner-02.webp",
+      "/images/why-ikram/seasonal-operations-desktop.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-07.webp",
+      "/images/partners/partner-08.webp",
+      "/images/partners/partner-04.webp",
+      "/images/footer/mina-desktop.webp"
+    ]
+  },
+  {
+    "route": "/id/about/",
+    "width": 1920,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      310,
+      35,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1213,
+      36,
+      331,
+      44
+    ],
+    "language": [
+      1572,
+      36,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      304,
+      -341,
+      821,
+      153
+    ],
+    "footer": [
+      0,
+      3644,
+      1920,
+      453
+    ],
+    "destination": "/id/#tentang-ikram",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.011137904103597007,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/about/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/id/",
+      "/_astro/index.DynIPaxt.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp"
+    ]
+  },
+  {
+    "route": "/id/careers/",
+    "width": 360,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      246,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      253,
+      324,
+      72
+    ],
+    "footer": [
+      0,
+      586,
+      360,
+      749
+    ],
+    "destination": "/id/careers/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0005064455186878103,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/careers/",
+    "width": 390,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      276,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      265,
+      354,
+      73
+    ],
+    "footer": [
+      0,
+      586,
+      390,
+      722
+    ],
+    "destination": "/id/careers/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.00040616636401490737,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/careers/",
+    "width": 430,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      316,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      19,
+      264,
+      391,
+      75
+    ],
+    "footer": [
+      0,
+      586,
+      430,
+      677
+    ],
+    "destination": "/id/careers/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0004019284993807469,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/careers/",
+    "width": 768,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      37,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      641,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      63,
+      329,
+      643,
+      44
+    ],
+    "footer": [
+      0,
+      665,
+      768,
+      806
+    ],
+    "destination": "/id/careers/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.007291146134741512,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/careers/",
+    "width": 1024,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      54,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      594,
+      34,
+      310,
+      44
+    ],
+    "language": [
+      932,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      154,
+      356,
+      715,
+      49
+    ],
+    "footer": [
+      0,
+      697,
+      1024,
+      400
+    ],
+    "destination": "/id/careers/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0018964961998992496,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/footer/mina-desktop.webp"
+    ]
+  },
+  {
+    "route": "/id/careers/",
+    "width": 1280,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      63,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      828,
+      34,
+      323,
+      44
+    ],
+    "language": [
+      1179,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      246,
+      352,
+      788,
+      54
+    ],
+    "footer": [
+      0,
+      697,
+      1280,
+      416
+    ],
+    "destination": "/id/careers/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.001539162211947971,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/careers/",
+    "width": 1440,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      70,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      973,
+      34,
+      331,
+      44
+    ],
+    "language": [
+      1332,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      303,
+      349,
+      833,
+      57
+    ],
+    "footer": [
+      0,
+      697,
+      1440,
+      425
+    ],
+    "destination": "/id/careers/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0013647947460535621,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/careers/",
+    "width": 1920,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      310,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1213,
+      34,
+      331,
+      44
+    ],
+    "language": [
+      1572,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      480,
+      340,
+      961,
+      66
+    ],
+    "footer": [
+      0,
+      697,
+      1920,
+      453
+    ],
+    "destination": "/id/careers/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0011013205069082756,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/careers/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/contact/",
+    "width": 360,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      246,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      197,
+      324,
+      72
+    ],
+    "footer": [
+      0,
+      586,
+      360,
+      749
+    ],
+    "destination": "/id/contact/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.00897147290744817,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/contact/",
+    "width": 390,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      276,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      210,
+      354,
+      73
+    ],
+    "footer": [
+      0,
+      586,
+      390,
+      722
+    ],
+    "destination": "/id/contact/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.002207155806335126,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/contact/",
+    "width": 430,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      24,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      316,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      19,
+      208,
+      391,
+      75
+    ],
+    "footer": [
+      0,
+      586,
+      430,
+      677
+    ],
+    "destination": "/id/contact/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.06793491479458609,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/contact/",
+    "width": 768,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      37,
+      23,
+      88,
+      32
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      641,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      153,
+      285,
+      462,
+      44
+    ],
+    "footer": [
+      0,
+      665,
+      768,
+      806
+    ],
+    "destination": "/id/contact/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0008992567274305555,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/contact/",
+    "width": 1024,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      54,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      594,
+      34,
+      310,
+      44
+    ],
+    "language": [
+      932,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      255,
+      311,
+      514,
+      49
+    ],
+    "footer": [
+      0,
+      697,
+      1024,
+      400
+    ],
+    "destination": "/id/contact/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0005255052778455946,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/footer/mina-desktop.webp"
+    ]
+  },
+  {
+    "route": "/id/contact/",
+    "width": 1280,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      63,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      828,
+      34,
+      323,
+      44
+    ],
+    "language": [
+      1179,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      357,
+      306,
+      566,
+      54
+    ],
+    "footer": [
+      0,
+      697,
+      1280,
+      416
+    ],
+    "destination": "/id/contact/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.0004466842863294813,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/contact/",
+    "width": 1440,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      70,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      973,
+      34,
+      331,
+      44
+    ],
+    "language": [
+      1332,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      421,
+      302,
+      598,
+      57
+    ],
+    "footer": [
+      0,
+      697,
+      1440,
+      425
+    ],
+    "destination": "/id/contact/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.00027646491072959534,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/contact/",
+    "width": 1920,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      310,
+      33,
+      120,
+      44
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1213,
+      34,
+      331,
+      44
+    ],
+    "language": [
+      1572,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      615,
+      291,
+      690,
+      66
+    ],
+    "footer": [
+      0,
+      697,
+      1920,
+      453
+    ],
+    "destination": "/id/contact/",
+    "logoAlt": "FOODCOM",
+    "logoAsset": "/images/brand/foodcom-lockup.webp",
+    "icon": "/images/favicon.ico",
+    "duplicateIds": [],
+    "layoutShift": 0.00018152375397858798,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/contact/",
+      "/_astro/BaseLayout.MBRwgR8y.css",
+      "/images/brand/foodcom-lockup.webp",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  }
+]

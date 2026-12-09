@@ -1,0 +1,28 @@
+---
+import type { CareersCopy } from "../../i18n/careers.ts";
+import type { JobOpening } from "../../services/recruitment.ts";
+import JobOpeningItem from "./JobOpeningItem.astro";
+
+interface Props { jobs: readonly JobOpening[]; text: CareersCopy }
+const { jobs, text } = Astro.props;
+---
+
+<section class="careers-band careers-openings" aria-labelledby="openings-title">
+  <div class="careers-wrap careers-prose">
+    <h2 id="openings-title">{text.openings}</h2>
+    <p>{text.openingsIntro}</p>
+    {jobs.length ? (
+      <ul class="careers-job-list" role="list">
+        {jobs.map((job) => <JobOpeningItem {job} {text} />)}
+      </ul>
+    ) : (
+      <div class="careers-empty careers-editorial">
+        <h3>{text.empty}</h3>
+        <div class="careers-prose">
+          <p>{text.emptyCopy}</p>
+          <a class="careers-link" href="#career-application" data-general-application>{text.general}</a>
+        </div>
+      </div>
+    )}
+  </div>
+</section>

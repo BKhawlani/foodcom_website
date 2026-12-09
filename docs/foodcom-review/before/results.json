@@ -1,0 +1,8532 @@
+[
+  {
+    "route": "/ar/",
+    "width": 360,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      254,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      70,
+      18,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      480,
+      324,
+      91
+    ],
+    "footer": [
+      0,
+      4422,
+      360,
+      795
+    ],
+    "destination": "/ar/",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/ar/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/home/hero/slide-02-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp"
+    ]
+  },
+  {
+    "route": "/ar/",
+    "width": 390,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      284,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      70,
+      18,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      526,
+      354,
+      93
+    ],
+    "footer": [
+      0,
+      4401,
+      390,
+      772
+    ],
+    "destination": "/ar/",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/ar/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/why-ikram/global-cuisines-mobile.webp",
+      "/images/why-ikram/quality-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/images/why-ikram/modern-equipment-mobile.webp",
+      "/images/partners/partner-01.webp",
+      "/images/why-ikram/seasonal-operations-mobile.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-07.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-08.webp",
+      "/images/home/hero/slide-02-mobile.webp",
+      "/images/home/hero/slide-03-mobile.webp",
+      "/images/home/hero/slide-04-mobile.webp",
+      "/images/home/hero/slide-05-mobile.webp"
+    ]
+  },
+  {
+    "route": "/ar/",
+    "width": 430,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      324,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      70,
+      18,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      40,
+      549,
+      372,
+      96
+    ],
+    "footer": [
+      0,
+      4345,
+      430,
+      691
+    ],
+    "destination": "/ar/",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/ar/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/home/hero/slide-02-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp"
+    ]
+  },
+  {
+    "route": "/ar/",
+    "width": 768,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      649,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      83,
+      18,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      263,
+      565,
+      474,
+      122
+    ],
+    "footer": [
+      0,
+      3856,
+      768,
+      838
+    ],
+    "destination": "/ar/",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/ar/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp"
+    ]
+  },
+  {
+    "route": "/ar/",
+    "width": 1024,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      856,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      120,
+      34,
+      272,
+      44
+    ],
+    "language": [
+      48,
+      34,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      424,
+      537,
+      552,
+      143
+    ],
+    "footer": [
+      0,
+      3656,
+      1024,
+      430
+    ],
+    "destination": "/ar/",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.02309755086898804,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/ar/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp"
+    ]
+  },
+  {
+    "route": "/ar/",
+    "width": 1280,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      1103,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      129,
+      34,
+      284,
+      44
+    ],
+    "language": [
+      57,
+      34,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      594,
+      514,
+      629,
+      163
+    ],
+    "footer": [
+      0,
+      3868,
+      1280,
+      459
+    ],
+    "destination": "/ar/",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.022580299377441406,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/ar/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp"
+    ]
+  },
+  {
+    "route": "/ar/",
+    "width": 1440,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      1256,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      136,
+      34,
+      292,
+      44
+    ],
+    "language": [
+      64,
+      34,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      699,
+      499,
+      677,
+      175
+    ],
+    "footer": [
+      0,
+      4034,
+      1440,
+      479
+    ],
+    "destination": "/ar/",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.022484983174725654,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [
+      "net::ERR_ABORTED /images/home/hero/slide-01-mobile.webp",
+      "net::ERR_ABORTED /images/about/about-02-mobile.webp",
+      "net::ERR_ABORTED /images/about/about-01-mobile.webp",
+      "net::ERR_ABORTED /images/about/about-03-mobile.webp",
+      "net::ERR_ABORTED /images/services/hajj-umrah-mobile.webp",
+      "net::ERR_ABORTED /images/services/hotel-catering-mobile.webp",
+      "net::ERR_ABORTED /images/services/central-kitchens-mobile.webp",
+      "net::ERR_ABORTED /images/services/ready-meals-mobile.webp",
+      "net::ERR_ABORTED /images/why-ikram/quality-mobile.webp",
+      "net::ERR_ABORTED /images/why-ikram/global-cuisines-mobile.webp",
+      "net::ERR_ABORTED /images/why-ikram/modern-equipment-mobile.webp",
+      "net::ERR_ABORTED /images/why-ikram/seasonal-operations-mobile.webp"
+    ],
+    "requests": [
+      "/ar/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/why-ikram/global-cuisines-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp",
+      "/images/why-ikram/seasonal-operations-desktop.webp",
+      "/images/why-ikram/modern-equipment-desktop.webp",
+      "/images/partners/partner-01.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-07.webp",
+      "/images/partners/partner-08.webp",
+      "/images/footer/mina-desktop.webp",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/images/home/hero/slide-03-desktop.webp",
+      "/images/home/hero/slide-04-desktop.webp",
+      "/images/home/hero/slide-05-desktop.webp"
+    ]
+  },
+  {
+    "route": "/ar/",
+    "width": 1920,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      1496,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      376,
+      34,
+      292,
+      44
+    ],
+    "language": [
+      304,
+      34,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      795,
+      462,
+      821,
+      212
+    ],
+    "footer": [
+      0,
+      4484,
+      1920,
+      504
+    ],
+    "destination": "/ar/",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.01687652463088801,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/ar/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp"
+    ]
+  },
+  {
+    "route": "/ar/about/",
+    "width": 360,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      273,
+      18,
+      69,
+      52
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      70,
+      22,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      -302,
+      324,
+      91
+    ],
+    "footer": [
+      0,
+      3640,
+      360,
+      795
+    ],
+    "destination": "/ar/#%D8%B9%D9%86-%D8%A5%D9%83%D8%B1%D8%A7%D9%85",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0012331259405673725,
+    "interactions": {},
+    "errors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "requests": [
+      "/ar/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/ar/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/ready-meals-mobile.webp"
+    ]
+  },
+  {
+    "route": "/ar/about/",
+    "width": 390,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      303,
+      18,
+      69,
+      52
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      70,
+      22,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      -257,
+      354,
+      93
+    ],
+    "footer": [
+      0,
+      3618,
+      390,
+      772
+    ],
+    "destination": "/ar/#%D8%B9%D9%86-%D8%A5%D9%83%D8%B1%D8%A7%D9%85",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0358808581950163,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/ar/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/why-ikram/quality-mobile.webp",
+      "/images/why-ikram/global-cuisines-mobile.webp",
+      "/images/why-ikram/seasonal-operations-mobile.webp",
+      "/images/why-ikram/modern-equipment-mobile.webp",
+      "/images/partners/partner-01.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-07.webp",
+      "/images/partners/partner-08.webp"
+    ]
+  },
+  {
+    "route": "/ar/about/",
+    "width": 430,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      343,
+      18,
+      69,
+      52
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      70,
+      22,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      40,
+      -234,
+      372,
+      96
+    ],
+    "footer": [
+      0,
+      3562,
+      430,
+      691
+    ],
+    "destination": "/ar/#%D8%B9%D9%86-%D8%A5%D9%83%D8%B1%D8%A7%D9%85",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.02569699993655006,
+    "interactions": {},
+    "errors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "requests": [
+      "/ar/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/ar/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/brand/logo.png",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/about/",
+    "width": 768,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      668,
+      20,
+      69,
+      52
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      83,
+      24,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      263,
+      -277,
+      474,
+      122
+    ],
+    "footer": [
+      0,
+      3014,
+      768,
+      838
+    ],
+    "destination": "/ar/#%D8%B9%D9%86-%D8%A5%D9%83%D8%B1%D8%A7%D9%85",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.03775378186889146,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/ar/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/brand/logo.png",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/why-ikram/quality-mobile.webp",
+      "/images/why-ikram/global-cuisines-mobile.webp"
+    ]
+  },
+  {
+    "route": "/ar/about/",
+    "width": 1024,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      880,
+      22,
+      96,
+      72
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      120,
+      36,
+      272,
+      44
+    ],
+    "language": [
+      48,
+      36,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      424,
+      -287,
+      552,
+      143
+    ],
+    "footer": [
+      0,
+      2832,
+      1024,
+      430
+    ],
+    "destination": "/ar/#%D8%B9%D9%86-%D8%A5%D9%83%D8%B1%D8%A7%D9%85",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0032430009047190347,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/ar/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp",
+      "/images/why-ikram/global-cuisines-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/about/",
+    "width": 1280,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      1127,
+      22,
+      96,
+      72
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      129,
+      36,
+      284,
+      44
+    ],
+    "language": [
+      57,
+      36,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      594,
+      -313,
+      629,
+      163
+    ],
+    "footer": [
+      0,
+      3041,
+      1280,
+      459
+    ],
+    "destination": "/ar/#%D8%B9%D9%86-%D8%A5%D9%83%D8%B1%D8%A7%D9%85",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.019880145263671874,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/ar/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/brand/logo.png",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/about/",
+    "width": 1440,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      1280,
+      22,
+      96,
+      72
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      136,
+      36,
+      292,
+      44
+    ],
+    "language": [
+      64,
+      36,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      699,
+      -330,
+      677,
+      175
+    ],
+    "footer": [
+      0,
+      3205,
+      1440,
+      479
+    ],
+    "destination": "/ar/#%D8%B9%D9%86-%D8%A5%D9%83%D8%B1%D8%A7%D9%85",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.002057721575199331,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/ar/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-03-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp",
+      "/images/why-ikram/global-cuisines-desktop.webp",
+      "/images/partners/partner-01.webp",
+      "/images/why-ikram/modern-equipment-desktop.webp",
+      "/images/why-ikram/seasonal-operations-desktop.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-08.webp",
+      "/images/partners/partner-06.webp",
+      "/images/footer/mina-desktop.webp",
+      "/images/partners/partner-07.webp"
+    ]
+  },
+  {
+    "route": "/ar/about/",
+    "width": 1920,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      1520,
+      22,
+      96,
+      72
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      376,
+      36,
+      292,
+      44
+    ],
+    "language": [
+      304,
+      36,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria",
+      "Manrope"
+    ],
+    "h1": [
+      795,
+      -374,
+      821,
+      212
+    ],
+    "footer": [
+      0,
+      3648,
+      1920,
+      504
+    ],
+    "destination": "/ar/#%D8%B9%D9%86-%D8%A5%D9%83%D8%B1%D8%A7%D9%85",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0020448411070270304,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/ar/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/ready-meals-desktop.webp"
+    ]
+  },
+  {
+    "route": "/ar/careers/",
+    "width": 360,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      254,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      70,
+      18,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      25,
+      274,
+      309,
+      48
+    ],
+    "footer": [
+      0,
+      586,
+      360,
+      795
+    ],
+    "destination": "/ar/careers/",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.006554414366956043,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/careers/",
+    "width": 390,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      284,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      70,
+      18,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      38,
+      274,
+      314,
+      48
+    ],
+    "footer": [
+      0,
+      586,
+      390,
+      772
+    ],
+    "destination": "/ar/careers/",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.006416591651649265,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/careers/",
+    "width": 430,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      324,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      70,
+      18,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      55,
+      273,
+      321,
+      49
+    ],
+    "footer": [
+      0,
+      586,
+      430,
+      691
+    ],
+    "destination": "/ar/careers/",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.005878948048686718,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/careers/",
+    "width": 768,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      649,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      83,
+      18,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      195,
+      320,
+      377,
+      58
+    ],
+    "footer": [
+      0,
+      665,
+      768,
+      838
+    ],
+    "destination": "/ar/careers/",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.01009060113851916,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/careers/",
+    "width": 1024,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      856,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      120,
+      34,
+      272,
+      44
+    ],
+    "language": [
+      48,
+      34,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      302,
+      346,
+      420,
+      65
+    ],
+    "footer": [
+      0,
+      697,
+      1024,
+      430
+    ],
+    "destination": "/ar/careers/",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.003770955138736301,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/careers/",
+    "width": 1280,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      1103,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      129,
+      34,
+      284,
+      44
+    ],
+    "language": [
+      57,
+      34,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      409,
+      340,
+      462,
+      71
+    ],
+    "footer": [
+      0,
+      697,
+      1280,
+      459
+    ],
+    "destination": "/ar/careers/",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0026355698479546444,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/careers/",
+    "width": 1440,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      1256,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      136,
+      34,
+      292,
+      44
+    ],
+    "language": [
+      64,
+      34,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      476,
+      337,
+      489,
+      75
+    ],
+    "footer": [
+      0,
+      697,
+      1440,
+      479
+    ],
+    "destination": "/ar/careers/",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0021847861542459704,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/careers/",
+    "width": 1920,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      1496,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      376,
+      34,
+      292,
+      44
+    ],
+    "language": [
+      304,
+      34,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      678,
+      327,
+      564,
+      87
+    ],
+    "footer": [
+      0,
+      697,
+      1920,
+      504
+    ],
+    "destination": "/ar/careers/",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0016308806619526428,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/contact/",
+    "width": 360,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      254,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      70,
+      18,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      69,
+      231,
+      223,
+      48
+    ],
+    "footer": [
+      0,
+      586,
+      360,
+      795
+    ],
+    "destination": "/ar/contact/",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.005228804358613382,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/contact/",
+    "width": 390,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      284,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      70,
+      18,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      82,
+      231,
+      226,
+      48
+    ],
+    "footer": [
+      0,
+      586,
+      390,
+      772
+    ],
+    "destination": "/ar/contact/",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.004456573420822297,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/contact/",
+    "width": 430,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      324,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      70,
+      18,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      100,
+      229,
+      231,
+      49
+    ],
+    "footer": [
+      0,
+      586,
+      430,
+      691
+    ],
+    "destination": "/ar/contact/",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.020845217885810875,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/contact/",
+    "width": 768,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      649,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      83,
+      18,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      248,
+      274,
+      271,
+      58
+    ],
+    "footer": [
+      0,
+      665,
+      768,
+      838
+    ],
+    "destination": "/ar/contact/",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.02194511733820409,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/contact/",
+    "width": 1024,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      856,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      120,
+      34,
+      272,
+      44
+    ],
+    "language": [
+      48,
+      34,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      361,
+      300,
+      302,
+      65
+    ],
+    "footer": [
+      0,
+      697,
+      1024,
+      430
+    ],
+    "destination": "/ar/contact/",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.012341010173161825,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/contact/",
+    "width": 1280,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      1103,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      129,
+      34,
+      284,
+      44
+    ],
+    "language": [
+      57,
+      34,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      474,
+      293,
+      332,
+      71
+    ],
+    "footer": [
+      0,
+      697,
+      1280,
+      459
+    ],
+    "destination": "/ar/contact/",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.008290543619791665,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/contact/",
+    "width": 1440,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      1256,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      136,
+      34,
+      292,
+      44
+    ],
+    "language": [
+      64,
+      34,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      544,
+      289,
+      351,
+      75
+    ],
+    "footer": [
+      0,
+      697,
+      1440,
+      479
+    ],
+    "destination": "/ar/contact/",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0067901657878943755,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/ar/contact/",
+    "width": 1920,
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "overflow": 0,
+    "logo": [
+      1496,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      376,
+      34,
+      292,
+      44
+    ],
+    "language": [
+      304,
+      34,
+      44,
+      44
+    ],
+    "font": "Alexandria, \"Segoe UI\", Tahoma, sans-serif",
+    "loadedFonts": [
+      "Alexandria"
+    ],
+    "h1": [
+      757,
+      277,
+      405,
+      87
+    ],
+    "footer": [
+      0,
+      697,
+      1920,
+      504
+    ],
+    "destination": "/ar/contact/",
+    "logoAlt": "شركة إكرام لخدمات الإعاشة",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.00150018691074701,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/ar/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/",
+    "width": 360,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      246,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      486,
+      324,
+      65
+    ],
+    "footer": [
+      0,
+      4431,
+      360,
+      786
+    ],
+    "destination": "/en/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/en/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-mobile.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-mobile.webp"
+    ]
+  },
+  {
+    "route": "/en/",
+    "width": 390,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      276,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      557,
+      354,
+      67
+    ],
+    "footer": [
+      0,
+      4364,
+      390,
+      744
+    ],
+    "destination": "/en/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/en/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/ready-meals-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/why-ikram/global-cuisines-mobile.webp",
+      "/images/why-ikram/seasonal-operations-mobile.webp",
+      "/images/partners/partner-02.webp",
+      "/images/why-ikram/quality-mobile.webp",
+      "/images/why-ikram/modern-equipment-mobile.webp",
+      "/images/partners/partner-01.webp",
+      "/images/partners/partner-08.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-07.webp",
+      "/images/home/hero/slide-02-mobile.webp",
+      "/images/home/hero/slide-03-mobile.webp",
+      "/images/home/hero/slide-04-mobile.webp",
+      "/images/home/hero/slide-05-mobile.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/",
+    "width": 430,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      316,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      554,
+      372,
+      69
+    ],
+    "footer": [
+      0,
+      4385,
+      430,
+      691
+    ],
+    "destination": "/en/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/en/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/brand/logo.png",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-mobile.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp"
+    ]
+  },
+  {
+    "route": "/en/",
+    "width": 768,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      31,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      641,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      31,
+      604,
+      474,
+      89
+    ],
+    "footer": [
+      0,
+      3872,
+      768,
+      838
+    ],
+    "destination": "/en/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.008524675684799383,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/en/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/ready-meals-desktop.webp"
+    ]
+  },
+  {
+    "route": "/en/",
+    "width": 1024,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      48,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      615,
+      34,
+      289,
+      44
+    ],
+    "language": [
+      932,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      48,
+      581,
+      552,
+      103
+    ],
+    "footer": [
+      0,
+      3641,
+      1024,
+      430
+    ],
+    "destination": "/en/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.009041450288560656,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/en/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp"
+    ]
+  },
+  {
+    "route": "/en/",
+    "width": 1280,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      57,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      849,
+      34,
+      302,
+      44
+    ],
+    "language": [
+      1179,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      57,
+      563,
+      629,
+      117
+    ],
+    "footer": [
+      0,
+      3876,
+      1280,
+      459
+    ],
+    "destination": "/en/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.008121070437961155,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/en/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-02-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/",
+    "width": 1440,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      64,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      994,
+      34,
+      310,
+      44
+    ],
+    "language": [
+      1332,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      64,
+      553,
+      677,
+      126
+    ],
+    "footer": [
+      0,
+      4022,
+      1440,
+      479
+    ],
+    "destination": "/en/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.007616912163628472,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/en/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp",
+      "/images/why-ikram/global-cuisines-desktop.webp",
+      "/images/why-ikram/modern-equipment-desktop.webp",
+      "/images/why-ikram/seasonal-operations-desktop.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-01.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-06.webp",
+      "/images/footer/mina-desktop.webp",
+      "/images/partners/partner-07.webp",
+      "/images/partners/partner-08.webp",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/images/home/hero/slide-03-desktop.webp",
+      "/images/home/hero/slide-04-desktop.webp",
+      "/images/home/hero/slide-05-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/",
+    "width": 1920,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      304,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1234,
+      34,
+      310,
+      44
+    ],
+    "language": [
+      1572,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      304,
+      526,
+      821,
+      153
+    ],
+    "footer": [
+      0,
+      4480,
+      1920,
+      504
+    ],
+    "destination": "/en/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.004631832254668812,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/en/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-desktop.webp"
+    ]
+  },
+  {
+    "route": "/en/about/",
+    "width": 360,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      18,
+      69,
+      52
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      246,
+      22,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      -296,
+      324,
+      65
+    ],
+    "footer": [
+      0,
+      3649,
+      360,
+      786
+    ],
+    "destination": "/en/#about-ikram",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0012331259405673725,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/en/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/ready-meals-mobile.webp"
+    ]
+  },
+  {
+    "route": "/en/about/",
+    "width": 390,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      18,
+      69,
+      52
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      276,
+      22,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      -226,
+      354,
+      67
+    ],
+    "footer": [
+      0,
+      3581,
+      390,
+      744
+    ],
+    "destination": "/en/#about-ikram",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.013158040803562018,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/en/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/brand/logo.png",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/images/why-ikram/seasonal-operations-mobile.webp",
+      "/images/why-ikram/global-cuisines-mobile.webp",
+      "/images/why-ikram/modern-equipment-mobile.webp",
+      "/images/why-ikram/quality-mobile.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-01.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-08.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-07.webp"
+    ]
+  },
+  {
+    "route": "/en/about/",
+    "width": 430,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      18,
+      69,
+      52
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      316,
+      22,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      -229,
+      372,
+      69
+    ],
+    "footer": [
+      0,
+      3602,
+      430,
+      691
+    ],
+    "destination": "/en/#about-ikram",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0012490316824618432,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/en/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/ready-meals-mobile.webp"
+    ]
+  },
+  {
+    "route": "/en/about/",
+    "width": 768,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      31,
+      20,
+      69,
+      52
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      641,
+      24,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      31,
+      -238,
+      474,
+      89
+    ],
+    "footer": [
+      0,
+      3030,
+      768,
+      838
+    ],
+    "destination": "/en/#about-ikram",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0014604423868312757,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/en/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/why-ikram/quality-mobile.webp"
+    ]
+  },
+  {
+    "route": "/en/about/",
+    "width": 1024,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      48,
+      22,
+      96,
+      72
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      615,
+      36,
+      289,
+      44
+    ],
+    "language": [
+      932,
+      36,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      48,
+      -243,
+      552,
+      103
+    ],
+    "footer": [
+      0,
+      2817,
+      1024,
+      430
+    ],
+    "destination": "/en/#about-ikram",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.002980267537964715,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/en/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/brand/logo.png",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp",
+      "/images/why-ikram/global-cuisines-desktop.webp"
+    ]
+  },
+  {
+    "route": "/en/about/",
+    "width": 1280,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      57,
+      22,
+      96,
+      72
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      849,
+      36,
+      302,
+      44
+    ],
+    "language": [
+      1179,
+      36,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      57,
+      -264,
+      629,
+      117
+    ],
+    "footer": [
+      0,
+      3049,
+      1280,
+      459
+    ],
+    "destination": "/en/#about-ikram",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.015157069651285809,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/en/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/brand/logo.png",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp",
+      "/images/services/ready-meals-desktop.webp"
+    ]
+  },
+  {
+    "route": "/en/about/",
+    "width": 1440,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      64,
+      22,
+      96,
+      72
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      994,
+      36,
+      310,
+      44
+    ],
+    "language": [
+      1332,
+      36,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      64,
+      -276,
+      677,
+      126
+    ],
+    "footer": [
+      0,
+      3193,
+      1440,
+      479
+    ],
+    "destination": "/en/#about-ikram",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0020039346493484224,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/en/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/partners/partner-01.webp",
+      "/images/why-ikram/seasonal-operations-desktop.webp",
+      "/images/why-ikram/modern-equipment-desktop.webp",
+      "/images/why-ikram/global-cuisines-desktop.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-07.webp",
+      "/images/partners/partner-05.webp",
+      "/images/footer/mina-desktop.webp",
+      "/images/partners/partner-08.webp"
+    ]
+  },
+  {
+    "route": "/en/about/",
+    "width": 1920,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      304,
+      22,
+      96,
+      72
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1234,
+      36,
+      310,
+      44
+    ],
+    "language": [
+      1572,
+      36,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      304,
+      -310,
+      821,
+      153
+    ],
+    "footer": [
+      0,
+      3644,
+      1920,
+      504
+    ],
+    "destination": "/en/#about-ikram",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0011272132402584878,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/en/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/careers/",
+    "width": 360,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      246,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      266,
+      324,
+      72
+    ],
+    "footer": [
+      0,
+      586,
+      360,
+      786
+    ],
+    "destination": "/en/careers/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0003657091772702769,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/careers/",
+    "width": 390,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      276,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      265,
+      354,
+      73
+    ],
+    "footer": [
+      0,
+      586,
+      390,
+      744
+    ],
+    "destination": "/en/careers/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0004375247965307642,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/careers/",
+    "width": 430,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      316,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      24,
+      283,
+      383,
+      37
+    ],
+    "footer": [
+      0,
+      586,
+      430,
+      691
+    ],
+    "destination": "/en/careers/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.001637152332052081,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/careers/",
+    "width": 768,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      31,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      641,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      159,
+      329,
+      449,
+      44
+    ],
+    "footer": [
+      0,
+      665,
+      768,
+      838
+    ],
+    "destination": "/en/careers/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0010872717335390946,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/careers/",
+    "width": 1024,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      48,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      615,
+      34,
+      289,
+      44
+    ],
+    "language": [
+      932,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      262,
+      356,
+      500,
+      49
+    ],
+    "footer": [
+      0,
+      697,
+      1024,
+      430
+    ],
+    "destination": "/en/careers/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0017188853687710233,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/careers/",
+    "width": 1280,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      57,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      849,
+      34,
+      302,
+      44
+    ],
+    "language": [
+      1179,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      365,
+      352,
+      551,
+      54
+    ],
+    "footer": [
+      0,
+      697,
+      1280,
+      459
+    ],
+    "destination": "/en/careers/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0012125768449571398,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/careers/",
+    "width": 1440,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      64,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      994,
+      34,
+      310,
+      44
+    ],
+    "language": [
+      1332,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      429,
+      349,
+      582,
+      57
+    ],
+    "footer": [
+      0,
+      697,
+      1440,
+      479
+    ],
+    "destination": "/en/careers/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0014038652249978567,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/careers/",
+    "width": 1920,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      304,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1234,
+      34,
+      310,
+      44
+    ],
+    "language": [
+      1572,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      624,
+      340,
+      672,
+      66
+    ],
+    "footer": [
+      0,
+      697,
+      1920,
+      504
+    ],
+    "destination": "/en/careers/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.003315345293209877,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/contact/",
+    "width": 360,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      246,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      224,
+      324,
+      72
+    ],
+    "footer": [
+      0,
+      586,
+      360,
+      786
+    ],
+    "destination": "/en/contact/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0006937337545452957,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/contact/",
+    "width": 390,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      276,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      223,
+      354,
+      73
+    ],
+    "footer": [
+      0,
+      586,
+      390,
+      744
+    ],
+    "destination": "/en/contact/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.000680517749582594,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/contact/",
+      "/images/brand/logo.png",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/contact/",
+    "width": 430,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      316,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      21,
+      240,
+      389,
+      37
+    ],
+    "footer": [
+      0,
+      586,
+      430,
+      691
+    ],
+    "destination": "/en/contact/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.05000238488186657,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/contact/",
+    "width": 768,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      31,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      641,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      156,
+      285,
+      457,
+      44
+    ],
+    "footer": [
+      0,
+      665,
+      768,
+      838
+    ],
+    "destination": "/en/contact/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0005336410208494084,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/contact/",
+    "width": 1024,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      48,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      615,
+      34,
+      289,
+      44
+    ],
+    "language": [
+      932,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      258,
+      311,
+      508,
+      49
+    ],
+    "footer": [
+      0,
+      697,
+      1024,
+      430
+    ],
+    "destination": "/en/contact/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0021163661612404717,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/contact/",
+    "width": 1280,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      57,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      849,
+      34,
+      302,
+      44
+    ],
+    "language": [
+      1179,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      360,
+      306,
+      560,
+      54
+    ],
+    "footer": [
+      0,
+      697,
+      1280,
+      459
+    ],
+    "destination": "/en/contact/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0014746632046169705,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/contact/",
+    "width": 1440,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      64,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      994,
+      34,
+      310,
+      44
+    ],
+    "language": [
+      1332,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      424,
+      302,
+      592,
+      57
+    ],
+    "footer": [
+      0,
+      697,
+      1440,
+      479
+    ],
+    "destination": "/en/contact/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0018701323248885458,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/en/contact/",
+    "width": 1920,
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      304,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1234,
+      34,
+      310,
+      44
+    ],
+    "language": [
+      1572,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      619,
+      291,
+      683,
+      66
+    ],
+    "footer": [
+      0,
+      697,
+      1920,
+      504
+    ],
+    "destination": "/en/contact/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0012702559482904129,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/en/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/",
+    "width": 360,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      246,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      453,
+      324,
+      98
+    ],
+    "footer": [
+      0,
+      4519,
+      360,
+      790
+    ],
+    "destination": "/tr/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/tr/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/about/about-01-mobile.webp",
+      "/images/home/hero/slide-02-mobile.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/",
+    "width": 390,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      276,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      532,
+      354,
+      67
+    ],
+    "footer": [
+      0,
+      4486,
+      390,
+      744
+    ],
+    "destination": "/tr/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.00832970491156507,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/tr/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/why-ikram/quality-mobile.webp",
+      "/images/why-ikram/global-cuisines-mobile.webp",
+      "/images/why-ikram/modern-equipment-mobile.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-01.webp",
+      "/images/why-ikram/seasonal-operations-mobile.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-08.webp",
+      "/images/partners/partner-07.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-05.webp",
+      "/images/home/hero/slide-02-mobile.webp",
+      "/images/home/hero/slide-03-mobile.webp",
+      "/images/home/hero/slide-04-mobile.webp",
+      "/images/home/hero/slide-05-mobile.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/",
+    "width": 430,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      316,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      554,
+      372,
+      69
+    ],
+    "footer": [
+      0,
+      4501,
+      430,
+      691
+    ],
+    "destination": "/tr/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/tr/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/home/hero/slide-02-mobile.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/",
+    "width": 768,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      31,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      641,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      31,
+      604,
+      474,
+      89
+    ],
+    "footer": [
+      0,
+      3980,
+      768,
+      838
+    ],
+    "destination": "/tr/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.008512618152006173,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/tr/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/",
+    "width": 1024,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      48,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      657,
+      34,
+      247,
+      44
+    ],
+    "language": [
+      932,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      48,
+      581,
+      552,
+      103
+    ],
+    "footer": [
+      0,
+      3689,
+      1024,
+      430
+    ],
+    "destination": "/tr/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.008974613613552517,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/tr/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp"
+    ]
+  },
+  {
+    "route": "/tr/",
+    "width": 1280,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      57,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      891,
+      34,
+      260,
+      44
+    ],
+    "language": [
+      1179,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      57,
+      563,
+      629,
+      117
+    ],
+    "footer": [
+      0,
+      3905,
+      1280,
+      459
+    ],
+    "destination": "/tr/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.008075508456759983,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/tr/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp"
+    ]
+  },
+  {
+    "route": "/tr/",
+    "width": 1440,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      64,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1036,
+      34,
+      268,
+      44
+    ],
+    "language": [
+      1332,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      64,
+      553,
+      677,
+      126
+    ],
+    "footer": [
+      0,
+      4073,
+      1440,
+      479
+    ],
+    "destination": "/tr/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.007579845303926612,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/tr/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/why-ikram/global-cuisines-desktop.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-01.webp",
+      "/images/why-ikram/seasonal-operations-desktop.webp",
+      "/images/partners/partner-03.webp",
+      "/images/why-ikram/modern-equipment-desktop.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-08.webp",
+      "/images/partners/partner-07.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-06.webp",
+      "/images/footer/mina-desktop.webp",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/images/home/hero/slide-03-desktop.webp",
+      "/images/home/hero/slide-04-desktop.webp",
+      "/images/home/hero/slide-05-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/",
+    "width": 1920,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      304,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1276,
+      34,
+      268,
+      44
+    ],
+    "language": [
+      1572,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      304,
+      526,
+      821,
+      153
+    ],
+    "footer": [
+      0,
+      4480,
+      1920,
+      504
+    ],
+    "destination": "/tr/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.00461071762273341,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/tr/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp"
+    ]
+  },
+  {
+    "route": "/tr/about/",
+    "width": 360,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      18,
+      69,
+      52
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      246,
+      22,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      -329,
+      324,
+      98
+    ],
+    "footer": [
+      0,
+      3737,
+      360,
+      790
+    ],
+    "destination": "/tr/#hakkimizda",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.014609593032641897,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/tr/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/brand/logo.png",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp"
+    ]
+  },
+  {
+    "route": "/tr/about/",
+    "width": 390,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      18,
+      69,
+      52
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      276,
+      22,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      -251,
+      354,
+      67
+    ],
+    "footer": [
+      0,
+      3703,
+      390,
+      744
+    ],
+    "destination": "/tr/#hakkimizda",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0012406418405834412,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/tr/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/images/why-ikram/modern-equipment-mobile.webp",
+      "/images/why-ikram/global-cuisines-mobile.webp",
+      "/images/why-ikram/quality-mobile.webp",
+      "/images/partners/partner-01.webp",
+      "/images/why-ikram/seasonal-operations-mobile.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-08.webp",
+      "/images/partners/partner-07.webp"
+    ]
+  },
+  {
+    "route": "/tr/about/",
+    "width": 430,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      18,
+      69,
+      52
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      316,
+      22,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      -229,
+      372,
+      69
+    ],
+    "footer": [
+      0,
+      3718,
+      430,
+      691
+    ],
+    "destination": "/tr/#hakkimizda",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.01666695096983237,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/tr/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/about/",
+    "width": 768,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      31,
+      20,
+      69,
+      52
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      641,
+      24,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      31,
+      -238,
+      474,
+      89
+    ],
+    "footer": [
+      0,
+      3138,
+      768,
+      838
+    ],
+    "destination": "/tr/#hakkimizda",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.018556195746527778,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/tr/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/why-ikram/quality-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/about/",
+    "width": 1024,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      48,
+      22,
+      96,
+      72
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      657,
+      36,
+      247,
+      44
+    ],
+    "language": [
+      932,
+      36,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      48,
+      -243,
+      552,
+      103
+    ],
+    "footer": [
+      0,
+      2865,
+      1024,
+      430
+    ],
+    "destination": "/tr/#hakkimizda",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.016858565310637154,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/tr/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/brand/logo.png",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp",
+      "/images/why-ikram/global-cuisines-desktop.webp"
+    ]
+  },
+  {
+    "route": "/tr/about/",
+    "width": 1280,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      57,
+      22,
+      96,
+      72
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      891,
+      36,
+      260,
+      44
+    ],
+    "language": [
+      1179,
+      36,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      57,
+      -264,
+      629,
+      117
+    ],
+    "footer": [
+      0,
+      3078,
+      1280,
+      459
+    ],
+    "destination": "/tr/#hakkimizda",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0022022430419921875,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/tr/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp"
+    ]
+  },
+  {
+    "route": "/tr/about/",
+    "width": 1440,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      64,
+      22,
+      96,
+      72
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1036,
+      36,
+      268,
+      44
+    ],
+    "language": [
+      1332,
+      36,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      64,
+      -276,
+      677,
+      126
+    ],
+    "footer": [
+      0,
+      3244,
+      1440,
+      479
+    ],
+    "destination": "/tr/#hakkimizda",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.013341911108699844,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/tr/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/brand/logo.png",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/partners/partner-01.webp",
+      "/images/why-ikram/quality-desktop.webp",
+      "/images/why-ikram/modern-equipment-desktop.webp",
+      "/images/why-ikram/global-cuisines-desktop.webp",
+      "/images/why-ikram/seasonal-operations-desktop.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-07.webp",
+      "/images/footer/mina-desktop.webp",
+      "/images/partners/partner-08.webp"
+    ]
+  },
+  {
+    "route": "/tr/about/",
+    "width": 1920,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      304,
+      22,
+      96,
+      72
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1276,
+      36,
+      268,
+      44
+    ],
+    "language": [
+      1572,
+      36,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      304,
+      -310,
+      821,
+      153
+    ],
+    "footer": [
+      0,
+      3644,
+      1920,
+      504
+    ],
+    "destination": "/tr/#hakkimizda",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0010968709309895834,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/tr/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/careers/",
+    "width": 360,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      246,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      253,
+      324,
+      72
+    ],
+    "footer": [
+      0,
+      586,
+      360,
+      790
+    ],
+    "destination": "/tr/careers/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0005921823584656679,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/careers/",
+    "width": 390,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      276,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      265,
+      354,
+      73
+    ],
+    "footer": [
+      0,
+      586,
+      390,
+      744
+    ],
+    "destination": "/tr/careers/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0005525057157555726,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/careers/",
+    "width": 430,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      316,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      19,
+      264,
+      391,
+      75
+    ],
+    "footer": [
+      0,
+      586,
+      430,
+      691
+    ],
+    "destination": "/tr/careers/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0011678722426782656,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/careers/",
+    "width": 768,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      31,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      641,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      130,
+      329,
+      508,
+      44
+    ],
+    "footer": [
+      0,
+      665,
+      768,
+      838
+    ],
+    "destination": "/tr/careers/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0018313368055555557,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/careers/",
+    "width": 1024,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      48,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      657,
+      34,
+      247,
+      44
+    ],
+    "language": [
+      932,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      229,
+      356,
+      566,
+      49
+    ],
+    "footer": [
+      0,
+      697,
+      1024,
+      430
+    ],
+    "destination": "/tr/careers/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.001688438918855455,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/careers/",
+    "width": 1280,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      57,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      891,
+      34,
+      260,
+      44
+    ],
+    "language": [
+      1179,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      328,
+      352,
+      623,
+      54
+    ],
+    "footer": [
+      0,
+      697,
+      1280,
+      459
+    ],
+    "destination": "/tr/careers/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.00025351392957899307,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/careers/",
+    "width": 1440,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      64,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1036,
+      34,
+      268,
+      44
+    ],
+    "language": [
+      1332,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      391,
+      349,
+      659,
+      57
+    ],
+    "footer": [
+      0,
+      697,
+      1440,
+      479
+    ],
+    "destination": "/tr/careers/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0009908378946437756,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/careers/",
+    "width": 1920,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      304,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1276,
+      34,
+      268,
+      44
+    ],
+    "language": [
+      1572,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      580,
+      340,
+      760,
+      66
+    ],
+    "footer": [
+      0,
+      697,
+      1920,
+      504
+    ],
+    "destination": "/tr/careers/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0006963487036434221,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/contact/",
+    "width": 360,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      246,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      211,
+      324,
+      72
+    ],
+    "footer": [
+      0,
+      586,
+      360,
+      790
+    ],
+    "destination": "/tr/contact/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0010515249299487882,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/contact/",
+    "width": 390,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      276,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      210,
+      354,
+      73
+    ],
+    "footer": [
+      0,
+      586,
+      390,
+      744
+    ],
+    "destination": "/tr/contact/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.039868040622593685,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/contact/",
+    "width": 430,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      316,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      21,
+      254,
+      387,
+      37
+    ],
+    "footer": [
+      0,
+      586,
+      430,
+      691
+    ],
+    "destination": "/tr/contact/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0022577249971988656,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/contact/",
+    "width": 768,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      31,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      641,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      157,
+      285,
+      455,
+      44
+    ],
+    "footer": [
+      0,
+      665,
+      768,
+      838
+    ],
+    "destination": "/tr/contact/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0015115270041634516,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/contact/",
+    "width": 1024,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      48,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      657,
+      34,
+      247,
+      44
+    ],
+    "language": [
+      932,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      259,
+      311,
+      506,
+      49
+    ],
+    "footer": [
+      0,
+      697,
+      1024,
+      430
+    ],
+    "destination": "/tr/contact/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.001206427812576294,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/contact/",
+    "width": 1280,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      57,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      891,
+      34,
+      260,
+      44
+    ],
+    "language": [
+      1179,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      361,
+      306,
+      558,
+      54
+    ],
+    "footer": [
+      0,
+      697,
+      1280,
+      459
+    ],
+    "destination": "/tr/contact/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0008572191662258573,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/contact/",
+    "width": 1440,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      64,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1036,
+      34,
+      268,
+      44
+    ],
+    "language": [
+      1332,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      425,
+      302,
+      590,
+      57
+    ],
+    "footer": [
+      0,
+      697,
+      1440,
+      479
+    ],
+    "destination": "/tr/contact/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.002769117617509002,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/tr/contact/",
+    "width": 1920,
+    "status": 200,
+    "lang": "tr",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      304,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1276,
+      34,
+      268,
+      44
+    ],
+    "language": [
+      1572,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      620,
+      291,
+      680,
+      66
+    ],
+    "footer": [
+      0,
+      697,
+      1920,
+      504
+    ],
+    "destination": "/tr/contact/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0008022914556809413,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/tr/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/",
+    "width": 360,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      246,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      461,
+      324,
+      65
+    ],
+    "footer": [
+      0,
+      4652,
+      360,
+      790
+    ],
+    "destination": "/id/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/id/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-03-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-mobile.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/",
+    "width": 390,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      276,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      507,
+      354,
+      67
+    ],
+    "footer": [
+      0,
+      4611,
+      390,
+      763
+    ],
+    "destination": "/id/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.00913311183340662,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/id/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/why-ikram/quality-mobile.webp",
+      "/images/why-ikram/global-cuisines-mobile.webp",
+      "/images/why-ikram/modern-equipment-mobile.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-01.webp",
+      "/images/why-ikram/seasonal-operations-mobile.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-07.webp",
+      "/images/partners/partner-08.webp",
+      "/images/partners/partner-06.webp",
+      "/images/home/hero/slide-02-mobile.webp",
+      "/images/home/hero/slide-03-mobile.webp",
+      "/images/home/hero/slide-04-mobile.webp",
+      "/images/home/hero/slide-05-mobile.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/",
+    "width": 430,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      316,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      529,
+      372,
+      69
+    ],
+    "footer": [
+      0,
+      4556,
+      430,
+      711
+    ],
+    "destination": "/id/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/id/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-mobile.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/",
+    "width": 768,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      31,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      641,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      31,
+      576,
+      474,
+      89
+    ],
+    "footer": [
+      0,
+      4092,
+      768,
+      838
+    ],
+    "destination": "/id/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "menuOpens": true,
+      "menuCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/id/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/",
+    "width": 1024,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      48,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      594,
+      34,
+      310,
+      44
+    ],
+    "language": [
+      932,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      48,
+      552,
+      552,
+      103
+    ],
+    "footer": [
+      0,
+      3794,
+      1024,
+      430
+    ],
+    "destination": "/id/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.00009185049268934461,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/id/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-01-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/about/about-03-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp"
+    ]
+  },
+  {
+    "route": "/id/",
+    "width": 1280,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      57,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      828,
+      34,
+      323,
+      44
+    ],
+    "language": [
+      1179,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      57,
+      533,
+      629,
+      117
+    ],
+    "footer": [
+      0,
+      3912,
+      1280,
+      459
+    ],
+    "destination": "/id/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.00006124513414171007,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/id/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp"
+    ]
+  },
+  {
+    "route": "/id/",
+    "width": 1440,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      64,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      973,
+      34,
+      331,
+      44
+    ],
+    "language": [
+      1332,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      64,
+      522,
+      677,
+      126
+    ],
+    "footer": [
+      0,
+      4102,
+      1440,
+      479
+    ],
+    "destination": "/id/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.00004958774059070645,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/id/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp",
+      "/images/why-ikram/global-cuisines-desktop.webp",
+      "/images/why-ikram/modern-equipment-desktop.webp",
+      "/images/why-ikram/seasonal-operations-desktop.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-01.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-08.webp",
+      "/images/partners/partner-07.webp",
+      "/images/footer/mina-desktop.webp",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/images/home/hero/slide-03-desktop.webp",
+      "/images/home/hero/slide-04-desktop.webp",
+      "/images/home/hero/slide-05-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/",
+    "width": 1920,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      304,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1213,
+      34,
+      331,
+      44
+    ],
+    "language": [
+      1572,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      304,
+      495,
+      821,
+      153
+    ],
+    "footer": [
+      0,
+      4480,
+      1920,
+      504
+    ],
+    "destination": "/id/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.000027893104082272374,
+    "interactions": {
+      "skipFocused": true,
+      "reducedMotionPaused": true,
+      "carouselChanged": true,
+      "languageOpens": true,
+      "alternates": 4,
+      "languageCloses": true,
+      "floatingHeader": true
+    },
+    "errors": [],
+    "requests": [
+      "/id/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/home/hero/slide-02-desktop.webp",
+      "/fonts/Alexandria/Alexandria-VariableFont_wght.woff2",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp"
+    ]
+  },
+  {
+    "route": "/id/about/",
+    "width": 360,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      18,
+      69,
+      52
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      246,
+      22,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      -321,
+      324,
+      65
+    ],
+    "footer": [
+      0,
+      3870,
+      360,
+      790
+    ],
+    "destination": "/id/#tentang-ikram",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0012331259405673725,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/id/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/brand/logo.png",
+      "/images/home/hero/slide-01-mobile.webp"
+    ]
+  },
+  {
+    "route": "/id/about/",
+    "width": 390,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      18,
+      69,
+      52
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      276,
+      22,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      -276,
+      354,
+      67
+    ],
+    "footer": [
+      0,
+      3828,
+      390,
+      763
+    ],
+    "destination": "/id/#tentang-ikram",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0012406418405834412,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/id/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/brand/logo.png",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/ready-meals-mobile.webp",
+      "/images/why-ikram/quality-mobile.webp",
+      "/images/why-ikram/global-cuisines-mobile.webp",
+      "/images/why-ikram/modern-equipment-mobile.webp",
+      "/images/why-ikram/seasonal-operations-mobile.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-01.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-07.webp",
+      "/images/partners/partner-08.webp"
+    ]
+  },
+  {
+    "route": "/id/about/",
+    "width": 430,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      18,
+      69,
+      52
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      316,
+      22,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      -254,
+      372,
+      69
+    ],
+    "footer": [
+      0,
+      3773,
+      430,
+      711
+    ],
+    "destination": "/id/#tentang-ikram",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0012490316824618432,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/id/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/brand/logo.png",
+      "/images/home/hero/slide-01-mobile.webp",
+      "/images/about/about-01-mobile.webp",
+      "/images/about/about-03-mobile.webp",
+      "/images/services/hajj-umrah-mobile.webp",
+      "/images/services/hotel-catering-mobile.webp",
+      "/images/about/about-02-mobile.webp",
+      "/images/services/central-kitchens-mobile.webp",
+      "/images/services/ready-meals-mobile.webp"
+    ]
+  },
+  {
+    "route": "/id/about/",
+    "width": 768,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      31,
+      20,
+      69,
+      52
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      641,
+      24,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      31,
+      -266,
+      474,
+      89
+    ],
+    "footer": [
+      0,
+      3250,
+      768,
+      838
+    ],
+    "destination": "/id/#tentang-ikram",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.014748352754067003,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/id/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp"
+    ]
+  },
+  {
+    "route": "/id/about/",
+    "width": 1024,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      48,
+      22,
+      96,
+      72
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      594,
+      36,
+      310,
+      44
+    ],
+    "language": [
+      932,
+      36,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      48,
+      -244,
+      552,
+      103
+    ],
+    "footer": [
+      0,
+      2998,
+      1024,
+      430
+    ],
+    "destination": "/id/#tentang-ikram",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.003376106421152751,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/id/",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp"
+    ]
+  },
+  {
+    "route": "/id/about/",
+    "width": 1280,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      57,
+      22,
+      96,
+      72
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      828,
+      36,
+      323,
+      44
+    ],
+    "language": [
+      1179,
+      36,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      57,
+      -266,
+      629,
+      117
+    ],
+    "footer": [
+      0,
+      3113,
+      1280,
+      459
+    ],
+    "destination": "/id/#tentang-ikram",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.002704342269897461,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/id/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/brand/logo.png",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp"
+    ]
+  },
+  {
+    "route": "/id/about/",
+    "width": 1440,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      64,
+      22,
+      96,
+      72
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      973,
+      36,
+      331,
+      44
+    ],
+    "language": [
+      1332,
+      36,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      64,
+      -279,
+      677,
+      126
+    ],
+    "footer": [
+      0,
+      3301,
+      1440,
+      479
+    ],
+    "destination": "/id/#tentang-ikram",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.011702206106931585,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/id/",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/brand/logo.png",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/ready-meals-desktop.webp",
+      "/images/why-ikram/quality-desktop.webp",
+      "/images/why-ikram/seasonal-operations-desktop.webp",
+      "/images/why-ikram/modern-equipment-desktop.webp",
+      "/images/why-ikram/global-cuisines-desktop.webp",
+      "/images/partners/partner-02.webp",
+      "/images/partners/partner-01.webp",
+      "/images/partners/partner-03.webp",
+      "/images/partners/partner-06.webp",
+      "/images/partners/partner-05.webp",
+      "/images/partners/partner-04.webp",
+      "/images/partners/partner-07.webp",
+      "/images/partners/partner-08.webp",
+      "/images/footer/mina-desktop.webp"
+    ]
+  },
+  {
+    "route": "/id/about/",
+    "width": 1920,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      304,
+      22,
+      96,
+      72
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1213,
+      36,
+      331,
+      44
+    ],
+    "language": [
+      1572,
+      36,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      304,
+      -341,
+      821,
+      153
+    ],
+    "footer": [
+      0,
+      3644,
+      1920,
+      504
+    ],
+    "destination": "/id/#tentang-ikram",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.011137904103597007,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/about/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/id/",
+      "/_astro/index.Bcw1rWQp.css",
+      "/images/brand/logo.png",
+      "/images/home/hero/slide-01-desktop.webp",
+      "/images/about/about-02-desktop.webp",
+      "/images/about/about-01-desktop.webp",
+      "/images/about/about-03-desktop.webp",
+      "/images/services/hotel-catering-desktop.webp",
+      "/images/services/hajj-umrah-desktop.webp",
+      "/images/services/central-kitchens-desktop.webp",
+      "/images/services/ready-meals-desktop.webp"
+    ]
+  },
+  {
+    "route": "/id/careers/",
+    "width": 360,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      246,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      253,
+      324,
+      72
+    ],
+    "footer": [
+      0,
+      586,
+      360,
+      790
+    ],
+    "destination": "/id/careers/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0005064455186878103,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/careers/",
+    "width": 390,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      276,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      265,
+      354,
+      73
+    ],
+    "footer": [
+      0,
+      586,
+      390,
+      763
+    ],
+    "destination": "/id/careers/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.00040616636401490737,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/careers/",
+    "width": 430,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      316,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      19,
+      264,
+      391,
+      75
+    ],
+    "footer": [
+      0,
+      586,
+      430,
+      711
+    ],
+    "destination": "/id/careers/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0004019284993807469,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/careers/",
+    "width": 768,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      31,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      641,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      63,
+      329,
+      643,
+      44
+    ],
+    "footer": [
+      0,
+      665,
+      768,
+      838
+    ],
+    "destination": "/id/careers/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.007193618284625772,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/careers/",
+    "width": 1024,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      48,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      594,
+      34,
+      310,
+      44
+    ],
+    "language": [
+      932,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      154,
+      356,
+      715,
+      49
+    ],
+    "footer": [
+      0,
+      697,
+      1024,
+      430
+    ],
+    "destination": "/id/careers/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0018964961998992496,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/careers/",
+    "width": 1280,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      57,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      828,
+      34,
+      323,
+      44
+    ],
+    "language": [
+      1179,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      246,
+      352,
+      788,
+      54
+    ],
+    "footer": [
+      0,
+      697,
+      1280,
+      459
+    ],
+    "destination": "/id/careers/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0015151643329196507,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/careers/",
+      "/images/brand/logo.png",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/careers/",
+    "width": 1440,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      64,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      973,
+      34,
+      331,
+      44
+    ],
+    "language": [
+      1332,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      303,
+      349,
+      833,
+      57
+    ],
+    "footer": [
+      0,
+      697,
+      1440,
+      479
+    ],
+    "destination": "/id/careers/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0013647947460535621,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/careers/",
+    "width": 1920,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      304,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1213,
+      34,
+      331,
+      44
+    ],
+    "language": [
+      1572,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      480,
+      340,
+      961,
+      66
+    ],
+    "footer": [
+      0,
+      697,
+      1920,
+      504
+    ],
+    "destination": "/id/careers/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0010646798027886283,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/careers/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/contact/",
+    "width": 360,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      246,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      197,
+      324,
+      72
+    ],
+    "footer": [
+      0,
+      586,
+      360,
+      790
+    ],
+    "destination": "/id/contact/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.00897147290744817,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/contact/",
+    "width": 390,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      276,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      18,
+      210,
+      354,
+      73
+    ],
+    "footer": [
+      0,
+      586,
+      390,
+      763
+    ],
+    "destination": "/id/contact/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.002207155806335126,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/contact/",
+    "width": 430,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      18,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      316,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      19,
+      208,
+      391,
+      75
+    ],
+    "footer": [
+      0,
+      586,
+      430,
+      711
+    ],
+    "destination": "/id/contact/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.06793491479458609,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/contact/",
+    "width": 768,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      31,
+      7,
+      88,
+      66
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "language": [
+      641,
+      18,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      153,
+      285,
+      462,
+      44
+    ],
+    "footer": [
+      0,
+      665,
+      768,
+      838
+    ],
+    "destination": "/id/contact/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0008693865740740741,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/contact/",
+    "width": 1024,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      48,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      594,
+      34,
+      310,
+      44
+    ],
+    "language": [
+      932,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      255,
+      311,
+      514,
+      49
+    ],
+    "footer": [
+      0,
+      697,
+      1024,
+      430
+    ],
+    "destination": "/id/contact/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0005255052778455946,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/contact/",
+      "/images/brand/logo.png",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  },
+  {
+    "route": "/id/contact/",
+    "width": 1280,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      57,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      828,
+      34,
+      323,
+      44
+    ],
+    "language": [
+      1179,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      357,
+      306,
+      566,
+      54
+    ],
+    "footer": [
+      0,
+      697,
+      1280,
+      459
+    ],
+    "destination": "/id/contact/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.0003443597581651476,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/footer/mina-desktop.webp"
+    ]
+  },
+  {
+    "route": "/id/contact/",
+    "width": 1440,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      64,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      973,
+      34,
+      331,
+      44
+    ],
+    "language": [
+      1332,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      421,
+      302,
+      598,
+      57
+    ],
+    "footer": [
+      0,
+      697,
+      1440,
+      479
+    ],
+    "destination": "/id/contact/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.00027646491072959534,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp"
+    ]
+  },
+  {
+    "route": "/id/contact/",
+    "width": 1920,
+    "status": 200,
+    "lang": "id",
+    "dir": "ltr",
+    "overflow": 0,
+    "logo": [
+      304,
+      11,
+      120,
+      90
+    ],
+    "logoLoaded": true,
+    "navigation": [
+      1213,
+      34,
+      331,
+      44
+    ],
+    "language": [
+      1572,
+      34,
+      44,
+      44
+    ],
+    "font": "Manrope, \"Segoe UI\", system-ui, sans-serif",
+    "loadedFonts": [
+      "Manrope"
+    ],
+    "h1": [
+      615,
+      291,
+      690,
+      66
+    ],
+    "footer": [
+      0,
+      697,
+      1920,
+      504
+    ],
+    "destination": "/id/contact/",
+    "logoAlt": "Ikram for Catering Company",
+    "logoAsset": "/images/brand/logo.png",
+    "icon": "/images/brand/logo.png",
+    "duplicateIds": [],
+    "layoutShift": 0.00016122474199459875,
+    "interactions": {},
+    "errors": [],
+    "requests": [
+      "/id/contact/",
+      "/_astro/BaseLayout.2-VJh0dU.css",
+      "/images/brand/logo.png",
+      "/images/footer/mina-desktop.webp",
+      "/fonts/Alexandria,Manrope/Manrope/Manrope-VariableFont_wght.woff2"
+    ]
+  }
+]
