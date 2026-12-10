@@ -6,6 +6,66 @@ const floating = ".site-header--floating";
 const chrome = process.env.FOODCOM_PLAYWRIGHT_EXECUTABLE;
 if (chrome) test.use({ launchOptions: { executablePath: chrome } });
 
+test.describe("transparent Hero header touch targets", () => {
+  test.use({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+
+  for (const locale of locales) {
+    for (const path of [`/${locale}/`, `/${locale}/careers/`]) {
+      test(`${path} keeps first taps on links through ancestor focus`, async ({ page }) => {
+        await page.addInitScript(() => {
+          window.addEventListener("touchend", (event) => {
+            const link = event.target instanceof Element && event.target.closest(".site-header--original details a[href]");
+            const touch = event.changedTouches[0];
+            if (!link || !touch) return;
+            const hrefAt = () => document.elementFromPoint(touch.clientX, touch.clientY)?.closest("a")?.getAttribute("href");
+            const before = hrefAt();
+            // Reproduce the pointer-focus handoff reported for links inside a
+            // focusable ancestor on WebKit using an actual Playwright tap.
+            link.closest("main")?.focus({ preventScroll: true });
+            const after = hrefAt();
+            const stack = document.elementsFromPoint(touch.clientX, touch.clientY).slice(0, 5)
+              .map(element => element.tagName.toLowerCase());
+            sessionStorage.setItem("hero-link-hit", JSON.stringify({ before, after, stack }));
+          }, { capture: true, passive: true });
+        });
+
+        const nextLocale = locales[(locales.indexOf(locale) + 1) % locales.length];
+        const destinations = [
+          { selector: `.site-mobile a[href="/${locale}/careers/"]`, url: `/${locale}/careers/` },
+          { selector: `.site-mobile a[href="/${locale}/contact/"]`, url: `/${locale}/contact/` },
+          { selector: ".site-mobile [data-about-link]", url: new RegExp(`/${locale}/#.+`) },
+          { selector: `.site-language [hreflang="${nextLocale}"]`, url: path.replace(`/${locale}/`, `/${nextLocale}/`) },
+        ];
+        for (const { selector, url } of destinations) {
+          await page.goto(path);
+          const link = page.locator(`${original} ${selector}`);
+          await page.locator(`${original} ${selector.split(" ")[0]} summary`).tap();
+          await expect(link).toBeVisible();
+          const href = await link.getAttribute("href");
+          await expect.poll(() => link.evaluate(anchor => {
+            const { x, y, width, height } = anchor.getBoundingClientRect();
+            return document.elementFromPoint(x + width / 2, y + height / 2)?.closest("a") === anchor;
+          })).toBe(true);
+          const box = (await link.boundingBox())!;
+          await page.touchscreen.tap(box.x + box.width / 2, box.y + box.height / 2);
+          await expect(page).toHaveURL(typeof url === "string" ? new URL(url, page.url()).href : url);
+          const hit = await page.evaluate(() => JSON.parse(sessionStorage.getItem("hero-link-hit")!));
+          expect(hit).toMatchObject({ before: href, after: href });
+          expect(hit.stack).toContain("a");
+          await expect(page.locator(".site-header details[open]")).toHaveCount(0);
+        }
+
+        await page.goto(path);
+        const logo = page.locator(`${original} .site-header__brand`);
+        const navigation = page.waitForEvent("framenavigated", frame => frame === page.mainFrame());
+        await logo.tap();
+        await navigation;
+        await expect(page).toHaveURL(new RegExp(`/${locale}/$`));
+      });
+    }
+  }
+});
+
 async function heroBounds(page: Page) {
   return page.locator("[data-home-hero]").evaluate(hero => {
     const { top, height } = hero.getBoundingClientRect();
@@ -157,6 +217,19 @@ test("Chromium touch scroll and pinch keep independent header states", async ({ 
     await expect.poll(() => page.evaluate(() => visualViewport!.scale)).toBeCloseTo(1, 1);
     await expect(page.locator("html")).not.toHaveAttribute("data-header-mutated", "true");
     await expect(page.locator(original)).toHaveCSS("background-color", "rgba(0, 0, 0, 0)");
+
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await page.goto("/en/");
+    const deck = page.locator(".hero-deck");
+    await expect(deck.locator("[data-current]")).toHaveAttribute("data-slide", "slide-01");
+    const { y, height } = (await deck.boundingBox())!;
+    const swipeY = y + height / 2;
+    await session.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x: 300, y: swipeY }] });
+    for (const x of [270, 235, 200, 165, 130]) {
+      await session.send("Input.dispatchTouchEvent", { type: "touchMove", touchPoints: [{ x, y: swipeY }] });
+    }
+    await session.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
+    await expect(deck.locator("[data-current]")).toHaveAttribute("data-slide", "slide-02");
   } finally {
     await context.close();
   }

@@ -46,8 +46,19 @@ const idSuffix = floating ? "-floating" : "";
 
   for (const disclosure of disclosures) {
     const trigger = disclosure.querySelector("summary");
+    const heroMain = disclosure.closest(".site-header--original")?.closest("main[tabindex]");
+    let touchingLink = false;
+
+    if (heroMain) {
+      document.addEventListener("pointerdown", (event) => {
+        const link = event.target instanceof Element && event.target.closest("a[href]");
+        touchingLink = !desktop.matches && event.pointerType === "touch" && Boolean(link && disclosure.contains(link));
+      }, { capture: true, passive: true });
+      document.addEventListener("pointercancel", () => { touchingLink = false; }, { passive: true });
+    }
 
     disclosure.addEventListener("keydown", (event) => {
+      touchingLink = false;
       if (event.key === "Escape" && disclosure.open) {
         event.preventDefault();
         trigger?.focus();
@@ -56,12 +67,16 @@ const idSuffix = floating ? "-floating" : "";
     });
 
     document.addEventListener("focusin", (event) => {
+      // Touch can focus the enclosing main before it activates the link. Closing
+      // the disclosure at that point would expose the Hero to the pending tap.
+      if (touchingLink && event.target === heroMain) return;
       if (event.target instanceof Node && !disclosure.contains(event.target)) {
         disclosure.open = false;
       }
     });
 
     document.addEventListener("click", (event) => {
+      touchingLink = false;
       if (!disclosure.open || !(event.target instanceof Element)) return;
       if (!disclosure.contains(event.target)) {
         if (disclosure.matches(":focus-within")) trigger?.focus();
