@@ -56,21 +56,53 @@ async function fill(page: Page) {
 for (const locale of locales) {
   test(`${locale} renders the controlled form on mobile and desktop`, async ({ page }) => {
     await testServices(page);
+    let posts = 0;
+    await page.route("**/api/careers/apply", route => {
+      posts++;
+      return route.fulfill({ json: { success: true, application_id: "FC-SYNTHETIC", status: "RECEIVED" } });
+    });
     for (const width of [390, 1440]) {
       await page.setViewportSize({ width, height: 900 });
       await page.goto(`/${locale}/careers/`);
       await expect(page.locator("html")).toHaveAttribute("lang", locale);
       await expect(page.locator("html")).toHaveAttribute("dir", locale === "ar" ? "rtl" : "ltr");
       const submit = page.locator("[type=submit]");
-      await expect(submit).toBeDisabled();
-      await expect(page.locator("#career-resume")).toHaveAttribute("accept", ".pdf,application/pdf");
-      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
-      await fill(page);
-      await expect(submit).toBeDisabled();
-      await page.locator("#career-resume").setInputFiles(syntheticPdf(1));
+      const form = page.locator("[data-careers-form]");
+      const fullName = page.locator("#career-fullName");
+      const phone = page.locator("#career-phone");
       await expect(submit).toBeEnabled();
-      await page.locator("[name=consent]").uncheck();
-      await expect(submit).toBeDisabled();
+      await expect(page.locator("#career-resume")).toHaveAttribute("accept", ".pdf,application/pdf");
+      await expect(page.locator(".careers-empty")).toHaveCSS("border-top-width", "0px");
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+      const positions = () => form.locator("input:not([type=hidden], [type=file])").evaluateAll(inputs =>
+        inputs.map(input => { const box = input.getBoundingClientRect(); return [box.top + scrollY, box.height]; }));
+      await page.evaluate(() => document.fonts.ready);
+      const before = await positions();
+      await fullName.focus();
+      await fullName.press("Tab");
+      await expect(form.locator('[aria-invalid="true"]')).toHaveCount(0);
+      await submit.press("Enter");
+      await expect(fullName).toBeFocused();
+      await expect(form.locator('[aria-invalid="true"]')).toHaveCount(5);
+      expect(await positions()).toEqual(before);
+      await fullName.fill("Synthetic Applicant");
+      await expect(fullName).not.toHaveAttribute("aria-invalid", "true");
+      await page.locator("#career-email").fill("bad-email");
+      await phone.fill("12345");
+      await submit.click();
+      await expect(page.locator("#career-email")).toBeFocused();
+      await expect(phone).toHaveAttribute("aria-describedby", "career-phone-error");
+      await expect(form.locator('[aria-invalid="true"]')).toHaveCount(4);
+      expect(posts).toBe(width === 390 ? 0 : 1);
+      await fill(page);
+      await page.locator("#career-resume").setInputFiles(syntheticPdf(1));
+      await expect(form.locator('[aria-invalid="true"]')).toHaveCount(0);
+      await expect(submit).toBeEnabled();
+      await submit.click();
+      const success = page.locator("[data-application-success]");
+      await expect(success.getByRole("heading")).toBeFocused();
+      await expect(success.locator("[data-application-id]")).toHaveText("FC-SYNTHETIC");
+      await expect(submit).toBeHidden();
     }
   });
 }
@@ -96,20 +128,28 @@ test("configuration errors remain distinguishable from a deliberate closure", as
 
 test("a bad PDF signature and an unselected region each block submission", async ({ page }) => {
   await testServices(page);
+  let posts = 0;
+  await page.route("**/api/careers/apply", route => { posts++; return route.abort(); });
   await page.goto("/en/careers/");
   await fill(page);
   const submit = page.locator("[type=submit]");
   const file = page.locator("#career-resume");
   await file.setInputFiles({ ...syntheticPdf(1), buffer: Buffer.from("bad signature") });
   await expect(page.locator("#career-resume-error")).toContainText("could not be read");
-  await expect(submit).toBeDisabled();
+  await expect(submit).toBeEnabled();
+  await submit.click();
+  await expect(file).toBeFocused();
   await file.setInputFiles(syntheticPdf(1));
   await expect(submit).toBeEnabled();
   const country = page.locator("#career-country");
   await country.fill("Unselected");
-  await expect(submit).toBeDisabled();
-  await country.press("Escape");
+  await submit.click();
+  await expect(country).toBeFocused();
+  await expect(country).toHaveAttribute("aria-invalid", "true");
+  await country.fill("");
+  await expect(country).not.toHaveAttribute("aria-invalid", "true");
   await expect(submit).toBeEnabled();
+  expect(posts).toBe(0);
 });
 
 test("a failed Turnstile initialization never sends an application", async ({ page }) => {
@@ -151,6 +191,7 @@ test("rejects DOCX, MIME mismatch, oversized PDF, bad signature and six-page PDF
 
 test("renders PNG pages and retries identical application bytes with one request in flight", async ({ page }) => {
   await testServices(page);
+  await page.addInitScript(() => Object.defineProperty(navigator, "onLine", { value: false }));
   const posted: string[] = [];
   const statuses = [0, 400, 401, 403, 409, 413, 422, 429, 502, 503, 200, 200];
   await page.route("**/api/careers/apply", async route => {
@@ -177,16 +218,21 @@ test("renders PNG pages and retries identical application bytes with one request
     form.requestSubmit();
   });
   await expect(alert).toBeVisible();
+  await expect(alert.getByRole("heading")).toBeFocused();
+  await expect(alert).toContainText("Check your internet connection");
+  await expect(page.locator("#career-fullName")).toHaveValue("Synthetic Applicant");
+  await expect(page.locator("[data-file-name]")).toHaveText("synthetic.pdf");
   expect(posted).toHaveLength(1);
   for (let index = 1; index < statuses.length; index++) {
-    await submit.click();
+    if (index === 1) await alert.getByRole("button", { name: "Retry submission" }).press("Enter");
+    else await submit.click();
     if (index < statuses.length - 1) {
       await expect(alert).toBeVisible();
-      await expect(page.locator("[data-application-status]")).not.toContainText("FC-SYNTHETIC");
+      await expect(page.locator("[data-application-success]")).toBeHidden();
     }
   }
-  await expect(page.locator("[data-application-status]")).toContainText("FC-SYNTHETIC");
-  await expect(submit).toBeDisabled();
+  await expect(page.locator("[data-application-success]")).toContainText("FC-SYNTHETIC");
+  await expect(submit).toBeHidden();
   expect(posted).toHaveLength(statuses.length);
   const payloads = posted.map(value => JSON.parse(value) as {
     application: { idempotency_key: string; email: string }; resume: string; page_images: string[]; turnstile_token: string;

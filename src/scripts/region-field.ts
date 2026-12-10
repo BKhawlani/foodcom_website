@@ -96,9 +96,9 @@ export function enhanceRegionField(
   }
 
   input.addEventListener("input", () => {
-    showError(false);
     open(input.value);
     setValue("");
+    if (input.hasAttribute("aria-invalid")) validate();
     list.querySelector('[aria-selected="true"]')?.setAttribute("aria-selected", "false");
   });
   input.addEventListener("click", () => {
@@ -106,7 +106,6 @@ export function enhanceRegionField(
   });
   input.addEventListener("blur", () => {
     close();
-    validate();
   });
   input.addEventListener("keydown", (event) => {
     if (event.isComposing) return;
@@ -133,5 +132,5 @@ export function enhanceRegionField(
     if (option) choose(option);
   });
 
-  return { input, value, isValid, validate };
+  return { input, value, validate };
 }

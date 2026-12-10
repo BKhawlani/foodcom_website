@@ -3,7 +3,7 @@ const directionThreshold = 12;
 const scrollKeys = new Set(["ArrowDown", "ArrowUp", "PageDown", "PageUp", "Home", "End", " "]);
 const zoomKeys = new Set(["+", "=", "-", "0"]);
 
-export function trackHomeHeader(original: HTMLElement, floating: HTMLElement, hero: HTMLElement) {
+export function trackHomeHeader(original: HTMLElement, floating: HTMLElement, hero: HTMLElement, desktop: MediaQueryList) {
   const viewport = window.visualViewport;
 
   function measure() {
@@ -14,8 +14,9 @@ export function trackHomeHeader(original: HTMLElement, floating: HTMLElement, he
       y: Math.max(0, scrollY),
       midpoint: start + height / 2,
       end: start + height,
-      geometry: [window.innerWidth, window.innerHeight, window.devicePixelRatio,
-        viewport?.width, viewport?.height, viewport?.scale, viewport?.offsetTop, viewport?.offsetLeft,
+      scale: viewport?.scale ?? 1,
+      zoomGeometry: [window.innerWidth, window.devicePixelRatio, viewport?.width, viewport?.scale, viewport?.offsetLeft],
+      layoutGeometry: [window.innerHeight, viewport?.height, viewport?.offsetTop,
         Math.round(start * 2), Math.round(height * 2), document.documentElement.scrollHeight],
     };
   }
@@ -28,6 +29,7 @@ export function trackHomeHeader(original: HTMLElement, floating: HTMLElement, he
   let geometryDirty = false;
   let stableFrames = 2;
   let scrollIntent = false;
+  let mobileTouchScroll = false;
   let pinching = false;
   let exitAnimation: Animation | undefined;
 
@@ -91,11 +93,17 @@ export function trackHomeHeader(original: HTMLElement, floating: HTMLElement, he
     const current = measure();
     const before = previous;
     previous = current;
-    const changed = geometryDirty || current.geometry.some((value, index) => value !== before.geometry[index]);
+    const zoomChanged = current.zoomGeometry.some((value, index) => value !== before.zoomGeometry[index]);
+    const layoutChanged = current.layoutGeometry.some((value, index) => value !== before.layoutGeometry[index]);
+    // Browser controls resize the viewport vertically during a mobile swipe. Keep
+    // the gesture armed through those changes, including its inertial scrolling.
+    const touchToolbar = mobileTouchScroll && !desktop.matches && current.scale === 1;
+    const changed = geometryDirty || zoomChanged || (layoutChanged && !touchToolbar);
     geometryDirty = false;
     if (changed) {
       stableFrames = 0;
       scrollIntent = false;
+      mobileTouchScroll = false;
     }
 
     if (pinching) {
@@ -140,6 +148,11 @@ export function trackHomeHeader(original: HTMLElement, floating: HTMLElement, he
     scheduleUpdate();
   }
 
+  function viewportResized() {
+    if (mobileTouchScroll && !desktop.matches) scheduleUpdate();
+    else geometryChanged();
+  }
+
   function beginScroll() {
     if (pinching) return;
     if (!scrollIntent) resetDirection(previous.y);
@@ -147,8 +160,8 @@ export function trackHomeHeader(original: HTMLElement, floating: HTMLElement, he
   }
 
   window.addEventListener("scroll", scheduleUpdate, { passive: true });
-  window.addEventListener("resize", geometryChanged);
-  viewport?.addEventListener("resize", geometryChanged);
+  window.addEventListener("resize", viewportResized);
+  viewport?.addEventListener("resize", viewportResized);
   viewport?.addEventListener("scroll", scheduleUpdate, { passive: true });
   if ("ResizeObserver" in window) new ResizeObserver(scheduleUpdate).observe(hero);
 
@@ -173,12 +186,14 @@ export function trackHomeHeader(original: HTMLElement, floating: HTMLElement, he
       update();
     }
     scrollIntent = false;
+    mobileTouchScroll = false;
   });
   window.addEventListener("wheel", (event) => {
     if (event.ctrlKey || event.metaKey) geometryChanged();
     else if (event.deltaY) beginScroll();
   }, { passive: true });
   function trackTouch(event: TouchEvent) {
+    if (event.type === "touchstart") mobileTouchScroll = false;
     if (event.touches.length > 1 && !pinching) {
       pinching = true;
       geometryChanged();
@@ -186,7 +201,8 @@ export function trackHomeHeader(original: HTMLElement, floating: HTMLElement, he
       // Lifting one finger can leave a pinch in progress. Wait for all contacts.
       pinching = false;
       geometryChanged();
-    } else if (event.type === "touchmove" && event.touches.length === 1) {
+    } else if (event.type === "touchmove" && event.touches.length === 1 && !pinching) {
+      mobileTouchScroll = !desktop.matches && (viewport?.scale ?? 1) === 1;
       beginScroll();
     }
   }

@@ -50,7 +50,8 @@
 .careers-prose > p { max-inline-size: 68ch; }
 .careers-editorial { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--section-heading-gap); }
 .careers-openings { background: var(--color-background-tint); }
-.careers-empty, .careers-job-list { margin-block-start: var(--section-content-gap); border-block-start: 1px solid var(--color-border-decorative); }
+.careers-empty, .careers-job-list { margin-block-start: var(--section-content-gap); }
+.careers-job-list { border-block-start: 1px solid var(--color-border-decorative); }
 .careers-empty, .careers-job { padding-block-start: var(--section-content-gap); }
 .careers-empty .careers-prose { gap: 0; }
 .careers-job { display: grid; align-items: center; gap: var(--editorial-detail-gap); padding-block-end: var(--section-content-gap); border-block-end: 1px solid var(--color-border-decorative); }
@@ -84,7 +85,7 @@
 .careers :focus-visible:not(.site-header *), .careers-upload input:focus-visible + label { outline: 2px solid var(--color-brand-primary); outline-offset: 3px; }
 .careers-hero:focus-visible { outline-color: var(--color-brand-off-white); outline-offset: -3px; }
 
-.careers-form { min-inline-size: 0; }
+.careers-form { --careers-error-color: #963232; min-inline-size: 0; }
 .careers .careers-availability { padding-inline-start: var(--editorial-detail-gap); border-inline-start: 2px solid var(--color-brand-secondary); margin-block-end: var(--section-content-gap); font-size: .9375rem; }
 .careers-form__fields { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--editorial-grid-gap); min-inline-size: 0; }
 .careers-field { display: grid; align-content: start; min-inline-size: 0; gap: .375rem; }
@@ -136,7 +137,10 @@
   color: var(--color-text-heading);
 }
 .careers-region__popup [aria-selected="true"] { font-weight: 650; }
-.careers input[aria-invalid="true"]:not([type="file"]) { border-color: var(--color-text-primary); outline: 1px solid var(--color-text-primary); }
+.careers input[aria-invalid="true"]:not([type="file"]),
+.careers input[type="file"][aria-invalid="true"] + label { border-color: var(--careers-error-color); outline: 1px solid var(--careers-error-color); }
+.careers input[aria-invalid="true"]:focus-visible:not([type="file"]),
+.careers input[type="file"][aria-invalid="true"]:focus-visible + label { outline-width: 2px; }
 .careers-upload {
   position: relative;
   display: grid;
@@ -155,10 +159,27 @@
 .careers-file-summary [data-file-size] { flex: none; white-space: pre; }
 .careers-consent { display: flex; gap: var(--editorial-detail-gap); align-items: center; min-block-size: var(--control-size); cursor: pointer; }
 .careers-consent input { flex: none; inline-size: 1.125rem; block-size: 1.125rem; accent-color: var(--color-brand-primary); }
-.careers .careers-error { font-size: .9375rem; font-weight: 750; }
+.careers .careers-error { color: var(--careers-error-color); font-size: .9375rem; font-weight: 750; }
 .careers #career-phone-help { font-size: .9375rem; color: var(--color-text-secondary); }
 #career-phone::placeholder { color: var(--color-text-secondary); opacity: 1; }
 .careers-feedback:not(:empty) { margin-block-start: var(--editorial-detail-gap); }
+.careers-outcome {
+  --outcome-color: var(--color-text-heading);
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: var(--editorial-detail-gap);
+  margin-block-start: var(--section-content-gap);
+  padding: var(--section-content-gap);
+  border-inline-start: 2px solid var(--outcome-color);
+  background: var(--color-background-tint);
+}
+.careers-outcome--error { --outcome-color: var(--careers-error-color); }
+.careers-outcome__icon { color: var(--outcome-color); margin-block-start: .15rem; }
+.careers-outcome__copy { display: grid; gap: var(--editorial-detail-gap); }
+.careers .careers-outcome h3 { color: var(--outcome-color); }
+.careers .careers-outcome__reference { color: var(--color-text-secondary); font-size: .9375rem; }
+.careers-outcome__reference bdi { color: var(--color-text-heading); font-weight: 650; }
 
 @media (min-width: 48rem) {
   .careers-editorial { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: max(5%, var(--section-heading-gap)); }

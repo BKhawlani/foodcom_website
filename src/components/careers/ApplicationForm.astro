@@ -1,5 +1,6 @@
 ---
 import type { Locale } from "../../config/locales.ts";
+import { Check, CircleAlert } from "@lucide/astro";
 import { maxPageCount, maxResumeBytes } from "../../services/recruitment-contract.ts";
 import type { CareersCopy } from "../../i18n/careers.ts";
 import { localizedRegionOptions } from "../../i18n/region-options.ts";
@@ -19,8 +20,7 @@ const messages = {
   invalidType: text.invalidType, invalidSize: text.invalidSize, invalidPdf: text.invalidPdf,
   tooManyPages: text.tooManyPages, pageImagesTooLarge: text.pageImagesTooLarge,
   preparing: text.preparing, verifying: text.verifying,
-  submitting: text.submitting, success: text.success, offline: text.offline, failed: text.failed,
-  retry: text.retry, submit: text.submit,
+  submitting: text.submitting, offline: text.offline, failed: text.failed,
   noRegions: text.noRegions, invalidRegion: text.invalidRegion,
   invalidRequest: text.invalidRequest, unavailable: text.serviceUnavailable, verificationFailed: text.verificationFailed,
   conflict: text.conflict, requestTooLarge: text.requestTooLarge, invalidApplication: text.invalidApplication,
@@ -97,7 +97,25 @@ const formatPages = new Intl.NumberFormat(locale);
   </fieldset>
   <p class="careers-feedback" data-application-status role="status"></p>
   <div data-careers-challenge></div>
-  <p class="careers-feedback careers-error" data-application-error role="alert" tabindex="-1" hidden></p>
+  <section class="careers-outcome" data-application-success aria-labelledby="career-success-title" hidden>
+    <Check class="careers-outcome__icon" size={24} aria-hidden="true" />
+    <div class="careers-outcome__copy">
+      <h3 id="career-success-title" tabindex="-1">{text.success}</h3>
+      <p>{text.successMessage}</p>
+      <p>{text.successClosing}</p>
+      <p class="careers-outcome__reference" data-application-reference hidden>
+        {text.applicationReference} <bdi dir="ltr" data-application-id></bdi>
+      </p>
+    </div>
+  </section>
+  <section class="careers-outcome careers-outcome--error" data-application-error aria-labelledby="career-error-title" hidden>
+    <CircleAlert class="careers-outcome__icon" size={22} aria-hidden="true" />
+    <div class="careers-outcome__copy">
+      <h3 id="career-error-title" tabindex="-1" aria-describedby="career-error-message">{text.errorHeading}</h3>
+      <p id="career-error-message" data-application-error-message></p>
+      <button class="careers-link" type="button" data-application-retry hidden>{text.retry}</button>
+    </div>
+  </section>
 </form>
 
 <script>
